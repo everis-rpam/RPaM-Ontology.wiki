@@ -60,7 +60,7 @@ image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularie
 .eMandate Response
 image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/ePowerResponse.png[ePower Response, align="center"]
 
-=== CPSV AP RPaM link:#conceptual-model-diagrams[↑]
+=== CPSV-AP RPaM link:#conceptual-model-diagrams[↑]
 
 .eMandate Request
 image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/CPSV-AP-Extended/CPSV-AP-RPaM.png[CPSV AP RPaM, align="center"]
