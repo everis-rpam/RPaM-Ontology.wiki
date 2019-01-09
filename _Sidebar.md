@@ -9,7 +9,8 @@
 
 ## **Specification**
 
-* **Use cases**
+* **Use cases and scenarios**
+* [Documents on Joinup](https://joinup.ec.europa.eu/solution/analysis-and-specifications-cross-border-emandates-system-ec)
 
 ## **Development**
 
