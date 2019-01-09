@@ -16,7 +16,7 @@
 
 **Business Rules**
 
-* [Business Rules](https://github.com/eprocurementontology/eprocurementontology/wiki/Information-Requirements-v2.0.0)
+* Business Rules
 
 * [Business Rules (spread-sheet)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/03-Business_Rules/RPaM_BusinessRules_v0.2.xlsx)
 
