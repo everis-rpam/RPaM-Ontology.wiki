@@ -63,10 +63,10 @@ image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularie
 
 === CPSV-AP RPaM link:#conceptual-model-diagrams[↑]
 
-.eMandate Request
+.Core Public Service Vocabulary Application Profile RPaM
 image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/CPSV-AP-Extended/CPSV-AP-RPaM.png[Core Public Service Vocabulary Application Profile RPaM, align="center"]
 
 === Criterion link:#conceptual-model-diagrams[↑]
 
-.CCEV
+.Core Criterion Evidence Vocabulary
 image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/Criterion.png[Core Criterion Evidence Vocabulary, align="center"]
