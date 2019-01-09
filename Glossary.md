@@ -1,1 +1,0 @@
-* RPaM Glossary
