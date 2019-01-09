@@ -37,7 +37,7 @@ General view of the Classes and relations of the RPaM v1.0.0 Ontology.
 .RPaM v.1.0.0 - Conceptual Data Model, overview
 image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/RPaM_Ontology.png[RPaM-Ontology, align="center"]
 
-== Classes and properties 
+== eDocuments 
 
 === eMandate Request link:#conceptual-model-diagrams[↑]
 
