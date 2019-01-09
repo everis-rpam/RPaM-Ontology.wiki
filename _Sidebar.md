@@ -17,7 +17,7 @@
 
 * Business Rules
 * [Business Rules (spread-sheet)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/03-Business_Rules/RPaM_BusinessRules_v0.2.xlsx)
-* Add a new business rule 
+* [Add a new business rule](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_business_rule.md&labels=BR&title=BUSINESS_RULES+-)
 
 **Conceptual Model (CM)**
 
