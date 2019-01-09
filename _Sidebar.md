@@ -3,7 +3,6 @@
 * [RPaM Glossary (spread-sheet)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/01-Glossary/Glossary_and_Acronyms.xlsx)
 * RPaM Glossary
 * Glossary management
-* [Improve term and definition](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=improve_term_template.md&labels=glossary&title=GLOSSARY+-)
 * [Add new term and definition](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
 
 ***
@@ -17,41 +16,29 @@
 **Business Rules**
 
 * Business Rules
-
 * [Business Rules (spread-sheet)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/03-Business_Rules/RPaM_BusinessRules_v0.2.xlsx)
-
 * Add a new business rule 
 
 **Conceptual Model (CM)**
 
 * [CM - v1.0.0](https://github.com/everis-rpam/Core-Vocabulary/wiki/Conceptual-Model)
-
 * [CM - Images (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/tree/master/02-Vocabularies/RPaM/img) 
-
 * [CM - XMI file (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM_Ontology.xml)
-
 * [CM - EA file (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM.EAP)
 
 **Ontology** 
 
 * [RPaM Ontology (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM_Ontology.ttl)
-
 * [eMandate Request (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/eMandateRequest.ttl)
-
 * [eMandate Response (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/eMandateResponse.ttl)
-
 * [ePower Response (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/ePowerResponse.ttl)
 
 **Taxonomies**
 
 * [EU Power Evidence Type (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
-
 * [EU Power Status (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
-
 * [EU Powers (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
-
 * [PaM Constraints (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-Constraints-DED.ttl)
-
 * [PaM Information Requirements (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-IR-DED.ttl)
 
 **SPARQL End-point**
@@ -61,15 +48,9 @@
 **Proof of Concept** 
 
 * Workflow
-
 * Competency Questions 
-
-* Competency questions
-
 * SPARQL query examples
-
 * Add a new competency question]
-
 * Data Loading development (ETL)
 
 ### **Working Group Meetings**
@@ -81,9 +62,6 @@
 ### **Project management**
 
 * Milestones
-
 * Methodology
-
 * Tools
-
   * Link to Zotero Group
