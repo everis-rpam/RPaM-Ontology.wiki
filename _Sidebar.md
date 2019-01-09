@@ -4,7 +4,7 @@
 * RPaM Glossary
 * Glossary management
 * [Improve term and definition](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=improve_term_template.md&labels=glossary&title=GLOSSARY+-)
-* Add new term and definition
+* [Add new term and definition](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
 
 ***
 
