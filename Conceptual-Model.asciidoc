@@ -5,7 +5,7 @@
 * link:#eMandate-Response-[eMandate Response]
 * link:#ePower-[ePower]
 * link:#ePower-Response-[ePower Response]
-* link:#CPSV-AP-RPaM[CPSV AP RPaM]
+* link:#CPSV-AP-RPaM-[CPSV AP RPaM]
 
 The figure below provides a general view of the Classes and relations of the RPaM Ontology.    
 
