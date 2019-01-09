@@ -3,7 +3,7 @@
 * link:#RPaM-Ontology-[RPaM Ontology]
 * link:#eMandate-Request-[eMandate Request]
 * link:#eMandate-Response-[eMandate Response]
-* link:#ePower-[ePower]
+* link:#ePower-Request-[ePower Request]
 * link:#ePower-Response-[ePower Response]
 * link:#CPSV-AP-RPaM-[CPSV AP RPaM]
 * link:#CCEV-[CCEV]
@@ -51,10 +51,10 @@ image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularie
 .eMandate Response
 image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/eMandateResponse.png[eMandate Response, align="center"]
 
-=== ePower link:#conceptual-model-diagrams[↑]
+=== ePower Request link:#conceptual-model-diagrams[↑]
 
 .ePower Request
-image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/ePower.png[ePower, align="center"]
+image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/ePowerRequest.png[ePower Request, align="center"]
 
 === ePower Response link:#conceptual-model-diagrams[↑]
 
