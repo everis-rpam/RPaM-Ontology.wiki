@@ -58,7 +58,7 @@
 
 * **20190110**
 	* 1st WGM Report
-	* 1st WGM Presentation
+	* [1st WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/master/04-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
 
 ### **Project management**
 
