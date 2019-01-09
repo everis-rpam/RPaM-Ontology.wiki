@@ -24,7 +24,7 @@
 
 **Conceptual Model (CM)**
 
-* CM - v1.0.0
+* [CM - v1.0.0](https://github.com/everis-rpam/Core-Vocabulary/wiki/Conceptual-Model)
 
 * [CM - Images (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/tree/master/02-Vocabularies/RPaM/img) 
 
