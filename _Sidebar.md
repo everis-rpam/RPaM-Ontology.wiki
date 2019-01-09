@@ -32,11 +32,31 @@
 
 * [CM - EA file (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM.EAP)
 
-**OWL** 
+**Ontology** 
 
-* [OWL-TTL](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM_Ontology.ttl)
+* [RPaM Ontology (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM_Ontology.ttl)
 
-* SPARQL End-point
+* [eMandate Request (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/eMandateRequest.ttl)
+
+* [eMandate Response (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/eMandateResponse.ttl)
+
+* [ePower Response (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/ePowerResponse.ttl)
+
+**Taxonomies**
+
+* [EU Power Evidence Type (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
+
+* [EU Power Status (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
+
+* [EU Powers (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
+
+* [PaM Constraints (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-Constraints-DED.ttl)
+
+* [PaM Information Requirements (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-IR-DED.ttl)
+
+**SPARQL End-point**
+
+* Access to SPARQL End-point
 
 **Proof of Concept** 
 
