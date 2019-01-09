@@ -53,7 +53,7 @@ image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularie
 
 === ePower link:#conceptual-model-diagrams[↑]
 
-.ePower
+.ePower Request
 image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/ePower.png[ePower, align="center"]
 
 === ePower Response link:#conceptual-model-diagrams[↑]
