@@ -10,7 +10,7 @@
 
 ## **Specification**
 
-* **Use case **
+* **Use cases**
 
 ## **Development**
 
