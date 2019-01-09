@@ -24,9 +24,9 @@
 
 **Conceptual Model (CM)**
 
-* [CM - v1.0.0](https://github.com/eprocurementontology/eprocurementontology/wiki/Conceptual-Model)
+* CM - v1.0.0
 
-* [CM - Images (v2.0.0)](https://github.com/everis-rpam/Core-Vocabulary/tree/master/02-Vocabularies/RPaM/img) 
+* [CM - Images (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/tree/master/02-Vocabularies/RPaM/img) 
 
 * CM - XMI file (v1.0.0)
 
