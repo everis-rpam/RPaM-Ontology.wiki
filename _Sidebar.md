@@ -3,7 +3,7 @@
 * [RPaM Glossary (spread-sheet)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/01-Glossary/Glossary_and_Acronyms.xlsx)
 * RPaM Glossary
 * Glossary management
-* Improve term and definition
+* [Improve term and definition](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=improve_term_template.md&labels=glossary&title=GLOSSARY+-)
 * Add new term and definition
 
 ***
