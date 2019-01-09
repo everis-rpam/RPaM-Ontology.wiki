@@ -1,3 +1,5 @@
+![](https://github.com/everis-rpam/Core-Vocabulary/blob/master/img/EuropaUnlocked.PNG)
+
 # Welcome to the Core-Vocabulary wiki!
 
 The ultimate objective of the Core Vocabulary of Powers and Mandates is to put forth a commonly agreed vocabulary that will conceptualise, formally encode and make available in an open, structured and machine-readable format data about the representation of powers and mandates, covering it from end to end. It is the intention of the vocabulary to unify existing practices, thus facilitating seamless exchange, access and reuse of data.
