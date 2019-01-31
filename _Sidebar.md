@@ -60,12 +60,12 @@
 ### **Working Group Meetings**
 
 * **20190131**
+        * [2nd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/05-Working_Group/20190131-WG_Meeting%232v0.1.pptx)
 	* 2nd WGM Report
-	* [2nd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/05-Working_Group/20190131-WG_Meeting%232v0.1.pptx)
-
+	
 * **20190110**
-	* 1st WGM Report
-	* [1st WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/master/04-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
+        * [1st WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/master/04-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
+	* [1st WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/05-Working_Group/20190110-RPaM-WG_Meeting_Minutes_v2.pdf)
 
 ### **Project management**
 
