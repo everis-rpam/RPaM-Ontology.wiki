@@ -25,10 +25,10 @@
 
 **Conceptual Model (CM)**
 
+* [CM - v1.1.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1)
+
 * [CM - v1.0.0](https://github.com/everis-rpam/Core-Vocabulary/wiki/Conceptual-Model)
-* [CM - Images (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/tree/master/02-Vocabularies/RPaM/img) 
-* [CM - XMI file (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM_Ontology.xml)
-* [CM - EA file (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM.EAP)
+
 * [CM - CPSV AP Extended XMI file (v1.0.0)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/CPSV-AP-Extended/CPSV-AP-Extended.xml)
 
 **Ontologies** 
