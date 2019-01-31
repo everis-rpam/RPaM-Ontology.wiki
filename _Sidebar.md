@@ -52,7 +52,7 @@
 
 * Workflow
 * Competency Questions 
-* SPARQL query examples
+* [SPARQL query examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/05-Testing)
 * Add a new competency question]
 * Data Loading development (ETL)
 
