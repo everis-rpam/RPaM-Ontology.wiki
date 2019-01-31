@@ -44,13 +44,11 @@ image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Vocabularies/
 
 .eMandate Request
 
-
 _**Ongoing**_
 
 === eMandate Response link:#conceptual-model-diagrams[↑]
 
 .eMandate Response
-
 
 _**Ongoing**_
 
@@ -58,20 +56,17 @@ _**Ongoing**_
 
 .ePower Request
 
-
 _**Ongoing**_
 
 === ePower Response link:#conceptual-model-diagrams[↑]
 
 .eMandate Response
 
-
 _**Ongoing**_
 
 === CPSV-AP RPaM link:#conceptual-model-diagrams[↑]
 
 .Core Public Service Vocabulary Application Profile RPaM
-
 
 _**Ongoing**_
 
