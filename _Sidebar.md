@@ -22,6 +22,10 @@
 * [Business Rules (Ongoing)](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-%20Business%20Rules/RPaM_BusinessRules.xlsx)
 * [Add a new Business Rule](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_business_rule.md&labels=BR&title=BUSINESS+RULE+-)
 
+**Mapping**
+
+* [MS-RPaM Mapping](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Vocabularies/RPaM/MS-RPaM/RPaM-mapping%20to%20MS-dataModels-v1.1.xlsx)
+
 **Conceptual Model (CM)**
 
 * [**CM - v1.1.0**](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1)
