@@ -30,23 +30,20 @@
 
 * [CM - v1.0.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.0)
 
-**Ontologies** 
+**Ontology syntax-bindings** 
 
-* [RPaM Ontology (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM_Ontology.ttl)
-* [eMandate Request (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/eMandateRequest.ttl)
-* [eMandate Response (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/eMandateResponse.ttl)
-* [ePower Response (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/ePowerResponse.ttl)
+  * OWL-DL Turtle
+    * [Folder](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL)
+    * [RPaM Ontology](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/RPaM_Ontology.ttl)
+    * [EU Power Evidence Type (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
+    * [EU Power Status (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
+    * [EU Powers (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
+    * [RPaM Constraints (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-Constraints-DED.ttl)
+    * [RPaM Information Requirements (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-IR-DED.ttl)
 
-**Taxonomies**
+**Testing** 
 
-* [EU Power Evidence Type (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
-* [EU Power Status (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
-* [EU Powers (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
-* [RPaM Constraints (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-Constraints-DED.ttl)
-* [RPaM Information Requirements (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-IR-DED.ttl)
-
-**Proof of Concept** 
-
+* [Mandate dataset](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/07-Testing/Mandates/Mandates-Dataset-01.ttl)
 * [SPARQL query examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/Queries)
 
 ### **Working Group Meetings**
