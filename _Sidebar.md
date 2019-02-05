@@ -1,8 +1,6 @@
 ## **Glossary**  
 
 * [RPaM Glossary (spread-sheet)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/01-Glossary/Glossary_and_Acronyms.xlsx)
-* RPaM Glossary
-* Glossary management
 * [Add new term and definition](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
 
 ***
@@ -32,7 +30,6 @@
 
 * [CM - v1.0.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.0)
 
-
 **Ontologies** 
 
 * [RPaM Ontology (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/RPaM_Ontology.ttl)
@@ -48,17 +45,10 @@
 * [RPaM Constraints (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-Constraints-DED.ttl)
 * [RPaM Information Requirements (TTL)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-IR-DED.ttl)
 
-**SPARQL End-point**
-
-* Access to SPARQL End-point
-
 **Proof of Concept** 
 
-* Workflow
-* Competency Questions 
 * [SPARQL query examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/Queries)
 * Add a new competency question]
-* Data Loading development (ETL)
 
 ### **Working Group Meetings**
 
@@ -69,10 +59,3 @@
 * **20190110**
   * [1st WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
   * [1st WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-RPaM-WG_Meeting%231_Report.pdf)
-
-### **Project management**
-
-* Milestones
-* Methodology
-* Tools
-  * Link to Zotero Group
