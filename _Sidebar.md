@@ -48,7 +48,6 @@
 **Proof of Concept** 
 
 * [SPARQL query examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/Queries)
-* Add a new competency question]
 
 ### **Working Group Meetings**
 
