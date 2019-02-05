@@ -19,7 +19,7 @@
 
 **Business Rules**
 
-* [Business Rules (Ongoing)](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-%20Business%20Rules/RPaM_BusinessRules.xlsx)
+* [Business Rules (Ongoing)](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/04-%20Business%20Rules/RPaM_BusinessRules.xlsx)
 * [Add a new Business Rule](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_business_rule.md&labels=BR&title=BUSINESS+RULE+-)
 
 **Mapping**
