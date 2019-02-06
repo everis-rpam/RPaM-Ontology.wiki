@@ -36,7 +36,7 @@ image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularie
 General view of the Classes and relations of the RPaM v1.0.0 Ontology.
 
 .RPaM v.1.0.0 - Conceptual Data Model, overview
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Vocabularies/RPaM/img/Overall.png[RPaM-Ontology, align="center"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Overall.png[RPaM-Ontology, align="center"]
 
 == eDocuments 
 
@@ -73,4 +73,4 @@ _**Ongoing**_
 === CCEV link:#conceptual-model-diagrams[↑]
 
 .Core Criterion Evidence Vocabulary
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Vocabularies/RPaM/img/Criterion.png[Core Criterion Evidence Vocabulary, align="center"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Criterion.png[Core Criterion Evidence Vocabulary, align="center"]
