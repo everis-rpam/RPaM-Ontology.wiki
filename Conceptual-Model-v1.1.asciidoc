@@ -70,7 +70,7 @@ _**Ongoing**_
 
 _**Ongoing**_
 
-=== Criterion link:#conceptual-model-diagrams[↑]
+=== CCEV link:#conceptual-model-diagrams[↑]
 
 .Core Criterion Evidence Vocabulary
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Vocabularies/RPaM/img/Criterion.png[Core Criterion Evidence Vocabulary, align="center"]
