@@ -11,13 +11,15 @@ The design of the CCEV is intended to be business-domain-agnostic. Hence it can 
 
 One case for this is when the quantity of the data elements and terms with its own semantics is so large that modelling each one of them would produce humongous schemas or ontologies. The maintenance of the resulting artefacts would be impractible. When it comes to criteria, the problem is that new ones pop-up continuously. 
 
-The first known implementation of the CCEV has been in the ESPD project (the European Single Procurement Document) footnote:[The syntax binding used in ESPD for criteria is UBL-2.2, where they extendend the Criterion with its own class TenderingCriterion, used in the domain of eProcurement]. In ESPD the approach was to drat a limited number of criteria that
-structure the information requirements established in the EU Directives and include the possibilty for the EU Member States to define its own national criteria as _descendants_ of a parent EU Criterion. The definition and maintenance of both the
-EU and national criteria is done in https://ec.europa.eu/tools/ecertis/[eCertis], a tool provided by the European Commission. Therefore all the ESPD criteria can be accessed from there, too.
+The first known implementation of the CCEV has been in the https://github.com/ESPD/ESPD-EDM[ESPD] project (the European Single Procurement Document) footnote:[The syntax binding used in ESPD for criteria is UBL-2.2, where they extendend the Criterion with its own class TenderingCriterion, used in the domain of eProcurement]. In ESPD the approach was to drat a limited number of criteria that structure the information requirements established in the EU Directives and include the possibilty for the EU Member States to define its own national criteria as _descendants_ of a parent EU Criterion. The definition and maintenance of both the EU and national criteria is done in https://ec.europa.eu/tools/ecertis/[eCertis], a tool provided by the European Commission. Therefore all the ESPD criteria can be accessed from there, too.
 
-RPaM (Representation Powers and Mandates) is the second project that put forwards the use of the CCEV to define:
+https://github.com/everis-rpam/[RPaM] (Representation Powers and Mandates) is the second project that put forwards the use of the CCEV to define:
+
 .Service Provider-specific information requirements and constraints linked to the information requirements, and
 .Constraints about the use of a power, defined by mandators (or mandatees with delegated powers).
+
+The CCEV Criterion model is so flexible that it permits complex constructs consisting in nested groups and sub-groups of criterion properties (the data elements that define an information requirement or a constraint). And that is the origin of 
+the problem: *_complex criteria data structures make difficult for software applications to identify, validate and process nested criterion properties_*.
 
 # Solutions
 
