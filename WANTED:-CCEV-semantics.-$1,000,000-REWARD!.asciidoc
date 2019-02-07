@@ -88,7 +88,11 @@ The fragment o turtle below shows a possible implementation of this criterion. A
                             ccev:constraint [ccev:datumAmount [ ccts:amountValue "7000000.00"^^xsd:decimal ; ccts:currencyID "EUR" ]]] ; ] ;] .        
 ----
 
-Now, another problem is that identifiers are not good at carrying semantics (and are not intended for that, that is the mission of codes!). For a developer, the fact that _e0c7de07-b228-4c94-9171-67f8919adc3a_ implies the constraint about "The maximum amount for contracts signed by a Mandatee representing a Natural or Legal Person" is more or less easy to cope with (but still uglier than handling a data element named _MaxContractValue_). But interpreting that something like [aa9d0e05-f45a-4a45-8be3-d02fc5369bd6[de99c7ef-8f1e-464f-a98c-89201ed0dbf3[e0c7de07-b228-4c94-9171-67f8919adc3a[596e109b-9fdd-4704-8051-367adf130f87]]]] means "Maximum contract amount value for specific MS and periods" is much worse. Especially because processing this structure requires recursivity, something that many developers hate (I sincerely wonder why).
+Now, another problem is that identifiers are not good at carrying semantics (and are not intended for that, that is the mission of codes!). 
+
+For a developer, the fact that _e0c7de07-b228-4c94-9171-67f8919adc3a_ implies the constraint about "_The maximum amount for contracts signed by a Mandatee representing a Natural or Legal Person_" is more or less easy to cope with (but still uglier than handling a data element named _MaxContractValue_). 
+
+But interpreting that something like _[aa9d0e05-f45a-4a45-8be3-d02fc5369bd6[de99c7ef-8f1e-464f-a98c-89201ed0dbf3[e0c7de07-b228-4c94-9171-67f8919adc3a[596e109b-9fdd-4704-8051-367adf130f87]]]]_ means "_Maximum contract amount value for specific MS and periods_" is much worse. Especially because processing this structure requires recursivity, something that many developers hate (I sincerely wonder why).
 
 
 
