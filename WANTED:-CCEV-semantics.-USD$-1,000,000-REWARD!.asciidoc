@@ -2,6 +2,9 @@
 ----
 (STATUS: ongoing, article not finished)
 ----
+# Abstract
+
+_The CCEV Criterion model is so flexible that it permits complex constructs consisting in nested groups and sub-groups of criterion properties (the data elements that define an information requirement or a constraint). Hence _complex criteria data structures make difficult for software applications to identify, validate and process nested criterion properties._
 
 # The problem
 
