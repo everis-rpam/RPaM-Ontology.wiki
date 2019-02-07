@@ -21,8 +21,9 @@ The first known implementation of the CCEV has been in the https://github.com/ES
 
 https://github.com/everis-rpam/[RPaM] (Representation Powers and Mandates) is the second project that put forwards the use of the CCEV to define:
 
-.Service Provider-specific information requirements and constraints linked to the information requirements, and
-.Constraints about the use of a power, defined by mandators (or mandatees with delegated powers).
+. Service Provider-specific information requirements and constraints linked to the information requirements, and
+
+. Constraints about the use of a power, defined by mandators (or mandatees with delegated powers).
 
 The CCEV Criterion model is so flexible that it permits complex constructs consisting in nested groups and sub-groups of criterion properties (the data elements that define an information requirement or a constraint). And that is the origin of 
 the problem: *_complex criteria data structures make difficult for software applications to identify, validate and process nested criterion properties_*.
