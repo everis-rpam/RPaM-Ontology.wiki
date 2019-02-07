@@ -1,4 +1,0 @@
-# The problem
-
-# Solutions
-
