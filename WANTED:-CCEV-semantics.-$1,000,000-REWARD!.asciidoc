@@ -28,5 +28,11 @@ https://github.com/everis-rpam/[RPaM] (Representation Powers and Mandates) is th
 The CCEV Criterion model is so flexible that it permits complex constructs consisting in nested groups and sub-groups of criterion properties (the data elements that define an information requirement or a constraint). And that is the origin of 
 the problem: *_complex criteria data structures make difficult for software applications to identify, validate and process nested criterion properties_*.
 
+A picture is worth a thousand words. Take a look at the figures below. The first figure shows how a simple RPaM constraint may look. The second one illustrates a complex one.
+
+.A simple criterion data structure defining a mandatee constraint
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/simpleconstraint.png[alt="simple constraint"]
+
+
 # Solutions
 
