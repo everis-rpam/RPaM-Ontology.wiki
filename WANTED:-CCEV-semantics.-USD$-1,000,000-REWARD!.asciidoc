@@ -9,7 +9,7 @@ One of the main criticisms to the Core Criterion and Evidence Vocabulary (link:h
 
 The design of the CCEV is intended to be business-domain-agnostic. Hence it can be reused _as is_ in those situations when it is not possible to model business-domain-specific information requirements, in an XSD or Relax NG schema, or as part of an ontology, for example.
 
-. The first known implementation of the CCEV has been in the ESPD project (the European Single Procurement Document) footnote:[The syntax binding used in the ESPD for criteria is UBL-2.2].
+The first known implementation of the CCEV has been in the ESPD project (the European Single Procurement Document) footnote:[The syntax binding used in the ESPD for criteria is UBL-2.2].
 
 
 # Solutions
