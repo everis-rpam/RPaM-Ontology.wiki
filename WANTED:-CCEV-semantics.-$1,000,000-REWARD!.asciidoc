@@ -33,29 +33,18 @@ A picture is worth a thousand words. Take a look at the figures below. The first
 .A simple criterion data structure defining a mandatee constraint
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/simpleconstraint.png[alt="simple constraint"]
 
+.Turtle code
 [code, ttl]
 ----
 # <https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/mormeeconstraints.ttl#c2>
 :c2 rdf:type ccev:Criterion ;
     ccev:id [ccts:identifierValue "https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/mormeeconstraints.ttl#c2"^^xsd:anyURI] ;
-    ccev:id [
-                ccts:identifierValue "2b73f156-c56d-4168-91ff-2a957035e187" ;
-                ccts:schemeID "UUID"               ;
-                ccts:schemeAgencyID "EU-COM-ISA2" ;         
-                ccts:schemeVersionID "4" 
-            ] ;
     ccev:description "Maximum contract amount value"@en ;
     ccev:type ctx:MAX_CONTRACT_THRESHOLD ;
-    ccev:group [
-                 ccev:property [
-                                 ccev:name "Maximum contract value threshold"@en ;
-                                 ccev:description "The maximum amount for contracts signed by a Mandatee representing a Natural or Legal Person"@en ;
-                                 ccev:constraint [
-                                                    ccev:datumAmount "5000000.00"^^xsd:decimal ;
-                                                    ccts:currencyID "EUR"
-                                                ]
-                                ]
-               ] .
+    ccev:group [ccev:property [ccev:name "Maximum contract value threshold"@en ;
+                               ccev:description "The maximum amount for contracts signed by a Mandatee representing a Natural or Legal Person"@en ;
+                               ccev:constraint [ccev:datumAmount "5000000.00"^^xsd:decimal ;
+                                                ccts:currencyID "EUR"]]] .
 ----
 
 # Solutions
