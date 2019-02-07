@@ -33,12 +33,13 @@ A picture is worth a thousand words. Take a look at the figures below. The first
 .A simple criterion data structure defining a mandatee constraint
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/simpleconstraint.png[alt="simple constraint"]
 
-.Turtle code
+The fragment o turtle below shows a possible implementation of this criterion. A more complete definition of this constraint can be downloaded from link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/mormeeconstraints.ttl#c2[here].
+
 [code, ttl]
 ----
 # <https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/mormeeconstraints.ttl#c2>
 :c2 rdf:type ccev:Criterion ;
-    ccev:id [ccts:identifierValue "https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/mormeeconstraints.ttl#c2"^^xsd:anyURI] ;
+    ccev:id [ccts:identifierValue "2b73f156-c56d-4168-91ff-2a957035e187"^^xsd:normalizedString] ;
     ccev:description "Maximum contract amount value"@en ;
     ccev:type ctx:MAX_CONTRACT_THRESHOLD ;
     ccev:group [ccev:property [ccev:name "Maximum contract value threshold"@en ;
