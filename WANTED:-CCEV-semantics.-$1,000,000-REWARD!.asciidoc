@@ -31,7 +31,6 @@ the problem: *_complex criteria data structures make difficult for software appl
 A picture is worth a thousand words. Take a look at the figures below. The first figure shows how a simple RPaM constraint may look. The second one illustrates a complex one (download this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/MorMee-PowerConstraints.xlsx[spread-sheet] to look into the details).
 
 .A simple criterion data structure defining a mandatee constraint: "The maximum amount for contracts signed by a Mandatee representing a Natural or Legal Person".
-
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/simpleconstraint.png[alt="simple constraint"]
 
 The fragment o turtle below shows a possible implementation of this criterion. A more complete definition of this constraint can be downloaded from link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/mormeeconstraints.ttl#c2[here].
@@ -52,7 +51,6 @@ The fragment o turtle below shows a possible implementation of this criterion. A
 This other constraint combines up to three groups of constrained in a three-level nested data structure:
 
 .A criterion data structure defining a complex mandatee constraint: The maximum contract amount value for specific EU MS and specific periods.
-
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/complexconstraint.png[alt="complex constraint"]
 
 The fragment o turtle below shows a possible implementation of this criterion. A more complete definition of this constraint can be downloaded from link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/mormeeconstraints.ttl#c2012[here].
