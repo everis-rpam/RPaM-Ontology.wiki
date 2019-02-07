@@ -1,4 +1,7 @@
-                                          (STATUS: ongoing, article not finished)
+[NOTE]
+----
+(STATUS: ongoing, article not finished)
+----
 
 # The problem
 
