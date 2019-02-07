@@ -1,3 +1,5 @@
+(STATUS:ongoing, article not finished)
+
 # The problem
 
 One of the main criticisms to the Core Criterion and Evidence Vocabulary (link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV]) is the difficulty to interpret the semantics of a Criterion content.
