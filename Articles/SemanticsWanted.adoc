@@ -1,10 +1,12 @@
+== WANTED: CCEV semantics. $1,000,000 REWARD!
+
 [NOTE]
 ----
 (STATUS: ongoing, article not finished)
 ----
 # Abstract
 
-_Criteria and criterion properties are so diverse and impredictable that it is very difficult to term them and model them 
+_Criteria and criterion properties are so diverse and impredictable that it is very difficult to term them and model them
 in semantic artefacts. The CCEV caters for the definition of criteria in an "generic flexible way". However, the CCEV Criterion model is so flexible that it permits complex constructs consisting in nested groups and sub-groups of criterion properties. This makes difficult for software applications to identify, validate and process nested criterion properties._
 
 _This article presents the solutions put forward in two European projects and how they deal with this situation._
@@ -15,7 +17,7 @@ One of the main criticisms to the Core Criterion and Evidence Vocabulary (link:h
 
 The design of the CCEV is intended to be business-domain-agnostic. Hence it can be reused _as is_ in those situations when it is not possible to model business-domain-specific information requirements in an XSD or Relax NG schema, or as part of an ontology, for example.
 
-One case for this is when the quantity of the data elements and terms with its own semantics is so large that modelling each one of them would produce humongous schemas or ontologies. The maintenance of the resulting artefacts would be impractible. When it comes to criteria, the problem is that new ones pop-up continuously. 
+One case for this is when the quantity of the data elements and terms with its own semantics is so large that modelling each one of them would produce humongous schemas or ontologies. The maintenance of the resulting artefacts would be impractible. When it comes to criteria, the problem is that new ones pop-up continuously.
 
 The first known implementation of the CCEV has been in the https://github.com/ESPD/ESPD-EDM[ESPD] project (the European Single Procurement Document) footnote:[The syntax binding used in ESPD for criteria is UBL-2.2, where they extendend the Criterion with its own class TenderingCriterion, used in the domain of eProcurement]. In ESPD the approach was to drat a limited number of criteria that structure the information requirements established in the EU Directives and include the possibilty for the EU Member States to define its own national criteria as _descendants_ of a parent EU Criterion. The definition and maintenance of both the EU and national criteria is done in https://ec.europa.eu/tools/ecertis/[eCertis], a tool provided by the European Commission. Therefore all the ESPD criteria can be accessed from there, too.
 
@@ -25,7 +27,7 @@ https://github.com/everis-rpam/[RPaM] (Representation Powers and Mandates) is th
 
 . Constraints about the use of a power, defined by mandators (or mandatees with delegated powers).
 
-The CCEV Criterion model is so flexible that it permits complex constructs consisting in nested groups and sub-groups of criterion properties (the data elements that define an information requirement or a constraint). And that is the origin of 
+The CCEV Criterion model is so flexible that it permits complex constructs consisting in nested groups and sub-groups of criterion properties (the data elements that define an information requirement or a constraint). And that is the origin of
 the problem: *_complex criteria data structures make difficult for software applications to identify, validate and process nested criterion properties_*.
 
 A picture is worth a thousand words. Take a look at the figures below. The first figure shows how a simple RPaM constraint may look. The second one illustrates a complex one (download this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-MorMee_Constraints/MorMee-PowerConstraints.xlsx[spread-sheet] to look into the details).
@@ -63,7 +65,7 @@ The fragment o turtle below shows a possible implementation of this criterion. A
     ccev:group [ccev:id [ccts:identifierValue "de99c7ef-8f1e-464f-a98c-89201ed0dbf3" ] ;
                 ccev:property [ccev:name "EU MS acting scope"@en ;
                                ccev:description "The country code of the EU Member State where this person can act"@en ;
-                               # The Mandatee can only act in Spain, Belgium and Italy. Service Providers in other EU  Member States should reject the access to the Mandatee. 
+                               # The Mandatee can only act in Spain, Belgium and Italy. Service Providers in other EU  Member States should reject the access to the Mandatee.
                                ccev:constraint [ccev:datumCode cc:ES] , [ccev:datumCode cc:BE], [ccev:datumCode cc:IT]] ;
                 ccev:group [ccev:id [ccts:identifierValue "e0c7de07-b228-4c94-9171-67f8919adc3a" ] ;
                             ccev:property [ccev:name "Maximum contract value threshold"@en ;
@@ -78,19 +80,19 @@ The fragment o turtle below shows a possible implementation of this criterion. A
      ccev:group [ccev:id [ccts:identifierValue "de99c7ef-8f1e-464f-a98c-89201ed0dbf3" ] ;
                 ccev:property [ccev:name "EU MS acting scope"@en ;
                                ccev:description "The country code of the EU Member State where this person can act"@en ;
-                               # The Mandatee can also act in the EFTA countries. Service Providers that are not 
-                               # ES, BE, IT or EFTA countries should reject the access to the Mandatee.                                 
+                               # The Mandatee can also act in the EFTA countries. Service Providers that are not
+                               # ES, BE, IT or EFTA countries should reject the access to the Mandatee.
                                ccev:constraint [ccev:datumCode cc:EFTA-MS]] ;
                 ccev:group [ccev:id [ccts:identifierValue "e0c7de07-b228-4c94-9171-67f8919adc3a" ] ;
                             ccev:property [ccev:name "Maximum contract value threshold"@en ;
                             ccev:description "The maximum amount for contracts signed by a Mandatee representing a Natural or Legal Person"@en ;
                             # In the EFTA countries the mandatee can sign contracts up to 7,000,000.00 EUR. with no time limitation.
-                            ccev:constraint [ccev:datumAmount [ ccts:amountValue "7000000.00"^^xsd:decimal ; ccts:currencyID "EUR" ]]] ; ] ;] .        
+                            ccev:constraint [ccev:datumAmount [ ccts:amountValue "7000000.00"^^xsd:decimal ; ccts:currencyID "EUR" ]]] ; ] ;] .
 ----
 
-Now, another problem is that identifiers are not good at carrying semantics (and are not intended for that, that is the mission of codes!). 
+Now, another problem is that identifiers are not good at carrying semantics (and are not intended for that, that is the mission of codes!).
 
-For a developer, the fact that _e0c7de07-b228-4c94-9171-67f8919adc3a_ implies the constraint "_The maximum amount for contracts signed by a Mandatee representing a Natural or Legal Person_" is more or less easy to cope with (but still uglier than handling a data element named _MaxContractValue_). 
+For a developer, the fact that _e0c7de07-b228-4c94-9171-67f8919adc3a_ implies the constraint "_The maximum amount for contracts signed by a Mandatee representing a Natural or Legal Person_" is more or less easy to cope with (but still uglier than handling a data element named _MaxContractValue_).
 
 But interpreting that  _[aa9d0e05-f45a-4a45-8be3-d02fc5369bd6[de99c7ef-8f1e-464f-a98c-89201ed0dbf3[e0c7de07-b228-4c94-9171-67f8919adc3a[596e109b-9fdd-4704-8051-367adf130f87]]]]_ means "_Maximum contract amount value for specific MS and periods_" is much worse. Especially because processing this structure requires recursivity, something that many developers hate (I wonder why :)).
 
