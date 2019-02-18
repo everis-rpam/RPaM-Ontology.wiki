@@ -1,8 +1,9 @@
 == Conceptual Model Diagrams
 
 * link:#RPaM-Ontology-[RPaM Ontology]
-* eMandate Request
-* eMandate Response
+* link:#eMandate-Request-[eMandate Request]
+* link:#eMandate-Response-[eMandate Response]
+* link:#RPaM-Agent-[RPaM Agent]
 * ePower Request
 * ePower Response
 * CPSV AP RPaM
@@ -44,13 +45,19 @@ image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Da
 
 .eMandate Request
 
-_**Ongoing**_
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateRequest.png[eMandate-Request, align="center"]
 
 === eMandate Response link:#conceptual-model-diagrams[↑]
 
 .eMandate Response
 
-_**Ongoing**_
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateResponse.png[eMandate-Response, align="center"]
+
+=== RPaM Agent link:#conceptual-model-diagrams[↑]
+
+.RPaM Agent
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Agent.png[RPaM-Agent, align="center"]
 
 === ePower Request link:#conceptual-model-diagrams[↑]
 
@@ -60,7 +67,7 @@ _**Ongoing**_
 
 === ePower Response link:#conceptual-model-diagrams[↑]
 
-.eMandate Response
+.ePower Response
 
 _**Ongoing**_
 
