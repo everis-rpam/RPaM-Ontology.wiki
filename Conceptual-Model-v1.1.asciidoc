@@ -4,8 +4,6 @@
 * link:#eMandate-Request-[eMandate Request]
 * link:#eMandate-Response-[eMandate Response]
 * link:#RPaM-Agent-[RPaM Agent]
-* ePower Request
-* ePower Response
 * CPSV AP RPaM
 * link:#CCEV-[CCEV]
 
@@ -58,18 +56,6 @@ image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Da
 .RPaM Agent
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Agent.png[RPaM-Agent, align="center"]
-
-=== ePower Request link:#conceptual-model-diagrams[↑]
-
-.ePower Request
-
-_**Ongoing**_
-
-=== ePower Response link:#conceptual-model-diagrams[↑]
-
-.ePower Response
-
-_**Ongoing**_
 
 === CPSV-AP RPaM link:#conceptual-model-diagrams[↑]
 
