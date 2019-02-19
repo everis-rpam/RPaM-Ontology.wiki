@@ -25,16 +25,22 @@ A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints 
 
 === Example of an IRC
 
-. _Information Requirement_: What is the age of the person represented by the mandatee? 
-. _Response value_: (a positive integer representing a number of years to be provided by a responder in the future)
+* *_IR_*:
 
-. _Constraint description_: The service will not authorise access to mandatees representing persons above...
-. Constraint value: 16 years
+** _Information Requirement_: What is the age of the person represented by the mandatee? 
+** _Response value_: (a positive integer representing a number of years to be provided by a responder in the future)
+
+* *_C_*:
+
+** _Constraint description_: The service will not authorise access to mandatees representing persons above...
+** Constraint value: 16 years
 
 === Example of a PUC:
 
-. _Constraint description_: The mandatee cannot use this power to perform financial or economic operations above ...
-. _Constraint value_: 1,000,000.00 EUR
+* *_C_*:
+
+** _Constraint description_: The mandatee cannot use this power to perform financial or economic operations above ...
+** _Constraint value_: 1,000,000.00 EUR
 
 === Use Cases for IRCs and PUCs
 
