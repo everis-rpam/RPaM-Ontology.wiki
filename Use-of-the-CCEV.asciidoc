@@ -1,59 +1,60 @@
-	link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
-	"Core Criterion and Core Evidence Vocabulary". The CCEV is a conceptual data model maintained by the 
-	link:https://ec.europa.eu/isa2/home_en[ISA2 program] (link:https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic[SEMIC]) 
-	to define conditions for evaluation. As all ISA2 link:https://ec.europa.eu/isa2/solutions/core-vocabularies_en[Core Vocabularies], 
-	it is agnostic of the business domain where it will be applied.
 
-	In RPaM the CCEV is used for two purposes:
+link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
+"Core Criterion and Core Evidence Vocabulary". The CCEV is a conceptual data model maintained by the 
+link:https://ec.europa.eu/isa2/home_en[ISA2 program] (link:https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic[SEMIC]) 
+to define conditions for evaluation. As all ISA2 link:https://ec.europa.eu/isa2/solutions/core-vocabularies_en[Core Vocabularies], 
+it is agnostic of the business domain where it will be applied.
 
-	. To specify "information requirements" (`IR`), and
-	. To establish constraints (`C`).
+In RPaM the CCEV is used for two purposes:
 
-	=== Information Requirements
+. To specify "information requirements" (`IR`), and
+. To establish constraints (`C`).
 
-	You can think of an information requirements (`IR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
-	an organisation that is trusted (e.g. an official Register), or by a person (natural or legal) that acquires the responsibility of, when required and timely, 
-	prove the authenticity and validity of the response.
+=== Information Requirements
 
-	=== Constraints
+You can think of an information requirements (`IR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
+an organisation that is trusted (e.g. an official Register), or by a person (natural or legal) that acquires the responsibility of, when required and timely, 
+prove the authenticity and validity of the response.
 
-	A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints are used to either:
+=== Constraints
 
-	. Scope one information requirement, in which case we name it an "Information Requirement Constraint" (`IRC`), or
-	. Restrict the use of an empowerment, in which case we name it a "Power Use Constraint" (`PUC`) .
+A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints are used to either:
 
-	=== Example of an IRC
+. Scope one information requirement, in which case we name it an "Information Requirement Constraint" (`IRC`), or
+. Restrict the use of an empowerment, in which case we name it a "Power Use Constraint" (`PUC`) .
 
-	. _Information Requirement_: What is the age of the person represented by the mandatee? 
-	. _Response value_: (a positive integer representing a number of years to be provided by a responder in the future)
-	
-	. _Constraint description_: The service will not authorise access to mandatees representing persons above...
-	. Constraint value: 16 years
+=== Example of an IRC
 
-	=== Example of a PUC:
+. _Information Requirement_: What is the age of the person represented by the mandatee? 
+. _Response value_: (a positive integer representing a number of years to be provided by a responder in the future)
 
-	. _Constraint description_: The mandatee cannot use this power to perform financial or economic operations above ...
-	. _Constraint value_: 1,000,000.00 EUR
+. _Constraint description_: The service will not authorise access to mandatees representing persons above...
+. Constraint value: 16 years
 
-	=== Use Cases for IRCs and PUCs
+=== Example of a PUC:
 
-	IRCs can be seen as filters or thresholds used for exclusion purposes, to authorise or deny the access to a service. 
-	The following user story describes who is the main actor, the need and the benefit of this use case:
+. _Constraint description_: The mandatee cannot use this power to perform financial or economic operations above ...
+. _Constraint value_: 1,000,000.00 EUR
 
-	==== User Story: 
+=== Use Cases for IRCs and PUCs
 
-	_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that 
-	 I will require to users acting on behalf of another person to allow them access the service, so the authority responsible for the preparation of the user's mandate can provide me with those data._ 
+IRCs can be seen as filters or thresholds used for exclusion purposes, to authorise or deny the access to a service. 
+The following user story describes who is the main actor, the need and the benefit of this use case:
 
-	UC-1
+==== User Story: 
 
-	UC-2
+_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that 
+ I will require to users acting on behalf of another person to allow them access the service, so the authority responsible for the preparation of the user's mandate can provide me with those data._ 
+
+UC-1
+
+UC-2
 
 
 
-	Technical implementation of IRCs and PUCs
+Technical implementation of IRCs and PUCs
 
-	IRC-> Criterion
-	C->CriterionProperty
+IRC-> Criterion
+C->CriterionProperty
 
 
