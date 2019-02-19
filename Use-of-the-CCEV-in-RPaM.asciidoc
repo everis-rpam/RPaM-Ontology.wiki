@@ -75,7 +75,42 @@ Mandators can use one or more PUCs to configure the use of the power that is bei
 
 == Technical implementation of IRCs and PUCs
 
-IRC-> Criterion
-C->CriterionProperty
+=== Implementation of eAuthorisation criteria
 
+One eAuthorisation Criteria, a tuple (IR, C), can be realised as an individual of the class link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#ccev-[ccev:Criterion].
 
+Notice that:
+
+* One criterion is composed of at least one group of criterion properties;
+* One criterion property can be a `ccev:informationRequirement` asking for one, and only one, value amongst the possible types defined in the class `ccev:CriterionPropertyDatum`;
+* Alternatively (see the _disjoint_ axiom), one of the types of values defined in the `ccev:CriterionPropertyDatum` can be used to establish a `ccev:constraint`".
+* One information requirement can be responded with a collection of data (multiple instances of `ccev:CriterionPropertyDatum`), provided that _all the values of the collection are of the same data type_;
+* Similarly, one constraint may be defined using a collection  of values of the same data type;
+* One criterion can refer to multiple legal basis (class ccev:Legislation); 
+* The veracity of one criterion can be supported by means of one or more references to evidences.
+
+=== Implementation of a PUC
+
+In RPaM PUCs are currently defined as a SKOS-based 
+link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMeeConstraintType.ttl[code list]. See also this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMee-PowerConstraints.xlsx[spread-sheet].
+
+Implementations of a PUC must use this code list to refer to the type of constraint being implemented. The fragment of code below show how individuals of PUCs can be instantiated using the Turtle syntax:
+
+[code, ttl]
+----
+# PUC defining a financial threshold
+:Meecp21 a ccev:CriterionProperty ;
+        # See the skos code list "MorMeeConstraintType.ttl" for the definitions of PUC types
+    	ccev:type ct:FinancialCeil ; 			
+        # Notice the use of the ISO 15000-5 CCTS data type "Amount"
+	ccev:constraint [ccev:datumAmount [ccts:amountValue "10000.00"^^xsd:decimal ; ccts:currencyID "EUR"]] 
+
+# PUC defining the period of validity of a mandatee's power
+:Morcp22 a  ccev:CriterionProperty ;
+	ccev:type ct:ValidityPeriod ;
+        # In absence of the ubl:startDate element, the ubl:startDate of the mandate lifeSpan can be used
+	ccev:constraint [ccev:datumPeriod [ ubl:endDate "2025-12-12"^^xsd:date ]]
+
+# ... etc. See examples of mandator's and mandatee's constraints in the folder link:https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/examples[examples].
+
+----
