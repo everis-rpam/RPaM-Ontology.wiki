@@ -4,7 +4,7 @@
 * link:#eMandate-Request-[eMandate Request]
 * link:#eMandate-Response-[eMandate Response]
 * link:#RPaM-Agent-[RPaM Agent]
-* CPSV AP RPaM
+* link:#CPSV-AP-RPaM[CPSV-AP RPaM] 
 * link:#CCEV-[CCEV]
 
 The figure below provides a general view of the Classes and relations of the RPaM Ontology.    
