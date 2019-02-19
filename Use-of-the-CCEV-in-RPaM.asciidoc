@@ -1,7 +1,4 @@
 	
-	Status of the document: on-going
-
-
 link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
 "Core Criterion and Core Evidence Vocabulary". The CCEV is a conceptual data model maintained by the 
 link:https://ec.europa.eu/isa2/home_en[ISA2 program] (link:https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic[SEMIC]) 
