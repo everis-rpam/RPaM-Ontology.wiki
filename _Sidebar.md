@@ -22,7 +22,7 @@
 
 **Mapping**
 
-* [MS-RPaM Mapping](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual%20Data%20Model/MS-RPaM/RPaM-mapping%20to%20MS-dataModels-v1.1.xlsx)
+* [MS-RPaM Mapping](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/MS-RPaM/RPaM-mapping%20to%20MS-dataModels-v1.1.xlsx)
 
 **Conceptual Model (CM)**
 
