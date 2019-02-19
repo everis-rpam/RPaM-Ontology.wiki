@@ -30,7 +30,9 @@ In the first type of constraint the main actor is the Service Provider. In the s
 
 === Case 1: eAuthorisation criteria
 
-Let's first see an example of an information requirement and a related constraint:
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-eAuthorisation.png[Cross-border eAuthorisation Use Case]
+
+Let's see an example of an information requirement and a related constraint:
 
 * *_IR_*:
 
@@ -44,14 +46,13 @@ Let's first see an example of an information requirement and a related constrain
 
 IRCs can be seen as filters or thresholds used for exclusion purposes, e.g. to authorise or deny the use of a service. Which is precisely how criteria can be used in RPaM by Service Providers. A user story for this case could be the following:
 
-_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will require to users acting on behalf of another person to allow them access the service, so the authority responsible for the preparation of the user's mandate can provide me with those data._ 
+_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will legitimately require to users acting on behalf of another person, so I can evaluate the right of the user to user my service._ 
 
+From this story two *_business requirements_* can be derived:
 
+* _"A Service Provider must be able to specify which data it expects in the response to an eMandate Request to allow the use of a Service by a mandatee. This is namely necessary for non-harmonised services."_
 
-*Derived Business Requirement:*
-
-_"A Service Provider must be able to specify which data it expects in the response to an eMandate Request to allow the use of a Service by a mandatee. This is namely necessary for non-harmonised services."_
-
+* "_A Service Provider must be able to cite the legal basis that supports an eAuthorisation criterion_*
 
 
 *Use Case representation:*
