@@ -1,3 +1,6 @@
+	
+	Status of the document: *_on-going_*
+
 
 link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
 "Core Criterion and Core Evidence Vocabulary". The CCEV is a conceptual data model maintained by the 
@@ -21,14 +24,14 @@ prove the authenticity and validity of the response.
 A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints are used to either:
 
 . Scope one information requirement, in which case we name it an "Information Requirement Constraint" (`IRC`), or
-. Restrict the use of an empowerment, in which case we name it a "Power Use Constraint" (`PUC`) .
+. Restrict an empowerment, in which case we name it a "Power Use Constraint" (`PUC`) .
 
 === Example of an IRC
 
 * *_IR_*:
 
 ** _Information Requirement_: What is the age of the person represented by the mandatee? 
-** _Response value_: (a positive integer representing a number of years to be provided by a responder in the future)
+** _Response value_: (a positive integer representing a number of years to be provided by a responder)
 
 * *_C_*:
 
@@ -44,21 +47,16 @@ A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints 
 
 === Use Cases for IRCs and PUCs
 
+==== Use Case 1: Service Provider Information Requirements
+
 IRCs can be seen as filters or thresholds used for exclusion purposes, e.g. to authorise or deny the use of a service. 
 The following user story describes who is the main actor, the need and the benefit of this use case:
-
-==== User Story: 
 
 _I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that 
  I will require to users acting on behalf of another person to allow them access the service, so the authority responsible for the preparation of the user's mandate can provide me with those data._ 
 
-UC-1
 
-UC-2
-
-
-
-Technical implementation of IRCs and PUCs
+== Technical implementation of IRCs and PUCs
 
 IRC-> Criterion
 C->CriterionProperty
