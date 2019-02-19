@@ -1,5 +1,3 @@
-== Use of the CCEV
-
 CCEV stands for Core Criterion and Evidence Vocabulary. The CCEV is a conceptual data model maintained by the ISA2 program (SEMIC) to define conditions for evaluation. As all ISA2 Core Vocabularies, it is agnostic of the business domain where it will be applied.
 
 In RPaM the CCEV is used for two purposes:
