@@ -44,7 +44,9 @@ Let's see an example of an information requirement and a related constraint:
 ** _Constraint description_: "_The service will not authorise access to mandatees representing persons above..._"
 ** _Constraint value:_ _16 years_
 
-IRCs can be seen as filters or thresholds used for exclusion purposes, e.g. to authorise or deny the use of a service. Which is precisely how criteria can be used in RPaM by Service Providers. A user story for this case could be the following:
+This example helps support the definition of an *_eAuthorisation criterion_* as "_a tuple composed of an information requirement and, optionally, a related constraint used to evaluate the right of a mandatee to use a Service_.
+
+Hence eAuthorisation criteria can be seen as filters or thresholds used for exclusion and admission purposes, e.g. to reject or accept the use of a service. Which is precisely how criteria are proposed to be used in RPaM by Service Providers. A user story for this case could be the following:
 
 _I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will legitimately require to users acting on behalf of another person, so I can evaluate the right of the user to user my service._ 
 
@@ -52,13 +54,13 @@ From this story two *_business requirements_* can be derived:
 
 * _"A Service Provider must be able to specify which data it expects in the response to an eMandate Request to allow the use of a Service by a mandatee. This is namely necessary for non-harmonised services."_
 
-* "_A Service Provider must be able to cite the legal basis that supports an eAuthorisation criterion_*
+* "_A Service Provider must be able to cite the legal basis that supports an eAuthorisation criterion._*
+
+The CCEV caters for both business requirements.
+
+==== Case 2: Power User Constraints
 
 
-*Use Case representation:*
-
-
-=== Example of a PUC:
 
 * *_C_*:
 
