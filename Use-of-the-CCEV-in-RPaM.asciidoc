@@ -60,7 +60,7 @@ From this story two *_business requirements_* can be derived:
 
 The CCEV caters for both business requirements.
 
-==== Case 2: Limitations of the use of powers (Power Use Constraints, PUC)
+=== Case 2: Limitations of the use of powers (Power Use Constraints, PUC)
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-PUC.png[Power Use Limitation Use Case]
 
