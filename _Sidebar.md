@@ -54,3 +54,7 @@
 * **20190110**
   * [1st WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
   * [1st WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-RPaM-WG_Meeting%231_Report.pdf)
+
+### **Articles**
+
+* [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/Use-of-the-CCEV-in-RPaM)
