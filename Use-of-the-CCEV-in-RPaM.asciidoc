@@ -1,5 +1,5 @@
 	
-	Status of the document: *_on-going_*
+	_Status of the document: on-going_
 
 
 link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
