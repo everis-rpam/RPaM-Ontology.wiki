@@ -32,19 +32,19 @@ A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints 
 
 * *_C_*:
 
-** _Constraint description_: The service will not authorise access to mandatees representing persons above...
-** Constraint value: 16 years
+** _Constraint description_: "_The service will not authorise access to mandatees representing persons above..._"
+** _Constraint value:_ _16 years_
 
 === Example of a PUC:
 
 * *_C_*:
 
-** _Constraint description_: The mandatee cannot use this power to perform financial or economic operations above ...
-** _Constraint value_: 1,000,000.00 EUR
+** _Constraint description_: "_The mandatee cannot use this power to perform financial or economic operations above ..._"
+** _Constraint value_: _1,000,000.00 EUR_
 
 === Use Cases for IRCs and PUCs
 
-IRCs can be seen as filters or thresholds used for exclusion purposes, to authorise or deny the access to a service. 
+IRCs can be seen as filters or thresholds used for exclusion purposes, e.g. to authorise or deny the use of a service. 
 The following user story describes who is the main actor, the need and the benefit of this use case:
 
 ==== User Story: 
