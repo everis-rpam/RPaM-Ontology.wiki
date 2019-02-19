@@ -111,6 +111,6 @@ Implementations of a PUC must use this code list to refer to the type of constra
         # In absence of the ubl:startDate element, the ubl:startDate of the mandate lifeSpan can be used
 	ccev:constraint [ccev:datumPeriod [ ubl:endDate "2025-12-12"^^xsd:date ]]
 
-# ... etc. See examples of mandator's and mandatee's constraints in the folder link:https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/examples[examples].
+# ... etc. See examples of mandator's and mandatee's constraints in the folder 07-Testing/examples
 
 ----
