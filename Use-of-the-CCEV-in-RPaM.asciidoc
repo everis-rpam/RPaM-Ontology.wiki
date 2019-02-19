@@ -32,7 +32,9 @@ In the first type of constraint the main actor is the Service Provider. In the s
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-eAuthorisation.png[Cross-border eAuthorisation Use Case]
 
-Let's see an example of an information requirement and a related constraint:
+Let's see an example of a pair "information requirement" and a related "constraint".
+
+==== Example of a tuple (IR, C)
 
 * *_IR_*:
 
@@ -58,16 +60,18 @@ From this story two *_business requirements_* can be derived:
 
 The CCEV caters for both business requirements.
 
-==== Case 2: Limitations of the use of powers (Power Use Constraints)
+==== Case 2: Limitations of the use of powers (Power Use Constraints, PUC)
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-PUC.png[Power Use Limitation Use Case]
+
+==== Example of a PUC
 
 * *_C_*:
 
 ** _Constraint description_: "_The mandatee cannot use this power to perform financial or economic operations above ..._"
 ** _Constraint value_: _1,000,000.00 EUR_
 
-
+Mandators can use one or more PUCs to configure the use of the power that is being assigned to the mandatee. The criterion model provides "criterion properties" that are fit for this purpose.
 
 == Technical implementation of IRCs and PUCs
 
