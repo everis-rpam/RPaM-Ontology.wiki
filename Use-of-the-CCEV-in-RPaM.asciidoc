@@ -30,7 +30,7 @@ In the first type of constraint the main actor is the Service Provider. In the s
 
 === Case 1: eAuthorisation criteria
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-eAuthorisation.png[Cross-border eAuthorisation Use Case, width="450", align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-eAuthorisation.png[Cross-border eAuthorisation Use Case, width="600"]
 
 Let's see an example of a pair "information requirement" and a related "constraint".
 
@@ -62,7 +62,7 @@ The CCEV caters for both business requirements.
 
 === Case 2: Limitations of the use of powers (Power Use Constraints, PUC)
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-PUC.png[Power Use Limitation Use Case, width="450", align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-PUC.png[Power Use Limitation Use Case, width="600", align="centre"]
 
 ==== Example of a PUC
 
