@@ -26,7 +26,11 @@ A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints 
 . Scope one information requirement, in which case we name it an "Information Requirement Constraint" (`IRC`), or
 . Restrict an empowerment, in which case we name it a "Power Use Constraint" (`PUC`) .
 
-=== Example of an IRC
+In the first type of constraint the main actor is the Service Provider. In the second case, the main actor is the eMandate Registry.
+
+=== Case 1: eAuthorisation criteria
+
+Let's first see an example of an information requirement and a related constraint:
 
 * *_IR_*:
 
@@ -38,11 +42,11 @@ A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints 
 ** _Constraint description_: "_The service will not authorise access to mandatees representing persons above..._"
 ** _Constraint value:_ _16 years_
 
-IRCs can be seen as filters or thresholds used for exclusion purposes, e.g. to authorise or deny the use of a service. Which is precisely how criteria can be used in RPaM by Service Providers:
-
-*User Story:* 
+IRCs can be seen as filters or thresholds used for exclusion purposes, e.g. to authorise or deny the use of a service. Which is precisely how criteria can be used in RPaM by Service Providers. A user story for this case could be the following:
 
 _I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will require to users acting on behalf of another person to allow them access the service, so the authority responsible for the preparation of the user's mandate can provide me with those data._ 
+
+
 
 *Derived Business Requirement:*
 
@@ -59,11 +63,6 @@ _"A Service Provider must be able to specify which data it expects in the respon
 
 ** _Constraint description_: "_The mandatee cannot use this power to perform financial or economic operations above ..._"
 ** _Constraint value_: _1,000,000.00 EUR_
-
-=== Use Cases for IRCs and PUCs
-
-==== Use Case 1: Service Provider Information Requirements
-
 
 
 
