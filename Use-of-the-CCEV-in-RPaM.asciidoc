@@ -15,7 +15,7 @@ In RPaM the CCEV is used for two purposes:
 
 === Information Requirements
 
-You can think of an information requirements (`IR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
+You can think of an information requirement (`IR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
 an organisation that is trusted (e.g. an official Register), or by a person (natural or legal) that acquires the responsibility of, when required and timely, 
 prove the authenticity and validity of the response.
 
@@ -38,6 +38,21 @@ A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints 
 ** _Constraint description_: "_The service will not authorise access to mandatees representing persons above..._"
 ** _Constraint value:_ _16 years_
 
+IRCs can be seen as filters or thresholds used for exclusion purposes, e.g. to authorise or deny the use of a service. Which is precisely how criteria can be used in RPaM by Service Providers:
+
+*User Story:* 
+
+_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will require to users acting on behalf of another person to allow them access the service, so the authority responsible for the preparation of the user's mandate can provide me with those data._ 
+
+*Derived Business Requirement:*
+
+_"A Service Provider must be able to specify which data it expects in the response to an eMandate Request to allow the use of a Service by a mandatee. This is namely necessary for non-harmonised services."_
+
+
+
+*Use Case representation:*
+
+
 === Example of a PUC:
 
 * *_C_*:
@@ -49,11 +64,7 @@ A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints 
 
 ==== Use Case 1: Service Provider Information Requirements
 
-IRCs can be seen as filters or thresholds used for exclusion purposes, e.g. to authorise or deny the use of a service. 
-The following user story describes who is the main actor, the need and the benefit of this use case:
 
-_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that 
- I will require to users acting on behalf of another person to allow them access the service, so the authority responsible for the preparation of the user's mandate can provide me with those data._ 
 
 
 == Technical implementation of IRCs and PUCs
