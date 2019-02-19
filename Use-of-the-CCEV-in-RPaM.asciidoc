@@ -2,7 +2,7 @@
 link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
 "Core Criterion and Core Evidence Vocabulary". The CCEV is a conceptual data model maintained by the 
 link:https://ec.europa.eu/isa2/home_en[ISA2 program] (link:https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic[SEMIC]) 
-to define conditions that need to be answered for evaluation purposes footnote:[Source link:https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary[ePO Glossary]]. As all ISA2 link:https://ec.europa.eu/isa2/solutions/core-vocabularies_en[Core Vocabularies], 
+to define "_conditions that need to be answered for evaluation purposes_" footnote:[Source link:https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary[ePO Glossary]]. As all ISA2 link:https://ec.europa.eu/isa2/solutions/core-vocabularies_en[Core Vocabularies], 
 it is agnostic of the business domain where it will be applied.
 
 In RPaM the CCEV is used for two purposes:
