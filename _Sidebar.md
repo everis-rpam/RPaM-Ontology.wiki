@@ -58,3 +58,7 @@
 ### **Articles**
 
 * [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/Use-of-the-CCEV-in-RPaM)
+
+### **Resources**
+
+* [Zotero RPaM](https://www.zotero.org/groups/2293235/rpam-wg)
