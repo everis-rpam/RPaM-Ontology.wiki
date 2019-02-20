@@ -131,18 +131,19 @@ And, the fragment of code below shows how the eMandateResponse would look like:
 [code, ttl]
 ----
 :Meecp7 a ccev:Criterion ;
-			ccev:id [ccts:identifierValue "503faff0-9c27-47fe-97de-957ebf9921f1"; ccts:schemeID "UUID"; ccts:schemeVersionID "1"] ;
-		a ccev:CriterionPropertyGroup ;
-			ccev:id [ccts:identifierValue "765a22d8-d403-4dfa-99a8-6647f67f8bb1"; ccts:schemeID "UUID"; ccts:schemeVersionID "2"] ;
-			ccev:group 
-		[ 		##This CriterionProperty is aBn InformationRequirement(IR), the datum value expected will be provided in the eMandate Response submitted back by the eMandate Registry. 
-			ccev:property 
-				[
-				ccev:id [ccts:identifierValue "042dd745-7018-46b4-b780-0c42dd0a7e18"; ccts:schemeID "UUID"; ccts:schemeVersionID "5"] ;
-				ccev:constraint [ ccev:datumCode [ccts:codeValue "33196008-2"^^xsd:normalizedString ]] 
-				]			
-		]
-		.
+          ccev:id [ccts:identifierValue "503faff0-9c27-47fe-97de-957ebf9921f1"; ccts:schemeID "UUID"; ccts:schemeVersionID "1"] ;
+        a ccev:CriterionPropertyGroup ;
+	  ccev:id [ccts:identifierValue "765a22d8-d403-4dfa-99a8-6647f67f8bb1"; ccts:schemeID "UUID"; ccts:schemeVersionID "2"] ;
+	ccev:group 
+         [
+##This CriterionProperty is aBn InformationRequirement(IR), the datum value expected will be provided in the eMandate Response submitted back by the eMandate Registry. 
+           ccev:property 
+           [
+           ccev:id [ccts:identifierValue "042dd745-7018-46b4-b780-0c42dd0a7e18"; ccts:schemeID "UUID"; ccts:schemeVersionID "5"] ;
+	   ccev:constraint [ ccev:datumCode [ccts:codeValue "33196008-2"^^xsd:normalizedString ]] 
+	   ]			
+	]
+	.
 ----
 
 === Implementation of a PUC
