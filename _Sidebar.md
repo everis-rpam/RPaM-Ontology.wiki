@@ -22,7 +22,7 @@
 
 **Mapping**
 
-* [MS-RPaM Mapping](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual%20Data%20Model/MS-RPaM/RPaM-mapping%20to%20MS-dataModels-v1.1.xlsx)
+* [MS-RPaM Mapping](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/MS-RPaM/RPaM-mapping%20to%20MS-dataModels-v1.1.xlsx)
 
 **Conceptual Model (CM)**
 
@@ -42,8 +42,8 @@
 
 **Testing** 
 
-* [Mandate dataset](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/07-Testing/Mandates/Mandates-Dataset-example-1.ttl)
-* [SPARQL query examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/Queries)
+* [Mandate dataset](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/07-Testing/examples/Mandates-Dataset-example-1.ttl)
+* [SPARQL query examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/queries)
 
 ### **Working Group Meetings**
 
@@ -54,3 +54,7 @@
 * **20190110**
   * [1st WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
   * [1st WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-RPaM-WG_Meeting%231_Report.pdf)
+
+### **Articles**
+
+* [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/Use-of-the-CCEV-in-RPaM)
