@@ -95,7 +95,9 @@ Notice that:
 * The veracity of one criterion can be supported by means of one or more references to evidences.
 
 The fragment of code below is an example of IRC in an eMandateRequest:
+
 [code, ttl]
+----
 
 :Meecp7 a ccev:Criterion ;
 			ccev:id [ccts:identifierValue "503faff0-9c27-47fe-97de-957ebf9921f1"; ccts:schemeID "UUID"; ccts:schemeVersionID "1"] ;
@@ -122,10 +124,12 @@ The fragment of code below is an example of IRC in an eMandateRequest:
 				]								
 		]
 		.
-				
-And, the fragment of code below shows how the eMandateResponse would look like:
-[code, ttl]
+----				
 
+And, the fragment of code below shows how the eMandateResponse would look like:
+
+[code, ttl]
+----
 :Meecp7 a ccev:Criterion ;
 			ccev:id [ccts:identifierValue "503faff0-9c27-47fe-97de-957ebf9921f1"; ccts:schemeID "UUID"; ccts:schemeVersionID "1"] ;
 		a ccev:CriterionPropertyGroup ;
@@ -139,6 +143,7 @@ And, the fragment of code below shows how the eMandateResponse would look like:
 				]			
 		]
 		.
+----
 
 === Implementation of a PUC
 
