@@ -23,13 +23,13 @@ A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints 
 . Scope one information requirement, in which case we name it an "Information Requirement Constraint" (`IRC`), or
 . Restrict an empowerment, in which case we name it a "Power Use Constraint" (`PUC`) .
 
-In the first type of constraint the main actor is the Service Provider. In the second case, the main actor is the eMandate Registry.
+In the case the main actor is the Service Provider; in the second case, the eMandate Registry.
 
 === Case 1: eAuthorisation criteria
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-eAuthorisation.png[Cross-border eAuthorisation Use Case, width="600"]
 
-Let's see an example of a pair "information requirement" and a related "constraint".
+Let's see an example of a pair of "information requirement" cum related "constraint".
 
 ==== Example of a tuple (IR, C)
 
@@ -45,15 +45,15 @@ Let's see an example of a pair "information requirement" and a related "constrai
 
 This example helps support the definition of an *_eAuthorisation criterion_* as "_a tuple composed of an information requirement and, optionally, a related constraint used to evaluate the right of a mandatee to use a Service_.
 
-Hence eAuthorisation criteria can be seen as filters or thresholds used for exclusion and admission purposes, e.g. to reject or accept the use of a service. Which is precisely how criteria are proposed to be used in RPaM by Service Providers. A user story for this case could be the following:
+Hence eAuthorisation criteria can be seen as filters or thresholds used for exclusion and admission purposes, e.g. to reject or accept the use of a service. Which is precisely how criteria are proposed to be used in RPaM by Service Providers with Service-specific requirements. A user story for this case could be the following:
 
-_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will legitimately require to users acting on behalf of another person, so I can evaluate the right of the user to user my service._ 
+_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will legitimately require to users acting on behalf of another person, so I can evaluate its right to use my service._ 
 
 From this story two *_business requirements_* can be derived:
 
 * _"A Service Provider must be able to specify which data it expects in the response to an eMandate Request to allow the use of a Service by a mandatee. This is namely necessary for non-harmonised services."_
 
-* "_A Service Provider must be able to cite the legal basis that supports an eAuthorisation criterion._*
+* _"A Service Provider must be able to cite the legal basis that supports an eAuthorisation criterion."_
 
 The CCEV caters for both business requirements.
 
@@ -76,7 +76,7 @@ _I, as the creator of a mandate, need to limit the powers I assign to them, so I
 
 From this story the following *_business requirement_* can be drawn:
 
-* _"A mandator must be able to impose limitation on the use of the powers assigned to the mandatee(s); e.g. temporal, financial, territorial, administrative, frequency of use constraints, etc."_
+* _"A mandator must be able to impose limitation on the use of the powers I allocate; e.g. temporal, financial, territorial, administrative, frequency of use constraints, etc."_
   
 == Technical implementation of IRCs and PUCs
 
@@ -91,15 +91,13 @@ Notice that:
 * Alternatively (see the _disjoint_ axiom), one of the types of values defined in the `ccev:CriterionPropertyDatum` can be used to establish a `ccev:constraint`.
 * One information requirement can be responded with a collection of data (multiple instances of `ccev:CriterionPropertyDatum`), provided that _all the values of the collection are of the same data type_;
 * Similarly, one constraint may be defined using a collection  of values of the same data type;
-* One criterion can refer to multiple legal basis (class ccev:Legislation); 
+* One criterion can refer to multiple legal basis (class `ccev:Legislation`); 
 * The veracity of one criterion can be supported by means of one or more references to evidences.
 
 === Implementation of a PUC
 
-In RPaM PUCs are currently defined as a SKOS-based 
-link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMeeConstraintType.ttl[code list]. See also this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMee-PowerConstraints.xlsx[spread-sheet].
-
-Implementations of a PUC must use this code list to refer to the type of constraint being implemented. The fragment of code below show how individuals of PUCs can be instantiated using the Turtle syntax:
+In RPaM PUCs are currently defined as a link:https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System[SKOS-XL] 
+link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMeeConstraintType.ttl[code list]. See also this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMee-PowerConstraints.xlsx[spread-sheet]. Implementations of a PUC must use this code list to refer to the type of constraint being implemented. The fragment of code below shows how individuals of PUCs can be instantiated using the Turtle syntax:
 
 [code, ttl]
 ----
@@ -117,5 +115,4 @@ Implementations of a PUC must use this code list to refer to the type of constra
 	ccev:constraint [ccev:datumPeriod [ ubl:endDate "2025-12-12"^^xsd:date ]]
 
 # ... etc. See examples of mandator's and mandatee's constraints in the folder 07-Testing/examples
-
 ----
