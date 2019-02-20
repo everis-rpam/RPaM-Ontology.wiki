@@ -76,7 +76,7 @@ _I, as the creator of a mandate, need to limit the powers I assign to them, so I
 
 From this story the following *_business requirement_* can be drawn:
 
-* _"A mandator must be able to impose limitation on the use of the powers I allocate; e.g. temporal, financial, territorial, administrative, frequency of use constraints, etc."_
+* _"A mandator must be able to impose limitations on the use of the powers I allocate; e.g. temporal, financial, territorial, administrative, frequency of use constraints, etc."_
   
 == Technical implementation of IRCs and PUCs
 
