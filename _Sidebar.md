@@ -61,4 +61,4 @@
 
 ### **Resources**
 
-* [Zotero RPaM](https://www.zotero.org/groups/2293235/rpam-wg)
+* [**Zotero RPaM**](https://www.zotero.org/groups/2293235/rpam-wg)
