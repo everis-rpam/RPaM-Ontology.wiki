@@ -72,7 +72,7 @@ Mandators can use one or more PUCs to configure the use of the power that is bei
 
 The user story, in this case, would read like this:
 
-_I, as the creator of a mandate, need to limit the powers I assign to them, so I can control how they use them (e.g. where, when, how many times, etc.)._      
+_I, as the creator of a mandate, need to limit the powers I grant, so I can control how my mandatees use them (e.g. where, when, how many times, etc.)._      
 
 From this story the following *_business requirement_* can be drawn:
 
