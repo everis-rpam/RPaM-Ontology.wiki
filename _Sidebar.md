@@ -41,7 +41,7 @@
 
 **Testing** 
 
-* [Dataset examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/examples)
+* [Mandate Dataset](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/examples)
 * [SPARQL examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/queries)
 
 ### **Working Group Meetings**
