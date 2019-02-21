@@ -47,8 +47,12 @@
 
 ### **Working Group Meetings**
 
+* **20190221**
+  * [3rd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190221-WG_Meeting%233v0.1.pptx)
+  * 3rd WGM Report
+
 * **20190131**
-  * [2nd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190131-WG_Meeting%232v0.1.pptx)
+  * [2nd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190131-WG_Meeting%232v1.0.pptx)
   * [2nd WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190131-RPaM-WG_Meeting%232_Report.pdf)
 	
 * **20190110**
