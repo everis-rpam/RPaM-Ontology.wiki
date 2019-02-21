@@ -38,7 +38,6 @@
     * [EU Power Evidence Type](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
     * [EU Power Status](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
     * [EU Powers](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
-    * [SP-Information Requirements](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/PaM-IR-DED.ttl)
 
 **Testing** 
 
