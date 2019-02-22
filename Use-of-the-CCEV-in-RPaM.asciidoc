@@ -7,12 +7,12 @@ it is agnostic of the business domain where it will be applied.
 
 In RPaM the CCEV is used for two purposes:
 
-. To specify "information requirements" (`IR`), and
+. To define "service-specufuc information requirements" (`SIR`), and
 . To establish constraints (`C`).
 
-=== Information Requirements
+=== Service-specific Information Requirements
 
-You can think of an information requirement (`IR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
+You can think of a service-specific information requirement (`SIR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
 an organisation that is trusted (e.g. an official Register), or by a person (natural or legal) that acquires the responsibility of, when required and timely, 
 prove the authenticity and validity of the response.
 
@@ -20,20 +20,20 @@ prove the authenticity and validity of the response.
 
 A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints are used to either:
 
-. Scope one information requirement, in which case we name it an "Information Requirement Constraint" (`IRC`), or
-. Restrict an empowerment, in which case we name it a "Power Use Constraint" (`PUC`) .
+. Scope one information requirement, or
+. Restrict an empowerment.
 
-In the case the main actor is the Service Provider; in the second case, the eMandate Registry.
+In the first case the main actor is the Service Provider; in the second case, the eMandate Registry.
 
 === Case 1: eAuthorisation criteria
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-eAuthorisation.png[Cross-border eAuthorisation Use Case, width="600"]
 
-Let's see an example of a pair of "information requirement" cum related "constraint".
+Let's see an example of a pair of "service-specific information requirement" cum related "constraint".
 
-==== Example of a tuple (IR, C)
+==== Example of a tuple (SIR, C)
 
-* *_IR_*:
+* *_SIR_*:
 
 ** _Information Requirement_: What is the age of the person represented by the mandatee? 
 ** _Response value_: (a positive integer representing a number of years to be provided by a responder)
