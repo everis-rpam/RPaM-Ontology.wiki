@@ -7,12 +7,12 @@ it is agnostic of the business domain where it will be applied.
 
 In RPaM the CCEV is used for two purposes:
 
-. To define "service-specufuc information requirements" (`SIR`), and
+. To define "service information requirements" (`SIR`), and
 . To establish constraints (`C`).
 
-=== Service-specific Information Requirements
+=== Service Information Requirements
 
-You can think of a service-specific information requirement (`SIR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
+You can think of a service information requirement (`SIR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
 an organisation that is trusted (e.g. an official Register), or by a person (natural or legal) that acquires the responsibility of, when required and timely, 
 prove the authenticity and validity of the response.
 
@@ -29,7 +29,7 @@ In the first case the main actor is the Service Provider; in the second case, th
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-eAuthorisation.png[Cross-border eAuthorisation Use Case, width="600"]
 
-Let's see an example of a pair of "service-specific information requirement" cum related "constraint".
+Let's see an example of a pair of "service information requirement" cum related "constraint".
 
 ==== Example of a tuple (SIR, C)
 
@@ -45,7 +45,7 @@ Let's see an example of a pair of "service-specific information requirement" cum
 
 This example helps support the definition of an *_eAuthorisation criterion_* as "_a tuple composed of an information requirement and, optionally, a related constraint used to evaluate the right of a mandatee to use a Service_.
 
-Hence eAuthorisation criteria can be seen as filters or thresholds used for exclusion and admission purposes, e.g. to reject or accept the use of a service. Which is precisely how criteria are proposed to be used in RPaM by Service Providers with Service-specific requirements. A user story for this case could be the following:
+Hence eAuthorisation criteria can be seen as filters or thresholds used for exclusion and admission purposes, e.g. to reject or accept the use of a service. Which is precisely how criteria are proposed to be used in RPaM by Service Providers with Service requirements. A user story for this case could be the following:
 
 _I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will legitimately require to users acting on behalf of another person, so I can evaluate its right to use my service._ 
 
