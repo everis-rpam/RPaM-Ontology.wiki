@@ -183,6 +183,6 @@ The following fragment of code shows how to implement a PUC.
 
 # ... etc. See examples of mandator's and mandatee's constraints in the folder 07-Testing/examples
 ----
-Notice that the element `ccev.CriterionProperty` needs to refer to where the PUC is defined as a concept (the range of the element `ccev:type` is a link:https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System[SKOS Concept]). These concepts are defined in a link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMeeConstraintType.ttl[code list] (see also this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMee-PowerConstraints.xlsx[spread-sheet]).
+Notice that the constraint needs to refer to where it as been defined as a concept (the range of the element `ccev:type` is a link:https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System[SKOS Concept]). These concepts are defined in a link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMeeConstraintType.ttl[code list] (see also this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMee-PowerConstraints.xlsx[spread-sheet]).
 
 As a rule "_implementations of a PUC must use this code list to refer to the type of constraint being implemented_".
