@@ -42,5 +42,5 @@ This is a proposal that will need thorough reflection, policy drafting and most 
 
 *_See also..._*
 
-_For more details on how RPaM approaches this proposal see link:[the use of eCertis in RPaM]._
+_For more details on how RPaM approaches this proposal see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM[the use of eCertis in RPaM]._
 
