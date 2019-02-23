@@ -1,5 +1,5 @@
 If the data and services that interoperate are based on common EU legislation and agreed
-processes and instruments footnote:[_Instrument_ is used here in a broad sense, meaning and ad-hoc legal and technical solution to ensure the responsibilities and business
+processes and instruments footnote::[_Instrument_ is used here in a broad sense, meaning and ad-hoc legal and technical solution to ensure the responsibilities and business
 capabilities of the stakeholders supporting the systems that interoperate.], it should possible to have common service models, so that one MS recognises the validity and authenticity of the information provided by another MS, as if it were provided by an authority of its own country. 
 
 In the context of the European Union, this harmonisation should be possible, at least for common public administrative procedures footnote:[One example could be the actions in front of public administrations described in the proposal of a Single Digital Gateway
