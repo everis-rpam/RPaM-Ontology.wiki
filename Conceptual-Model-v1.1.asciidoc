@@ -27,7 +27,7 @@ image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularie
 * Associations between Classes are represented as unidirectional arrows to keep the diagrams simple. However, when the association is bi-directional it is indicated with two predicates and the second one is enclosed with parenthesis "()". In the OWL-TTL these are declared as "inverse" properties.
 
 
-== Mandate link:##conceptual-model-diagrams[↑]
+== Mandate link:#conceptual-model-diagrams[↑]
 
 General view of the Classes and relations of the Mandate.
 
