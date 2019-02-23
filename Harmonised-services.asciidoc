@@ -23,7 +23,7 @@ Non-harmonised services should also be brought into the "ring of trust" progress
 
 *_Definition_*
 
-_In regards to the RPaM Ontology, we state that two or more_ *_services are harmonised when 1) they have identical eAuthorisation criteria, and 2) the responses to these can be conveyed in a mandate._*
+_In regards to the RPaM Ontology, we state that two or more_ *_services are harmonised when 1) they have identical mandatee eAuthorisation criteria, and 2) the responses to these can be conveyed in a mandate._*
 
 *_See also..._*
 
