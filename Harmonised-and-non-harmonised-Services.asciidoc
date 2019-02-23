@@ -21,7 +21,7 @@ In both cases the the system providing the service (the service provider, or SP)
 
 *_Definition_*
 
-_In regards to the RPaM Ontology, we state that two or more *services are harmonised when 1) they have identical service information requirements and constraints, and 2) the responses to these can be conveyed in a mandate.*_
+_In regards to the RPaM Ontology, we state that two or more_ *_services are harmonised when 1) they have identical service information requirements and constraints, and 2) the responses to these can be conveyed in a mandate._*
 
 Non-harmonised services should also be brought into the "ring of trust" progressively. Hence RPaM puts forward solutions for the non-harmonised service providers to define service-specific information requirements and constraints. Let us call them "eAuthorisation criteria". The RPaM ontology provides also eBusiness Document placeholders to convey these criteria. _For more information about Service Information Requirements and Constraints see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Use-of-the-CCEV-in-RPaM[the use of the CCEV in RPaM]._
  
