@@ -64,6 +64,7 @@
 * [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
 * [Use of eCertis in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM)
 
+*Please contribute!*
 
 ### **Resources**
 
