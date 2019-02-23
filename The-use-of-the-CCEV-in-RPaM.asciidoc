@@ -180,3 +180,8 @@ link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings
 
 # ... etc. See examples of mandator's and mandatee's constraints in the folder 07-Testing/examples
 ----
+
+=== Where do eACs and PUC go ?
+
+. Constraints on the use of powers (Power Use Contraints, or POC) are defined in the Mandate. See the diagram link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#mandate-[Mandate], in the link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1[RPaM Conceptual Data Model] to understand the relation between PUC and the mandate and their role in the RPaM Ontology.
+
