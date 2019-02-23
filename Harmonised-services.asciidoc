@@ -17,7 +17,7 @@ committing to interoperate. Harmonised services can be seen as services that are
 
 Users should be able to access services regardless of the MS where the service is implemented. Hence, it is necessary to distinguish between systems that provide “harmonised” services and those that do not.
 
-In both cases the the system providing the service (the service provider, or SP) needs to rely on the data provided by a cross-border source of truth (e.g. a Register, a recognised data base, other authoritative sources).
+In both cases the one providing the service (the service provider, or SP) needs to rely on the data provided by a cross-border source of truth (e.g. a Register, a recognised data base, other authoritative sources).
 
 *_Definition_*
 
