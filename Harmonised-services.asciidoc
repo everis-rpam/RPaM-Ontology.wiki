@@ -33,7 +33,10 @@ In time, instruments such as eIDAS Regulation and the eIDAS infrastructure (and 
 
 From the interoperability perspective, there is yet an organisational aspect footnote:[*_Organisational interoperability_*: See the definition of "organisational interoperability" in the link:https://ec.europa.eu/isa2/eif_en[EIF] (European Interoperability Framework)] that needs to be considered. The possibility that any service defines its own specific eAuthorisation criteria may end up in a so high number of heterogeneous criteria that it would be impossible to manage them on the end-user side. If the criteria between cross-border services cannot somehow be easily "mapped" the burden imposed on the user and the administrations will be too high, and the interoperability crippled.
 
-In ISA2 there is a reusable solution that copes with exactly this situation: link:https://joinup.ec.europa.eu/collection/ict-standards-procurement/eprocurement[eCertis]. In RPaM we propose to use eCertis as the tool 1) for the Service Providers to define and manage eAuthorisation criteria (eAC management), and 2) for the eMandate Registries to define constraints on the use of powers (PUC management). This is a proposal that will need thorough reflection, policy drafting and most probably legal support. 
+In ISA2 there is a reusable solution that copes with exactly this situation: link:https://joinup.ec.europa.eu/collection/ict-standards-procurement/eprocurement[eCertis]. In RPaM we propose to use eCertis as the tool:
+
+. _For the Service Providers to define and manage eAuthorisation criteria (eAC management), and _
+. _For the eMandate Registries to define constraints on the use of powers (PUC management). This is a proposal that will need thorough reflection, policy drafting and most probably legal support. _
 
 *_See also..._*
 
