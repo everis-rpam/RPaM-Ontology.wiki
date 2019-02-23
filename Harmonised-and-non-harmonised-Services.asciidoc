@@ -1,5 +1,5 @@
 If the data and services that interoperate are based on common EU legislation and agreed
-processes and instruments, it should possible to have common service models, so that one MS recognises the validity and authenticity of the information provided by another MS, as if it were provided by an authority of its own country. 
+processes and instruments footnote::[_Instrument_ is used here in a broad sense, meaning and ad-hoc legal and technical solution to ensure the responsibilities and business capabilities of the stakeholders supporting the systems that interoperate.], it should possible to have common service models, so that one MS recognises the validity and authenticity of the information provided by another MS, as if it were provided by an authority of its own country. 
 
 In the context of the European Union, this harmonisation should be possible, at least for common public administrative procedures footnote:[One example could be the actions in front of public administrations described in the proposal of a Single Digital Gateway
 Regulation (SDGR). 
@@ -16,9 +16,9 @@ In regards to the RPaM Ontology, we state that two or more _services are harmoni
 Non-harmonised services should also be brought into the "ring of trust" progressively. Hence RPaM puts forward solutions for the non-harmonised service providers to define service-specific information requirements and constraints. Let us call them "eAuthorisation criteria". The RPaM ontology provides also eBusiness Document placeholders to convey these criteria. 
 
 [Tip]
-====
-*_For more information about Service Information Requirements and Constraints see this piece of documentation link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]_*
-==== 
+----
+_For more information about Service Information Requirements and Constraints see this piece of documentation link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]_
+---- 
 
 In time, instruments such as eIDAS Regulation and the eIDAS infrastructure (and other alike, some to be defined), should be sufficient for non-harmonised services, both public and private, to jump onto the "ring-of-trust".
 
@@ -26,7 +26,7 @@ From the interoperability perspective, there is yet an organisational aspect foo
 
 In ISA2 there is a reusable solution that copes with exactly this situation: link:https://joinup.ec.europa.eu/collection/ict-standards-procurement/eprocurement[eCertis]. In RPaM we propose to use eCertis as the tool 1) for the Service Providers to define and manage eAuthorisation criteria (eAC management), and 2) for the eMandate Registries to define constraints on the use of powers (PUC management). This is a proposal that will need thorough reflection, policy drafting and most probably legal support. 
 
-[Tip]
+[Note]
 ====
-*_For more details on how RPaM approaches this proposal see this piece of documentation link:[Use of eCertis in RPaM]._
+_For more details on how RPaM approaches this proposal see this piece of documentation link:[Use of eCertis in RPaM]._
 ==== 
