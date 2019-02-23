@@ -60,7 +60,9 @@
 
 ### **Articles**
 
+* [Harmonised and non-harmonised services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-and-non-harmonised-Services)
 * [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/Use-of-the-CCEV-in-RPaM)
+
 
 ### **Resources**
 
