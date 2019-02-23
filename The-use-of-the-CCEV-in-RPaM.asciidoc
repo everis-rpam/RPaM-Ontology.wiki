@@ -94,7 +94,7 @@ From this story the following *_business requirement_* can be drawn:
 
 === Implementation of eAuthorisation criteria
 
-One eAuthorisation Criteria, a tuple (IR, C), can be realised as an individual of the class link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#ccev-[ccev:Criterion].
+eAuthorisation criteria (eAC, tuples of information requirement cum optional constraint) go in the eBusiness Documents along with the mandate. In these documents they are realisations (i.e. individuals or instances) of the class link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#ccev-[ccev:Criterion]. In this link:[example] you will find how an eMandate Request sent by a non-harmonised service specifies one of such eAC. This other link:[example] contains the response.
 
 Notice that:
 
@@ -106,7 +106,7 @@ Notice that:
 * One criterion can refer to multiple legal basis (class `ccev:Legislation`); 
 * The veracity of one criterion can be supported by means of one or more references to evidences.
 
-The fragment of code below is an example of IRC in an eMandateRequest:
+The fragment of code below is an example of an eAC in an eMandateRequest:
 
 [code, ttl]
 ----
@@ -159,9 +159,12 @@ Response submitted back by the eMandate Registry.
 ----
 
 === Implementation of a PUC
+Constraints on the use of powers (Power Use Contraints, or PUC) are defined in the Mandate. See the diagram link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#mandate-[Mandate], in the link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1[RPaM Conceptual Data Model] to understand the relation between PUC and the mandate and their role in the RPaM Ontology. In this 
+link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/07-Testing/examples/Mandates-Dataset-example-1.ttl[example] of mandate dataset you can see how the PUC are defined as _mandatorConstraint_ and _mandateeConstraint_ object properties linking the mandate `rpam:Power` to the `ccev:CriterionProperty` (where the constraint and the associated datum are defined).
 
-In RPaM PUCs are currently defined as a link:https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System[SKOS-XL] 
-link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMeeConstraintType.ttl[code list]. See also this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMee-PowerConstraints.xlsx[spread-sheet]. Implementations of a PUC must use this code list to refer to the type of constraint being implemented. The fragment of code below shows how individuals of PUCs can be instantiated using the Turtle syntax:
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/PUC_location.png[PUC location]
+
+The following fragment of code shows how to implement a PUC.
 
 [code, ttl]
 ----
@@ -180,16 +183,9 @@ link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings
 
 # ... etc. See examples of mandator's and mandatee's constraints in the folder 07-Testing/examples
 ----
+Notice that the element `ccev.CriterionProperty` needs to refer to where the PUC is defined as a concept (a 
+link:link:https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System[SKOS Concept], to be precise).
 
-=== Where do PUC and eAC go ?
+link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMeeConstraintType.ttl[code list] (see also this link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri/MorMee-PowerConstraints.xlsx[spread-sheet]).
 
-==== PUC location 
-
-Constraints on the use of powers (Power Use Contraints, or PUC) are defined in the Mandate. See the diagram link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#mandate-[Mandate], in the link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1[RPaM Conceptual Data Model] to understand the relation between PUC and the mandate and their role in the RPaM Ontology. In this 
-link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/07-Testing/examples/Mandates-Dataset-example-1.ttl[example] of mandate dataset you can see how the PUC are defined as _mandatorConstraint_ and _mandateeConstraint_ object properties linking the mandate `rpam:Power` to the `ccev:CriterionProperty` (where the constraint and the associated datum are defined).
-
-https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/PUC_location.png
-
-==== eAC location
-
-eAuthorisation criteria (eAC, tuples of information requirement cum optional constraint) go in the eBusiness Documents along with the mandate. In these documents they are realisations (i.e. individuals or instances) of the class `ccev:Criterion`. In this link:[example] you will find how an eMandate Request sent by a non-harmonised service specifies one of such eAC. This other link:[example] contains the response.
+As a rule "_implementations of a PUC must use this code list to refer to the type of constraint being implemented_".
