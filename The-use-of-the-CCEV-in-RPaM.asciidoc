@@ -53,9 +53,9 @@ Let's see an example of a pair of "service information requirement" cum related 
 
 This example helps support the definition of an *_eAuthorisation criterion_* as "_a tuple composed of an information requirement and, optionally, a related constraint used to evaluate the right of a mandatee to use a Service_.
 
-Hence eAuthorisation criteria can be seen as filters or thresholds used for exclusion and admission purposes, e.g. to reject or accept the use of a service. Which is precisely how criteria are proposed to be used in RPaM by Service Providers with Service requirements. A user story for this case could be the following:
+Hence eAuthorisation criteria can be seen as filters or thresholds used for exclusion and admission purposes, e.g. to reject or accept the use of a service. Which is precisely how criteria are proposed to be used in RPaM by Service Providers with Service-specific information requirements. A user story for this case could be the following:
 
-_I, as a Service Provider responsible of the governance of a concrete service, want to establish which are the data that I will legitimately require to users acting on behalf of another person, so I can evaluate its right to use my service._ 
+_I, as a Service Provider responsible of the governance of a concrete service with specific information requirements and related constraints, want to establish which are the data that I will legitimately require to users acting on behalf of another person, so I can evaluate its right to use my service._ 
 
 From this story two *_business requirements_* can be derived:
 
@@ -64,6 +64,10 @@ From this story two *_business requirements_* can be derived:
 * _"A Service Provider must be able to cite the legal basis that supports an eAuthorisation criterion."_
 
 The CCEV caters for both business requirements.
+
+*_See also..._*
+
+_For more details see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-and-non-harmonised-Services[harmonised and non-harmonised services]._
 
 === Case 2: Limitations of the use of powers (Power Use Constraints, PUC)
 
