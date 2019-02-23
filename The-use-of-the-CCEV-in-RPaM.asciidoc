@@ -71,7 +71,7 @@ _For more details see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Har
 
 === Case 2: Limitations of the use of powers (Power Use Constraints, PUC)
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-PUC.png[Power Use Limitation Use Case, width="600", align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-PUC.png[Power Use Limitation Use Case, width="500" align="centre"]
 
 ==== Example of a PUC
 
@@ -96,7 +96,7 @@ From this story the following *_business requirement_* can be drawn:
 
 eAuthorisation criteria (eAC, tuples of information requirement cum optional constraint) go in the eBusiness Documents along with the mandate. In those documents, they are realisations (i.e. individuals or instances) of the class link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#ccev-[ccev:Criterion]. In this link:[example] you will find how an eMandate Request sent by a non-harmonised service specifies one of such eAC. This other link:[example] contains the response.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/eAC_location.png[eAC location]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/eAC_location.png[eAC location, width="500"]
 
 For the representation of the Criterion class see the 
 link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#CCEV-[CCEV diagram] and notice that:
