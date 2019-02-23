@@ -1,8 +1,8 @@
- *_Disclaimer_*
+*_Disclaimer_*
 
- _The information and views set out in this publication are those of the author(s) and do not necessarily reflect the official opinion of the European Commission. The Commission does not guarantee the accuracy of the data included in this document. Neither the Commission nor any person acting on the Commission’s behalf may be held responsible for the use which may be made of the information contained therein._
+_The information and views set out in this publication are those of the author(s) and do not necessarily reflect the official opinion of the European Commission. The Commission does not guarantee the accuracy of the data included in this document. Neither the Commission nor any person acting on the Commission’s behalf may be held responsible for the use which may be made of the information contained therein._
 
- _(c) European Union, 2019_
+_(c) European Union, 2019_
 	
 link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
 "Core Criterion and Core Evidence Vocabulary". The CCEV is a conceptual data model maintained by the 
