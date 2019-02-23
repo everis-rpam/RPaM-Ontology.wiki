@@ -94,7 +94,7 @@ From this story the following *_business requirement_* can be drawn:
 
 === Implementation of eAuthorisation criteria
 
-eAuthorisation criteria (eAC, tuples of information requirement cum optional constraint) go in the eBusiness Documents along with the mandate. In these documents they are realisations (i.e. individuals or instances) of the class link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#ccev-[ccev:Criterion]. In this link:[example] you will find how an eMandate Request sent by a non-harmonised service specifies one of such eAC. This other link:[example] contains the response.
+eAuthorisation criteria (eAC, tuples of information requirement cum optional constraint) go in the eBusiness Documents along with the mandate. In those documents, they are realisations (i.e. individuals or instances) of the class link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#ccev-[ccev:Criterion]. In this link:[example] you will find how an eMandate Request sent by a non-harmonised service specifies one of such eAC. This other link:[example] contains the response.
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/eAC_location.png[eAC location]
 
