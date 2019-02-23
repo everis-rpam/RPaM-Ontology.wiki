@@ -35,8 +35,10 @@ From the interoperability perspective, there is yet an organisational aspect foo
 
 In ISA2 there is a reusable solution that copes with exactly this situation: link:https://joinup.ec.europa.eu/collection/ict-standards-procurement/eprocurement[eCertis]. In RPaM we propose to use eCertis as the tool:
 
-. _For the Service Providers to define and manage eAuthorisation criteria (eAC management), and _
-. _For the eMandate Registries to define constraints on the use of powers (PUC management). This is a proposal that will need thorough reflection, policy drafting and most probably legal support. _
+. For the Service Providers to define and manage eAuthorisation criteria (eAC management), and 
+. For the eMandate Registries to define constraints on the use of powers (PUC management). 
+
+This is a proposal that will need thorough reflection, policy drafting and most probably legal support. It is also al challenge for eCertis!
 
 *_See also..._*
 
