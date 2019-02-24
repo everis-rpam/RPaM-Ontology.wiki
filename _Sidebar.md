@@ -58,6 +58,6 @@
   * [1st WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
   * [1st WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-RPaM-WG_Meeting%231_Report.pdf)
 
-### [**Articles**](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)**
+### [Articles](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
 
-### [**Bibliographic resources**](https://www.zotero.org/groups/2293235/rpam-wg)
+### [Bibliographic resources](https://www.zotero.org/groups/2293235/rpam-wg)
