@@ -1,6 +1,6 @@
 This section  compiles a series of short pieces of documentation about "topics" related to the development of the RPaM project.
 
-Most of the content therein are just proposals for the development and functioning of the "RPaM Use Case 01: cross-border eAuthorisation_ (see this link:https://joinup.ec.europa.eu/document/3-description-cross-border-scenarios-emandates[document] for more details on the RPaM Use Cases and Scenarios)".
+Most of the content therein are just proposals for the development and functioning of the "RPaM Use Case 01: _cross-border eAuthorisation_ (see this link:https://joinup.ec.europa.eu/document/3-description-cross-border-scenarios-emandates[document] for more details on the RPaM Use Cases and Scenarios)".
 
 The articles are intended to be short and quite straight-to-the-point. Though quite self-contained, the list below sets a recommended order of reading.
 
