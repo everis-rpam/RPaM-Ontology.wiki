@@ -10,7 +10,7 @@ The articles are intended to be short and quite straight-to-the-point. Though qu
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]
 
-** _Abstract: Use of the Criterion model for the instantiation of information requeriemnts and constraints._
+** _Abstract: Use of the Criterion model for the definition of information requirements and constraints._
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]
 
