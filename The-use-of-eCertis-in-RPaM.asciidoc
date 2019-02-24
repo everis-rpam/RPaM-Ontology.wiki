@@ -42,9 +42,9 @@ But what would be the features that a new business-agnostic and cross-domain *_e
 
 ==== e-Certis-3 features
 
-The new e-Certis-3 should cover at least the features listed below. Let us focus for now on *_public services_* footnote:[*_Focus on Public Services_*: How private Service Providers (SP) could use eCertis-3 would need an analysis not yet done.] 
+The new e-Certis-3 should cover at least the features listed below. Let us focus for now on *_public services_* footnote:[*_Focus on Public Services_*: How private Service Providers (SP) could use eCertis-3 would need an analysis not yet done.]: 
 
-. Domain Management (DM): creation and update of a new business domain;
+. Domain Management (DM): creation and update of a new business domain; e.g. "RPaM";
 . Agent Profile and User Management (AP&UM): definition and management of new profiles and users; e.g. Service Provider and eMandate Registry profiles and users;
 .. Criterion Property Manager (CPM): creation and update of properties; e.g. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM#case-2-limitations-of-the-use-of-powers-power-use-constraints-puc[PUC];
 .. CPM Discovery: search and reuse of Criterion Properties;
