@@ -6,19 +6,19 @@ The articles are intended to be short and quite straight-to-the-point. Though qu
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services[Harmonised (and non-harmonised) services]
 
-** _Abstract: Definition of how a _harmonised_ service is to be understood from the perspective of the RPaM ontology._
+** _Abstract: definition of how a _harmonised_ service is to be understood from the perspective of the RPaM ontology._
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]
 
-** _Abstract: Use of the Criterion model for the definition of information requirements and constraints._
+** _Abstract: use of the Criterion model for the definition of information requirements and constraints._
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]
 
-** _Abstract: Examples of how to implement eAC criteria and PUC criterion properties._
+** _Abstract: examples of how to implement eAC criteria and PUC criterion properties._
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM[Use of e-Certis in RPaM]
 
-** _Abstract: The need for a central repository, like e-Certis, to harmonise criteria amongst cross-boder  Services._
+** _Abstract: need for a central repository, like e-Certis, to harmonise criteria amongst cross-boder  Services._
 
 . (more forthcomming...)
 
