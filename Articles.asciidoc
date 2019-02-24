@@ -18,7 +18,7 @@ The articles are intended to be short and quite straight-to-the-point. Though qu
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM[Use of e-Certis in RPaM]
 
-** _Abstract: need for a central repository, like e-Certis, to harmonise criteria amongst cross-boder  Services._
+** _Abstract: need for a central repository, like e-Certis, to harmonise criteria amongst cross-border Services._
 
 . (more forthcomming...)
 
