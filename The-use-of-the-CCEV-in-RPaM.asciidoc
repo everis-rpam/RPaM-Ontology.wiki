@@ -69,7 +69,7 @@ The CCEV caters for both business requirements.
 
 *_See also..._*
 
-_For more details see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-and-non-harmonised-Services[harmonised and non-harmonised services]._
+_For more details see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services[harmonised and non-harmonised services]._
 
 === Case 2: Limitations of the use of powers (Power Use Constraints, PUC)
 
