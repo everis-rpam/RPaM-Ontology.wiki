@@ -39,7 +39,7 @@ They are intended to be short and quite straigt-to-the point. Though quite self-
 ** _Other projects mentioned in this article:_ 
 
 *** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis Repository].
-*** The European Single Procurement Document (link:https://github.com/ESPD[ESPD]) 
+*** The link:https://github.com/ESPD[European Single Procurement Document] (ESPD) 
 
 . (more forthcomming...)
 
