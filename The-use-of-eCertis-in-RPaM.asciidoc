@@ -46,8 +46,8 @@ The new e-Certis-3 should cover at least the features listed below. Let us focus
 
 . Domain Management (DM): creation and update of a new business domain; e.g. "RPaM";
 . Agent Profile and User Management (AP&UM): definition and management of new profiles and users; e.g. Service Provider and eMandate Registry profiles and users;
-.. Criterion Property Manager (CPM): creation and update of properties; e.g. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM#case-2-limitations-of-the-use-of-powers-power-use-constraints-puc[PUC];
-.. CPM Discovery: search and reuse of Criterion Properties;
+. Criterion Property Manager (CPM): creation and update of properties; e.g. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM#case-2-limitations-of-the-use-of-powers-power-use-constraints-puc[PUC];
+. CPM Discovery: search and reuse of Criterion Properties;
 . Criterion Manager (CM): creation and update of criteria; e.g. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM#case-1-eauthorisation-criteria[eAC]. Each new criterion would have to be "anchored" to a pre-existing EU criterion. Only authorised MS roles should be able to manage the MS  criteria. The Criterion Manager would discover and reuse Criterion Property base on the previous features;
 . Criteria Discovery: search and reuse of existing criteria;
 . Reference Data Center: for the management of thesauri, taxonomies, code lists and other controlled vocabularies needed during the definition of Criterion Properties and Criteria (by any of the profiles defined in this domain).
