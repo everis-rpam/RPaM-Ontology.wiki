@@ -4,7 +4,7 @@ _The information and views set out in this publication are those of the author a
 
 _© European Union, 2019_
 
-== The use of the Core Criterion and Evidence Vocabulary in RPaM
+== The use of the CCEV in RPaM
 _author: Enric Staromiejski, everis_
 
 link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
