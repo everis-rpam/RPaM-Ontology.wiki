@@ -60,4 +60,4 @@
 
 ### [Articles](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
 
-### [Bibliographic resources](https://www.zotero.org/groups/2293235/rpam-wg)
+### [References](https://www.zotero.org/groups/2293235/rpam-wg)
