@@ -58,14 +58,6 @@
   * [1st WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
   * [1st WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-RPaM-WG_Meeting%231_Report.pdf)
 
-### **[Articles](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)**
+### [**Articles**](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)**
 
-* [Harmonised services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
-* [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
-* [eAC & PUC implementation](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
-* [Use of e-Certis in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM)
-* *_Please contribute!_*
-
-### **Resources**
-
-* [**Zotero RPaM**](https://www.zotero.org/groups/2293235/rpam-wg)
+### [**Bibliographic resources**](https://www.zotero.org/groups/2293235/rpam-wg)
