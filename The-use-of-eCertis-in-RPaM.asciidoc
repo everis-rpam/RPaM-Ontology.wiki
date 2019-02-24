@@ -20,9 +20,9 @@ The description of what e-Certis-2 is _does not_ clarifies that:
 . Both the e-Certis and ESPD data models are based on "Criteria", and what are actually "mapped" are the criteria not the documents conveying them;
 . Both models reuse the Core Criterion and Evidence Vocabulary (the CCEV).
 
-The figure below, taken from the e-Certis link:http://ec.europa.eu/DocsRoom/documents/18423/attachments/1/translations/en/renditions/pdf[brochure] gives a hint about that (notice the three criteria at the bottom center of the image).
+The figure below, taken from the e-Certis link:http://ec.europa.eu/DocsRoom/documents/18423/attachments/1/translations/en/renditions/pdf[brochure], gives a hint about that (notice the three criteria at the bottom center of the image).
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/e-CertisSolvesThis.png[eAC location, width="550", align="center"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/eCertisSolvesThis.png[eAC location, width="550", align="center"]
 
 One relevant aspect to know about e-Certis is that it is the result of a legal mandate set in the link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32014L0024[Directive 2014/24/EU]:
 
