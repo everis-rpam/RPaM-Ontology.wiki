@@ -30,7 +30,7 @@ One relevant aspect to know about e-Certis is that it is the result of a legal m
 
 The information referred to in this paragrpah are the *_criteria_* each MS defines and the documentary evidences where these criteria can be found.
 
-Another crucial aspect is that MS cannot define criteria that are not "specialisations" of the ones defined in the EU Directive. In other words, each criterion has a "parent" criterion at the EU level. And this is what makes possible to identify criteria between MS and "map" the appropriate (e)Evidences used in different MS.
+Another crucial aspect is that MS cannot define criteria that are not "specialisations" of the ones defined in the EU Directive. In other words, each criterion has a "parent" criterion at the EU level. And this is what makes possible to identify criteria between MS and "map" the appropriate evidences used in different MS.
 
 === e-Certis and RPaM
 
