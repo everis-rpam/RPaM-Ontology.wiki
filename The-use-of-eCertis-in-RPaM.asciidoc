@@ -38,19 +38,19 @@ Since very early, when analysing the development of e-Certis-2, it was cristal c
 
 RPaM (and at least three other projects) supply now an opportunity for the ISA2 programme to revamp e-Certis in the way forward this vision.
 
-But what would be the features that a new business-agnostic and cross-domain *_e-Certis-3_* should implement?
+But what would be the features that a new business-agnostic and cross-domain *_e-Certis-3_* should implement (so RPaM could take leverage of e-Certis!)?
 
 ==== e-Certis-3 features
 
-The new e-Certis-3 should cover at least the features listed below. Let us focus for now on *_public_* services. How private Service Providers (SP) could use eCertis-3 would need an analysis not yet done.
+The new e-Certis-3 should cover at least the features listed below. Let us focus for now on *_public services_* footnote:[*_Focus on Public Services_*: How private Service Providers (SP) could use eCertis-3 would need an analysis not yet done.] 
 
 . Domain Management (DM): creation and update of a new business domain;
-. Agent Profile and User management: definition and management of new profiles and users; e.g. Service Provider and eMandate Registry profiles and users;
+. Agent Profile and User Management (AP&UM): definition and management of new profiles and users; e.g. Service Provider and eMandate Registry profiles and users;
 .. Criterion Property Manager (CPM): creation and update of properties; e.g. PUC;
 .. CPM Discovery (search and reuse of Criterion Properties);
-. Criterion Manager (CM): creation and update of criteria; e.g. eAC. Each new criterion would have to be "anchored" to a pre-existing EU criterion. Only authorised MS roles should be able to manage the MS  criteria. The Criterion manager would discover and reuse Criterion Property base on the previous features;
+. Criterion Manager (CM): creation and update of criteria; e.g. eAC. Each new criterion would have to be "anchored" to a pre-existing EU criterion. Only authorised MS roles should be able to manage the MS  criteria. The Criterion Manager would discover and reuse Criterion Property base on the previous features;
 . Criteria Discovery: search and reuse of existing criteria;
 . Reference Data Center: for the management of thesauri, taxonomies, code lists and other controlled vocabularies needed during the definition of Criterion Properties and Criteria (by any of the profiles defined in this domain).
 . Common Interoperability Intefaces:
 .. For the Reference Data Center: Service Oriented solution for the creation and management of lists of Reference Data used in this business domain (EU Thesauri, Taxonomies and Code Lists from the link:https://publications.europa.eu/en/web/eu-vocabularies/[EU Vocabularies] mantained by the link:https://publications.europa.eu/en/home[OP] (the Publications Office of the European Union). Beware that the reference data is maintained by the authority that defined them, and the maintenance of the _artefacts_ containing the reference data is in charge of the OP. eCertis would only _point at_ the source of the _artefacts_ (OP EU Vocabularies);
-.. Criterion Delivery Service: Service Oriented solution for the discovery and retrieval of Criterion and Criterion Properties; e.g. by the EU Catalogue of Services, so Service Providers (SP) can discover and reuse the criteria and properties in their definition of Services based on the Core Public Service Vocabulary.
+.. Criterion Delivery Service: Service Oriented solution for the discovery and retrieval of Criterion and Criterion Properties; e.g. by the link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services], so Service Providers (SP) can discover and reuse the criteria and properties in their definition of Services based on the Core Public Service Vocabulary.
