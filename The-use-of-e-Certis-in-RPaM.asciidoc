@@ -4,7 +4,7 @@ _The information and views set out in this publication are those of the author a
 
 _© European Union, 2019_
 
-== The use of eCertis in RPaM
+== The use of e-Certis in RPaM
 _author: Enric Staromiejski, everis_
 
 *_(In preparation...)_*
