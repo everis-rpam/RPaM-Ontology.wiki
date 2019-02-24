@@ -6,7 +6,7 @@ The articles are intended to be short and quite straight-to-the-point. Though qu
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services[Harmonised (and non-harmonised) services]
 
-** _Content_: Definition of what a _harmonised_ service is understood from the perspective of the RPaM ontology. 
+** _Content_: Definition of how a _harmonised_ service is to be understood from the perspective of the RPaM ontology. 
 
 ** _Other projects mentioned in this article:_ 
 
