@@ -4,15 +4,20 @@ _The information and views set out in this publication are those of the author a
 
 _© European Union, 2019_
 
-== Implementation of eAuthorisation criteria
+== Implementation of eAC and PUC
 _author: Enric Staromiejski, everis_
+
+=== Implementation of eAuthorisation criteria
 
 eAuthorisation criteria (eAC, tuples of information requirement cum optional constraint) go in the eBusiness Documents along with the mandate. In those documents, they are realisations (i.e. individuals or instances) of the class link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#ccev-[ccev:Criterion]. In this link:[example] you will find how an eMandate Request sent by a non-harmonised service specifies one of such eAC. This other link:[example] contains the response.
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/eAC_location.png[eAC location, width="550", align="center"]
 
-For the representation of the Criterion class see the 
-link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#CCEV-[CCEV diagram] and notice that:
+For a better understanding of how to implement eAC as criteria let us recall how the Core Criterion and Evidence Vocabulary looks like: 
+
+image::https://github.com/everis-rpam/RPaM-Ontology/raw/v1.1.0/02-Conceptual_Data_Model/img/Criterion.png[CCEV]
+
+*_Notice that_*
 
 * One criterion is composed of at least one group of criterion properties;
 * One criterion property can be a `ccev:informationRequirement` asking for one, and only one, value amongst the possible types defined in the class `ccev:CriterionPropertyDatum`;
@@ -22,7 +27,7 @@ link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1#CCE
 * One criterion can refer to multiple legal basis (class `ccev:Legislation`); 
 * The veracity of one criterion can be supported by means of one or more references to evidences.
 
-The fragment of code below is an example of an eAC in an eMandateRequest:
+Now we look at the fragment of code below, which is an example of an eAC in an eMandateRequest:
 
 [code, ttl]
 ----
