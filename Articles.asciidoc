@@ -11,9 +11,6 @@ They are intended to be short and quite straigt-to-the point. Though quite self-
 ** _Other projects mentioned in this article:_ 
 
 *** The link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services];
-*** The link:https://joinup.ec.europa.eu/solution/core-public-service-vocabulary[Core Public Service Vocabulary] (CPVS);
-*** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis Repository].
-
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]
 
 ** _Content_: Use of the Criterion model for the instantiation of information requeriemnts and constraints.
@@ -40,6 +37,9 @@ They are intended to be short and quite straigt-to-the point. Though quite self-
 
 *** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis Repository].
 *** The link:https://github.com/ESPD[European Single Procurement Document] (ESPD) 
+*** The link:https://joinup.ec.europa.eu/solution/core-public-service-vocabulary[Core Public Service Vocabulary] (CPVS);
+*** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis Repository].
+*** The link:https://publications.europa.eu/en/web/eu-vocabularies/[EU Vocabularies] (link:https://publications.europa.eu/en/home[OP])
 
 . (more forthcomming...)
 
