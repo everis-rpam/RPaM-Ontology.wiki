@@ -62,8 +62,8 @@
 
 * [Harmonised services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
 * [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
-* [Implementation of eAC and PUC](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
-* [Use of eCertis in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM)
+* [eAC & PUC Implementation](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
+* [Use of e-Certis in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM)
 * *_Please contribute!_*
 
 ### **Resources**
