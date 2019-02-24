@@ -27,7 +27,7 @@ image::https://github.com/everis-rpam/RPaM-Ontology/raw/v1.1.0/02-Conceptual_Dat
 * One criterion can refer to multiple legal basis (class `ccev:Legislation`); 
 * The veracity of one criterion can be supported by means of one or more references to evidences.
 
-Now we look at the fragment of code below, which is an example of an eAC in an eMandateRequest:
+Now we can look at the fragment of code below, which is an example of an eAC in an eMandateRequest:
 
 [code, ttl]
 ----
