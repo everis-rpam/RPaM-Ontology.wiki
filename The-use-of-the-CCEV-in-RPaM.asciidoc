@@ -91,3 +91,7 @@ _I, as the creator of a mandate, need to limit the powers I grant, so I can cont
 From this story the following *_business requirement_* can be drawn:
 
 * _"A mandator must be able to impose limitations on the use of the powers I allocate; e.g. temporal, financial, territorial, administrative, frequency of use constraints, etc."_
+
+*_See also..._*
+
+_For details on how to implement eAC and PUC see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]_
