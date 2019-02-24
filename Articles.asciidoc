@@ -10,7 +10,7 @@ The articles are intended to be short and quite straight-to-the-point. Though qu
 
 ** _Other projects mentioned in this article:_ 
 
-*** The link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services]
+*** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis] Repository
 
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]
 
@@ -36,7 +36,7 @@ The articles are intended to be short and quite straight-to-the-point. Though qu
 
 ** _Other projects mentioned in this article:_ 
 
-*** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis Repository]
+*** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis] Repository
 *** The link:https://github.com/ESPD[European Single Procurement Document] (ESPD) 
 *** The link:https://joinup.ec.europa.eu/solution/core-public-service-vocabulary[Core Public Service Vocabulary] (CPVS)
 *** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis Repository]
