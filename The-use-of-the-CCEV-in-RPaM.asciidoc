@@ -82,7 +82,7 @@ image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC
 ** _Constraint description_: "_The mandatee cannot use this power to perform financial or economic operations above ..._"
 ** _Constraint value_: _1,000,000.00 EUR_
 
-Mandators can use one or more PUCs to configure the use of the power that is being assigned to the mandatee. The criterion model provides "criterion properties" that are fit for this purpose.
+Mandators can use one or more PUC to configure the use of the power that is being assigned to the mandatee. The criterion model provides "criterion properties" that are fit for this purpose.
 
 The user story, in this case, would read like this:
 
