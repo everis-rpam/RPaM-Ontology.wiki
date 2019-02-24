@@ -43,13 +43,13 @@ Let's see an example of a pair of "service information requirement" cum related 
 
 * *_SIR_*:
 
-** _Information Requirement_: What is the age of the person represented by the mandatee? 
-** _Response value_: (a positive integer representing a number of years to be provided by a responder)
+** _Information Requirement_: Activities of the mandator (an economic operator) in the domain of ICT consultancy 
+** _Response value_: (a series of Common Procurement Vocabulary (CPV) codes representing the activities of the economic operator to be provided by the responder)
 
 * *_C_*:
 
-** _Constraint description_: "_The service will not authorise access to mandatees representing persons above..._"
-** _Constraint value:_ _16 years_
+** _Constraint description_: "_The service provider will not accept CPV codes which are not under the CPV code..._"
+** _Constraint value:_ _33196000-0_
 
 This example helps support the definition of an *_eAuthorisation criterion_* as "_a tuple composed of an information requirement and, optionally, a related constraint used to evaluate the right of a mandatee to use a Service_.
 
