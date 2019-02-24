@@ -39,8 +39,6 @@ They are intended to be short and quite straigt-to-the point. Though quite self-
 ** _Other projects mentioned in this article:_ 
 
 *** The link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis Repository].
-*** The link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services];
-*** The link:https://joinup.ec.europa.eu/solution/core-public-service-vocabulary[Core Public Service Vocabulary] (CPVS);
 *** The European Single Procurement Document (link:https://github.com/ESPD[ESPD]) 
 
 . (more forthcomming...)
