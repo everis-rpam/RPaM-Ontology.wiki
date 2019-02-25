@@ -17,7 +17,7 @@ The new e-Certis service, initially known as e-Certis-2, is currently linked wit
 
 The description, however, _does not_ clarify that:
 
-. Both the e-Certis and ESPD data models are based on "Criteria", and what are actually "mapped" are the criteria not the documents conveying them;
+. Both the e-Certis and ESPD data models are based on "Criteria", and what are actually "mapped" are the criteria, not the documents conveying them;
 . Both models reuse the Core Criterion and Evidence Vocabulary (the CCEV).
 
 The figure below, taken from the e-Certis link:http://ec.europa.eu/DocsRoom/documents/18423/attachments/1/translations/en/renditions/pdf[brochure], gives a hint about that (notice the three criteria at the bottom center of the image).
