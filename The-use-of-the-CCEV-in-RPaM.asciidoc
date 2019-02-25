@@ -41,7 +41,7 @@ Let's see an example of a pair of "service information requirement" cum related 
 
 ==== Example of a tuple (SIR, C)
 
-The following example illustrates the case of a Service, probably related to the domain of eProcurement, that needs to confirm that the mandator is able to perform a certain activity. The eMandate Registry will have to include the requested data in the Response, for which it is possible that the Registry has to interoperate with another system; e.g. a national Pre-Qualification System (PQS), where this information is kept in an electronic certificate footnote:[*_PQS, getting data from other systems_*: PQS offer data about economic operators (EO) in an electronic and structured way so buyer systems can evaluate whether the EO meets the criteria for participation in public procurement procedures.].
+The following example illustrates the case of a Service, probably related to the domain of eProcurement, that needs to confirm that the represented person is able to perform a certain activity. The eMandate Registry will have to include the requested data in the Response, for which it is possible that the Registry has to interoperate with another system; e.g. a national Pre-Qualification System (PQS), where this information is kept in an electronic certificate footnote:[*_PQS, getting data from other systems_*: PQS offer data about economic operators (EO) in an electronic and structured way so buyer systems can evaluate whether the EO meets the criteria for participation in public procurement procedures.].
 
 * *_SIR_*:
 
