@@ -34,7 +34,7 @@ Another crucial aspect is that MS cannot define criteria that are not "specialis
 
 === e-Certis and RPaM
 
-Since very early, when analysing the development of e-Certis-2, it was cristal clear that the paradigm of a criterion-based e-Certis could (should) be approached as a "business-domain-agnostic" solution (so it could be used "cross-boder" and "cross-domain"). Unfortunately legal dead-lines made impossible to address this vision and the development focused exclusively on the needs imposed by the legal mandate of the eProcurement Directive.
+Since very early, when analysing the development of e-Certis-2, it was cristal clear that the paradigm of a criterion-based e-Certis could (should) be approached as a "business-domain-agnostic" solution (so it could be used "cross-boder" and "cross-domain"). Unfortunately legal deadlines made impossible to address this vision and the development focused exclusively on the needs imposed by the legal mandate of the eProcurement Directive.
 
 RPaM (and at least three other projects) offer now an opportunity for the ISA2 programme to revamp e-Certis in the way forward this vision.
 
