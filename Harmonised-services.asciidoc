@@ -39,7 +39,7 @@ link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis]. In RPaM we propo
 . For the Service Providers to define and manage eAuthorisation criteria (eAC management), and 
 . For the eMandate Registries to define constraints on the use of powers (PUC management). 
 
-This is a proposal that will need thorough reflection, policy drafting and most probably legal support. It is also al challenge for eCertis!
+This is a proposal that will need thorough reflection, policy drafting and most probably legal support. It is also a challenge for eCertis!
 
 *_See also..._*
 
