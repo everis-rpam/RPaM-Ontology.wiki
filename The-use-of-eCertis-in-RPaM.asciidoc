@@ -55,3 +55,9 @@ The new e-Certis-3 should cover at least the features listed below. Let us focus
 .. For the Reference Data Center: Service Oriented solution for the creation and management of lists of Reference Data used in this business domain (EU Thesauri, Taxonomies and Code Lists from the link:https://publications.europa.eu/en/web/eu-vocabularies/[EU Vocabularies] mantained by the link:https://publications.europa.eu/en/home[OP] (the Publications Office of the European Union). Beware that the reference data is maintained by the authority that defined them, and the maintenance of the _artefacts_ containing the reference data is in charge of the OP. eCertis would only _point at_ the source of the _artefacts_ (OP EU Vocabularies);
 .. Criterion Delivery Service: Service Oriented solution for the discovery and retrieval of Criterion and Criterion Properties; e.g. by the link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services], so Service Providers (SP) can discover and reuse the criteria and properties in their definition of Services based on the 
 link:https://joinup.ec.europa.eu/solution/core-public-service-vocabulary[Core Public Service Vocabulary] (CPSV).
+
+=== The RPaM ecosystem
+
+As you can see, the picture of a collaborative ecosystem emerges naturally from the legal framework, initiatives and experiences developed in the European Commission. But...who does what, and when? The figure below is a draft proposal about the actors identified so far in RPaM and their possible roles.
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/WhoDoesWhat.png[Who does what in RPaM]
