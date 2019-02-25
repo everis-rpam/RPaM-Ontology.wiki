@@ -28,7 +28,7 @@ One relevant aspect to know about e-Certis is that it is the result of a legal m
 
 *_Article 61.1_*: _"[..] Member States shall ensure that the information concerning certificates and other forms of documentary evidence introduced in e-Certis established by the Commission *is constantly kept up-to-date*"_.
 
-The information referred to in this paragrpah are the *_criteria_* each MS defines and the documentary evidences where these criteria can be found.
+The information referred to in the paragraph above are the *_criteria_* each MS defines and the documentary evidences where these criteria can be found.
 
 Another crucial aspect is that MS cannot define criteria that are not "specialisations" of the ones defined in the EU Directive. In other words, each criterion has a "parent" criterion at the EU level. And this is what makes possible to identify criteria between MS and "map" the appropriate evidences used in different MS.
 
