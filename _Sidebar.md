@@ -1,5 +1,5 @@
 ## **Glossary**  
-* [RPaM Glossary (Draft-In Progress)](https://github.com/everis-rpam/RPaM-Ontology/wiki/Glossary-(Draft-In progress))
+* [RPaM Glossary (Draft-In Progress)](https://github.com/everis-rpam/RPaM-Ontology/wiki/Glossary-(Draft-In-Progress))
 * [RPaM Glossary (spread-sheet)](https://github.com/everis-rpam/Core-Vocabulary/blob/master/01-Glossary/Glossary_and_Acronyms.xlsx)
 * [Add new term and definition](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_term_template.md&labels=glossary&title=GLOSSARY+-)
 
