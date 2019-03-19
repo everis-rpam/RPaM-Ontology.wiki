@@ -9,7 +9,7 @@
 
 The figures below provide a general view of the Classes and relations of the RPaM Ontology.    
 
-The conceptual data model is available as a link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM.EAP[Enterprise Architect] project file. 
+The conceptual data model is available both as a link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM.EAP[Enterprise Architect] project file and as a link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/ePO-CM_v2.0.1.xml[XMI] file. 
 
 .Legend
 image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/Legend.PNG[Legend, align="center", width="400"]
