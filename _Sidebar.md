@@ -5,12 +5,16 @@
 ***
 
 ## **Joinup documents**
+<details>
+<summary>Click to expand</summary>
 
 * [Landing page](https://joinup.ec.europa.eu/solution/analysis-and-specifications-cross-border-emandates-system-ec)
 * [Executive Summary](https://joinup.ec.europa.eu/document/executive-summary-action-emandates-systems-cross-border-interoperability-eu)
 * [State of affairs in the MS](https://joinup.ec.europa.eu/document/1-state-affairs-eu-emandate-systems)
 * [Use Cases and Architecture](https://joinup.ec.europa.eu/document/2-emandates-use-cases-and-architecture)
 * [Cross-border scenarios](https://joinup.ec.europa.eu/document/3-description-cross-border-scenarios-emandates)
+
+</details>
 
 ## **Development**
 
