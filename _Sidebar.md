@@ -35,12 +35,16 @@
 
 **Ontology syntax-bindings** 
 
-  * OWL-DL Turtle
-    * [Main folder](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL)
-    * [RPaM Ontology](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/RPaM_Ontology.ttl)
-    * [EU Power Evidence Type](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
-    * [EU Power Status](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
-    * [EU Powers](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
+<details>
+<summary>OWL-DL Turtle</summary>
+
+* [Main folder](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL)
+* [RPaM Ontology](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/RPaM_Ontology.ttl)
+* [EU Power Evidence Type](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
+* [EU Power Status](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
+* [EU Powers](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
+
+</details
 
 **Testing** 
 
