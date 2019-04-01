@@ -21,7 +21,7 @@ In the context of Representation Powers and Mandates ontology we define:
 
 * *_power_* as "_the capacity to act_", and
 
-* *_representation power_* as "_the capacity to act on behalf of another agent".
+* *_representation power_* as "_the capacity to act on behalf of another person_".
 
 
 This is represented as follows:
