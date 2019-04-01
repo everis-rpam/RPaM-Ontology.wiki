@@ -20,6 +20,10 @@ The articles are intended to be short and quite straight-to-the-point. Though qu
 
 ** _Need for a central repository, like e-Certis, to harmonise criteria and constraints amongst cross-border Services._
 
+. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-and-revocation-of-powers[Delegation and revocation of powers]
+
+** _ Challenges, business and information requirements related to the re-assignment of powers by mandatees, including what needs to be taken into consideration when the revoking one power granted in a chain of delegations.
+
 . (more forthcomming...)
 
 
