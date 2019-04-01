@@ -6,7 +6,7 @@
 
 ## **Joinup documents**
 <details>
-<summary>Click to expand</summary>
+<summary>See Joinup documents</summary>
 
 * [Landing page](https://joinup.ec.europa.eu/solution/analysis-and-specifications-cross-border-emandates-system-ec)
 * [Executive Summary](https://joinup.ec.europa.eu/document/executive-summary-action-emandates-systems-cross-border-interoperability-eu)
