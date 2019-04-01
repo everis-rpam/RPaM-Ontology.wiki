@@ -51,9 +51,9 @@ One particular situation in this context is when the mandator may need to specif
 
 * *The chain of delegations*: one first mandatee may empower a second mandatee, the second mandatee could empower a third mandatee, and so on and so forth. A limit to the length of this chain needs to be establish so the systems that need to check the data contained in several mandates do not face a too great complexity. In RPaM this limit has been established in three:
 
-_*Business Rule*:_ _The maximum number of delegations shall be three_
+*_Business Rule:_* _The maximum number of delegations shall be three_
 
-* *_Delegation as a Power Use Constraint (PUC):_* _The mandator must indicate whether the mandatee will be able to delegate the powers or not. In RPaM this is done by constraining the use of the power footnote:[*_Delegation as a PUC_*: In RPaM Power Use Contraints (PUC) are defined by means of _Criterion Properties_ (see the CCEV model in the RPaM Conceptual Data Model). See also the article link:[https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM]]. A rule is also stemming from this case:
+* *Delegation as a Power Use Constraint (PUC):* _The mandator must indicate whether the mandatee will be able to delegate the powers or not. In RPaM this is done by constraining the use of the power footnote:[*_Delegation as a PUC_*: In RPaM Power Use Contraints (PUC) are defined by means of _Criterion Properties_ (see the CCEV model in the RPaM Conceptual Data Model). See also the article link:[https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM]]. A rule is also stemming from this case:
 
 
 *_Business Rule:_* _If, in a mandate, the mandator does not constraint the delegation of a power then the mandatee will be able to delegate the power to other agents._
