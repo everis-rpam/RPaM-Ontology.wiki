@@ -58,7 +58,7 @@
   * 3rd WGM Report
 
 <details>
-<summary>Click to expand</summary>
+<summary>Previous WG Meetings</summary>
 
 * **20190131**
   * [2nd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190131-WG_Meeting%232v1.0.pptx)
