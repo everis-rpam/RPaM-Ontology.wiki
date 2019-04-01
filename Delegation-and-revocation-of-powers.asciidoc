@@ -30,7 +30,7 @@ image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Ag
 
 Beware that, in his context:
 
-* The represented person is either a _natural_ or a _legal person.
+* The represented person is either a _natural_ or a _legal person_.
 
 * Mandator and mandatee may be any type of the agents defined in RPaM: natural person or legal person, but systems are also foreseen as possible mandators and mandatees!
 
@@ -38,11 +38,11 @@ Beware that, in his context:
 
 ** The mandator actually "owns" the power and is the creator of the mandate, in which case the represented person, the mandator and the creator of the mandate are the same.
 
-** The mandator is a mandatee that acquired the power(s) via another mandate, in which case the mandator may be requested to provide a reference to the mandate where he, she or it was empowered.
+** The mandator is a mandatee that acquired the power(s) via another mandate, in which case the mandator may be requested to provide a reference to the mandate where he, she or it was empowered. In this case it is also the mandator who normally creates the mandate, but it could be also created by another agent (e.g. a "proxy" or a "system"), see below.
 
 ** The mandator is a "proxy", i.e. an agent that has the authority to create mandates as part of its role, in which case, the agent may need to provide references to the source of its authority and evidences supporting its role footnote:[*_Example of proxy_*: One example of this could be when a person has been incapacitated to act and someone else needs to act on its behalf: imagine the case of a natural person whose mother has alzheimer and needs to request an economic aid. To request the aid, the creator of the mandate would be an "authoritative agent"), like a civil servant, who attaches a reference to the medical record issued by a psychiatrist, and other evidences if necessary.]. 
 
-** The creator of the mandate is a system, in which case the source of its capabilities may be drawn from both a mandate and other sources (like legislation).
+** The creator of the mandate is a system, but the one who really grants the powers is a person that owns or relies on the system. In this case the system can be seen as a mandatee acting as a delegated mandator that represents a person. Should the system hold a mandate for this? 
 
 
 === Delegation
