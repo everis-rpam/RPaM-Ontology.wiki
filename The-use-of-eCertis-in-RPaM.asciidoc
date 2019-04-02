@@ -1,0 +1,63 @@
+*_Disclaimer_*
+
+_The information and views set out in this publication are those of the author and do not necessarily reflect the official opinion of the European Commission. The Commission does not guarantee the accuracy of the data included in this document. Neither the Commission nor any person acting on the Commission’s behalf may be held responsible for the use which may be made of the information contained therein._
+
+_© European Union, 2019_
+
+== The use of e-Certis in RPaM
+_author: Enric Staromiejski, everis_
+
+link:https://ec.europa.eu/isa2/solutions/e-certis_en[e-Certis] is usually described as "_a free online tool mapping documents requested in public procurement procedures across borders_". 
+
+And the description goes on like this: "_The system identifies and links certificates necessary as proof of compliance with tender criteria in various areas of administrative verification (e.g. tax, social security obligations, criminal records, etc.). This helps bring clarity to the cross-border bidding process. Information provided by e-Certis is inserted by National public entities in charge and regularly updated._"
+
+This description was somehow inherited from the "old" e-Certis, where the items that were mapped were "certificates" (thus the name of the solution, by the way).
+
+The new e-Certis service, initially known as e-Certis-2, is currently linked with the European Single Procurement Document (ESPD), which is a single self-declaration form of a bidder's eligibility in public procurement. 
+
+The description, however, _does not_ clarify that:
+
+. Both the e-Certis and ESPD data models are based on "Criteria", and what are actually "mapped" are the criteria, not the documents conveying them;
+. Both models are based on the link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[Core Criterion and Evidence Vocabulary] (CCEV).
+
+The figure below, taken from the e-Certis link:http://ec.europa.eu/DocsRoom/documents/18423/attachments/1/translations/en/renditions/pdf[brochure], gives a hint about that (notice the three criteria at the bottom center of the image).
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/eCertisSolvesThis.png[eAC location, width="550", align="center"]
+
+One relevant aspect to know about e-Certis is that it is the result of a legal mandate set in the link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32014L0024[Directive 2014/24/EU]:
+
+*_Article 61.1_*: _"[..] Member States shall ensure that the information concerning certificates and other forms of documentary evidence introduced in e-Certis established by the Commission *is constantly kept up-to-date*"_.
+
+The information referred to in the paragraph above are the *_criteria_* each MS defines and the documentary evidences where these criteria can be found.
+
+Another crucial aspect is that MS cannot define criteria that are not "specialisations" of the ones defined in the EU Directive. In other words, each criterion has a "parent" criterion at the EU level. And this is what makes possible to identify criteria between MS and "map" the appropriate evidences used in different MS.
+
+=== e-Certis and RPaM
+
+Since very early, when analysing the development of e-Certis-2, it was cristal clear that the paradigm of a criterion-based e-Certis could (should) be approached as a "business-domain-agnostic" solution (so it could be used "cross-boder" and "cross-domain"). Unfortunately legal deadlines made impossible to address this vision and the development focused exclusively on the needs imposed by the legal mandate of the eProcurement Directive.
+
+RPaM (and at least three other projects) offer now an opportunity for the ISA2 programme to revamp e-Certis in the way forward this vision.
+
+But what would be the features that a new business-agnostic and cross-domain *_e-Certis-3_* should implement (so RPaM could take leverage of e-Certis!)?
+
+==== e-Certis-3 features
+
+The new e-Certis-3 should cover at least the features listed below. Let us focus for now on *_public services_* footnote:[*_Focus on Public Services_*: How private Service Providers (SP) could use eCertis-3 would need an analysis not yet done.]: 
+
+. Domain Management (DM): creation and update of a new business domain; e.g. "RPaM";
+. Agent Profile and User Management (AP&UM): definition and management of new profiles and users; e.g. Service Provider and eMandate Registry profiles and users;
+. Criterion Property Manager (CPM): creation and update of properties; e.g. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM#case-2-limitations-of-the-use-of-powers-power-use-constraints-puc[PUC];
+. CPM Discovery: search and reuse of Criterion Properties;
+. Criterion Manager (CM): creation and update of criteria; e.g. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM#case-1-eauthorisation-criteria[eAC]. Each new criterion would have to be "anchored" to a pre-existing EU criterion. Only authorised MS roles should be able to manage the MS  criteria. The Criterion Manager would discover and reuse Criterion Property based on the previous features;
+. Criteria Discovery: search and reuse of existing criteria;
+. Reference Data Center: for the management of thesauri, taxonomies, code lists and other controlled vocabularies needed during the definition of Criterion Properties and Criteria (by any of the profiles defined in this domain).
+. Common Interoperability Intefaces:
+.. For the Reference Data Center: Service Oriented solution for the creation and management of lists of Reference Data used in this business domain (EU Thesauri, Taxonomies and Code Lists from the link:https://publications.europa.eu/en/web/eu-vocabularies/[EU Vocabularies] mantained by the link:https://publications.europa.eu/en/home[OP] (the Publications Office of the European Union). Beware that the reference data is maintained by the authority that defined them, and the maintenance of the _artefacts_ containing the reference data is in charge of the OP (e-Certis would only reuse the _artefacts_ -the EU Vocabularies- kept therein);
+.. Criterion Delivery Service: Service Oriented solution for the discovery and retrieval of Criterion and Criterion Properties; e.g. by the link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services], so Service Providers (SP) can discover and reuse the criteria and properties in their definition of Services based on the 
+link:https://joinup.ec.europa.eu/solution/core-public-service-vocabulary[Core Public Service Vocabulary] (CPSV).
+
+=== The RPaM ecosystem
+
+As you can see, the picture of a collaborative ecosystem emerges naturally from the legal framework, initiatives and experiences developed in the European Commission. But...who does what, and when? The figure below is a draft proposal about the actors identified so far in RPaM and their possible roles.
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/WhoDoesWhat.png[Who does what in RPaM]

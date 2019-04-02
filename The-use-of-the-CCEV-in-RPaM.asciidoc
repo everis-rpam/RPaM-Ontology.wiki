@@ -1,0 +1,97 @@
+*_Disclaimer_*
+
+_The information and views set out in this publication are those of the author and do not necessarily reflect the official opinion of the European Commission. The Commission does not guarantee the accuracy of the data included in this document. Neither the Commission nor any person acting on the Commission’s behalf may be held responsible for the use which may be made of the information contained therein._
+
+_© European Union, 2019_
+
+== The use of the CCEV in RPaM
+_author: Enric Staromiejski, everis_
+
+link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[CCEV] stands for 
+"Core Criterion and Core Evidence Vocabulary". The CCEV is a conceptual data model maintained by the 
+link:https://ec.europa.eu/isa2/home_en[ISA2 program] (link:https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic[SEMIC]) 
+to define "_conditions that need to be answered for evaluation purposes_" footnote:[*_Definition of "Criterion"_*: Source link:https://github.com/eprocurementontology/eprocurementontology/wiki/eProcurement-Glossary[ePO Glossary].]. As all ISA2 link:https://ec.europa.eu/isa2/solutions/core-vocabularies_en[Core Vocabularies], 
+it is agnostic of the business domain where it will be applied.
+
+In RPaM the CCEV is used for two purposes:
+
+. To define "service information requirements" (`SIR`), and
+. To establish constraints (`C`).
+
+=== Service Information Requirements
+
+You can think of a service information requirement (`SIR`) as a "question" for which one simple datum is expected back. The datum is provided by a "source of truth", 
+an organisation that is trusted (e.g. an official Register), or by a person (natural or legal) that acquires the responsibility of, when required and timely, 
+prove the authenticity and validity of the response.
+
+=== Constraints
+
+A constraint (`C`) establishes a limitation, a restriction. In RPaM constraints are used to either:
+
+. Scope one information requirement, or
+. Restrict an empowerment.
+
+In the first case the main actor is the Service Provider; in the second case, the eMandate Registry.
+
+=== Case 1: eAuthorisation criteria
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-eAuthorisation.png[Cross-border eAuthorisation Use Case, width="600"]
+
+Let's see an example of a pair of "service information requirement" cum related "constraint".
+
+==== Example of a tuple (SIR, C)
+
+The following example illustrates the case of a Service, probably related to the domain of eProcurement, that needs to confirm that the represented person is able to perform a certain activity. The eMandate Registry will have to include the requested data in the Response, for which it is possible that the Registry has to interoperate with another system; e.g. a national Pre-Qualification System (PQS), where this information is kept in an electronic certificate footnote:[*_PQS, getting data from other systems_*: PQS offer data about economic operators (EO) in an electronic and structured way so buyer systems can evaluate whether the EO meets the criteria for participation in public procurement procedures.].
+
+* *_SIR_*:
+
+** _Information Requirement_: Activities of the represented person (the economic operator) in the domain of ICT consultancy 
+** _Response value_: (a series of Common Procurement Vocabulary (CPV) codes representing the activities of the economic operator to be provided by the responder)
+
+* *_C_*:
+
+** _Constraint description_: "_The service provider will not accept CPV codes which are not under the CPV code..._"
+** _Constraint value:_ _33196000-0_
+
+This example helps support the definition of an *_eAuthorisation criterion_* as "_a tuple composed of an information requirement and, optionally, a related constraint used to evaluate the right of a mandatee to use a Service_.
+
+Hence eAuthorisation criteria can be seen as filters or thresholds used for exclusion and admission purposes, e.g. to reject or accept the use of a service. Which is precisely how criteria are proposed to be used in RPaM by Service Providers with Service-specific information requirements. A user story for this case could be the following:
+
+_I, as a Service Provider responsible of the governance of a concrete service with specific information requirements and related constraints, want to establish which are the data that I will legitimately require to users acting on behalf of another person, so I can evaluate its right to use my service._ 
+
+From this story two *_business requirements_* can be derived:
+
+* _"A Service Provider must be able to specify which data it expects in the response to an eMandate Request to allow the use of a Service by a mandatee. This is namely necessary for non-harmonised services."_
+
+* _"A Service Provider must be able to cite the legal basis that supports an eAuthorisation criterion."_
+
+The CCEV caters for both business requirements.
+
+*_See also..._*
+
+_For more details see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services[harmonised and non-harmonised services]._
+
+=== Case 2: Limitations of the use of powers (Power Use Constraints, PUC)
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/UC-PUC.png[Power Use Limitation Use Case, width="600" align="centre"]
+
+==== Example of a PUC
+
+* *_C_*:
+
+** _Constraint description_: "_The mandatee cannot use this power to perform financial or economic operations above ..._"
+** _Constraint value_: _1,000,000.00 EUR_
+
+Mandators can use one or more PUC to configure the use of the power that is being assigned to the mandatee. The criterion model provides "criterion properties" that are fit for this purpose.
+
+The user story, in this case, would read like this:
+
+_I, as the creator of a mandate, need to limit the powers I grant, so I can control how my mandatees use them (e.g. where, when, how many times, etc.)._      
+
+From this story the following *_business requirement_* can be drawn:
+
+* _"A mandator must be able to impose limitations on the use of the powers I allocate; e.g. temporal, financial, territorial, administrative, frequency of use constraints, etc."_
+
+*_See also..._*
+
+_For details on how to implement eAC and PUC see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]_
