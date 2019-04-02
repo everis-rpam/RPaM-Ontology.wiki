@@ -10,22 +10,29 @@
 
 </details>
 
+***
+
 ## **Development**
-
-**Business Rules**
-
-* [Business Rules (Ongoing)](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/04-%20Business%20Rules/RPaM_BusinessRules.xlsx)
-* [Add a new Business Rule](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_business_rule.md&labels=BR&title=BUSINESS+RULE+-)
-
-**Mapping**
-
-* [MS-RPaM Mapping](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/MS-RPaM/RPaM-mapping%20to%20MS-dataModels-v1.1.xlsx)
 
 **Conceptual Model (CM)**
 
 * [**CM - v1.1.0**](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1)
 
+<details>
+<summary>Previous versions</summary>
+
 * [CM - v1.0.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.0)
+
+</details>
+
+**Mapping**
+
+* [MS-RPaM Mapping](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/MS-RPaM/RPaM-mapping%20to%20MS-dataModels-v1.1.xlsx)
+
+**Business Rules**
+
+* [Business Rules (Ongoing)](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/04-%20Business%20Rules/RPaM_BusinessRules.xlsx)
+* [Add a new Business Rule](https://github.com/everis-rpam/Core-Vocabulary/issues/new?template=new_business_rule.md&labels=BR&title=BUSINESS+RULE+-)
 
 **Ontology syntax-bindings** 
 
@@ -38,21 +45,24 @@
 * [EU Power Status](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
 * [EU Powers](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
 
-</details
+</details>
 
-**Testing** 
+<details>
+<summary>Testing</summary>
 
 * [Dataset Examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/examples)
 * [SPARQL examples](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/07-Testing/queries)
 
+</details>
+
 ### **Working Group Meetings**
+
+<details>
+<summary>Reports and presentations</summary>
 
 * **20190221**
   * [3rd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190221-WG_Meeting%233v1.0.pptx)
   * 3rd WGM Report
-
-<details>
-<summary>Previous WG Meetings</summary>
 
 * **20190131**
   * [2nd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190131-WG_Meeting%232v1.0.pptx)
@@ -65,5 +75,16 @@
 </details>
 
 ### [Articles](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
+
+<details>
+<summary>See Articles</summary>
+
+* [Harmonised (and non-harmonised) services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
+* [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
+* [Implementation of eAC and PUC](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
+* [Use of e-Certis in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM)
+* [Delegation and revocation of powers](https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-and-revocation-of-powers)
+
+</details>
 
 ### [References](https://www.zotero.org/groups/2293235/rpam-wg)
