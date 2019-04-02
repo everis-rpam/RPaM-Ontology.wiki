@@ -1,5 +1,3 @@
-***
-
 ## **Joinup documents**
 <details>
 <summary>See Joinup documents</summary>
