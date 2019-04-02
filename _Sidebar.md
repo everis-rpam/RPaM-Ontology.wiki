@@ -55,6 +55,8 @@
 
 </details>
 
+***
+
 ### **Working Group Meetings**
 
 <details>
@@ -73,6 +75,8 @@
   * [1st WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-RPaM-WG_Meeting%231_Report.pdf)
 
 </details>
+
+***
 
 ### [Articles](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
 
