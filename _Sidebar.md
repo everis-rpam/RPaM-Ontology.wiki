@@ -16,12 +16,12 @@
 
 **Conceptual Model (CM)**
 
-* [**CM - v1.1.0**](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1)
+* [**CM - v1.1.0**](https://github.com/everis-sembu/UBLyter/wiki/Conceptual-Model-v1.1)
 
 <details>
 <summary>Previous versions</summary>
 
-* [CM - v1.0.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.0)
+* [CM - v1.0.0](https://github.com/everis-everis/UBLyter/wiki/Conceptual-Model-v1.0)
 
 </details>
 
@@ -78,16 +78,16 @@
 
 ***
 
-### [Articles](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
+### [Articles](https://github.com/everis-everis/UBLyter/wiki/Articles)
 
 <details>
 <summary>See Articles</summary>
 
-* [Harmonised (and non-harmonised) services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
-* [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
-* [Implementation of eAC and PUC](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
-* [Use of e-Certis in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM)
-* [Delegation and revocation of powers](https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-and-revocation-of-powers)
+* [Harmonised (and non-harmonised) services](https://github.com/everis-everis/UBLyter/wiki/Harmonised-Services)
+* [Use of the CCEV in RPaM](https://github.com/everis-everis/UBLyter/wiki/The-use-of-the-CCEV-in-RPaM)
+* [Implementation of eAC and PUC](https://github.com/everis-everis/UBLyter/wiki/Implementation-of-eAC-and-PUC)
+* [Use of e-Certis in RPaM](https://github.com/everis-everis/UBLyter/wiki/The-use-of-eCertis-in-RPaM)
+* [Delegation and revocation of powers](https://github.com/everis-everis/UBLyter/wiki/Delegation-and-revocation-of-powers)
 
 </details>
 

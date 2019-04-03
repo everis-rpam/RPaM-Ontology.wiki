@@ -26,7 +26,7 @@ In the context of Representation Powers and Mandates ontology we define:
 
 This is represented as follows:
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Agent.png[Agent diagram, width="550", align="center"]
+image::https://github.com/everis-sembu/UBLyter/tree/master/08-Art/images/Agent.png[Agent diagram, width="550", align="center"]
 
 Beware that, in his context:
 
@@ -59,7 +59,7 @@ This is the situation when the mandator may need to specify that the mandatee ca
 
 The diagram below provides an architectural viewpoint of the delegation:
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/DelegationViewpoint.png[Delegation and revocation, width="500", align="center"]
+image::https://github.com/everis-sembu/UBLyter/tree/master/08-Art/images/DelegationViewpoint.png[Delegation and revocation, width="500", align="center"]
 
 *Narrative:* The power source can be a legislation or a mandate. The delegation level depends on the power source(s). The power source may be a composition of powers. The mandator is granted with that power. The mandator empowers the mandatee with that power. The mandatee delegates that power to other mandatees. If needed the mandator establishes a power use constraint to prevent the delegation of the power (otherwise the delegation shall be denied). Any mandatee in a chain of delegations is, transitevely, the representative of the original represented person.
 
@@ -73,7 +73,7 @@ The delegation level refers to the number of times that a power has been previou
 
 The picture below is the fragment of the RPaM Ontology conceptual model where this is represented:
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Mandate.png[Delegation Level, width="500", align="center"]
+image::https://github.com/everis-sembu/UBLyter/tree/master/08-Art/images/Mandate.png[Delegation Level, width="500", align="center"]
 
 Notice that the "delegation level" is defined as an attribute of the class "Power Source". This is the optimal placeholder as it permits to relate the delegation level with the mandator, the power and the mandatee.
 
@@ -89,7 +89,7 @@ rpam:Power and ccev:Property footnote:[CCEV Property: In RPaM the implementation
 "criterion property" (defined in the ISA2 Core Criterion and Evidence Vocabulary,
 link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary[CCEV].]:
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/PUC.PNG[PUC representation, width="300", align="center"]
+image::https://github.com/everis-sembu/UBLyter/tree/master/08-Art/images/PUC.PNG[PUC representation, width="300", align="center"]
 
 The implementtion of this type of constraint is included int the controlled vocabulary  Turtle and looks like this:
 
@@ -108,7 +108,7 @@ automatically to the new mandate.
 
 === Revocation in a delegation chain
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/PUC.PNG[PUC representation, width="300", align="center"]
+image::https://github.com/everis-sembu/UBLyter/tree/master/08-Art/images/PUC.PNG[PUC representation, width="300", align="center"]
 
 
 
