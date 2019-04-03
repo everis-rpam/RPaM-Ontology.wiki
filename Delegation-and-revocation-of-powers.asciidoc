@@ -5,7 +5,7 @@ _The information and views set out in this publication are those of the author a
 _© European Union, 2019_
 
 == Delegation and revocation of powers
-_author: Enric Staromiejski, everis_
+_authors: Maana, J. & Staromiejski, E. (everis)_
 
 === Basic concepts
 
@@ -55,8 +55,7 @@ This is the situation when the mandator may need to specify that the mandatee ca
 
 * *Delegation as a Power Use Constraint (PUC):* The mandator must indicate whether the mandatee will be able to delegate the powers or not. In RPaM this is done by constraining the use of the power footnote:[*_Delegation as a PUC_*: In RPaM Power Use Contraints (PUC) are defined by means of _Criterion Properties_ (see the CCEV model in the RPaM Conceptual Data Model). See also the article link:[https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM]]. A rule stems also from this case:
 
-
-*_Business Rule:_* 	_The mandatee will not be able to delegate the power to other agents unless otherwise specified in the mandate._
+*_Business Rule:_* 	_By default, the mandatee should not be able to delegate the power to other agents unless otherwise specified._
 
 The diagram below provides an architectural viewpoint of the delegation:
 
@@ -77,4 +76,39 @@ The picture below is the fragment of the RPaM Ontology conceptual model where th
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Mandate.png[Delegation Level, width="500", align="center"]
 
 Notice that the "delegation level" is defined as an attribute of the class "Power Source". This is the optimal placeholder as it permits to relate the delegation level with the mandator, the power and the mandatee.
+
+==== Delegation constraint
+
+To establish that a mandatee is able to delegate one power onto a second or third mandatee a "constraint" must be
+imposed on the use of the power. In RPaM this is known as a "Power Use Constraint".
+
+*_See also_* the article link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]
+
+In the RPaM conceptual data model this is represented in the Mandate as an object property (an association arc) between the classes
+rpam:Power and ccev:Property footnote:[CCEV Property: In RPaM the implementation of a PUC is done via a
+"criterion property" (defined in the ISA2 Core Criterion and Evidence Vocabulary,
+link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary[CCEV].]:
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/PUC.PNG[PUC representation, width="300", align="center"]
+
+The implementtion of this type of constraint is included int the controlled vocabulary  Turtle and looks like this:
+
+[source, TTL]
+----
+:DelegationConstraint a owl:NamedIndividual, skos:Concept ;
+            skos:prefLabel "Delegation Level"@en ;
+            skos:inScheme :PowerUseConstraints ;
+            skos:definition "The person cannot delegate the power"@en .
+----
+
+The rule above stating that "[..] the mandatee should not be able to delegate the power to other agents unless
+otherwise specified" implies that, at mandate creation time, when granting a power
+a "Delegation constraint" set to "NO" (i.e. Datum Indicator value set to `false`) is to be added
+automatically to the new mandate.
+
+=== Revocation in a delegation chain
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/PUC.PNG[PUC representation, width="300", align="center"]
+
+
 
