@@ -53,7 +53,7 @@ This is the situation when the mandator may need to specify that the mandatee ca
 
 *_Business Rule:_* 	_The maximum number of delegations shall be three._
 
-* *Delegation as a Power Use Constraint (PUC):* The mandator must indicate whether the mandatee will be able to delegate the powers or not. In RPaM this is done by constraining the use of the power footnote:[*_Delegation as a PUC_*: In RPaM Power Use Contraints (PUC) are defined by means of _Criterion Properties_ (see the CCEV model in the RPaM Conceptual Data Model). See also the article [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)]. A rule stems also from this case:
+* *Delegation as a Power Use Constraint (PUC):* The mandator must indicate whether the mandatee will be able to delegate the powers or not. In RPaM this is done by constraining the use of the power footnote:[*_Delegation as a PUC_*: In RPaM Power Use Contraints (PUC) are defined by means of _Criterion Properties_ (see the CCEV model in the RPaM Conceptual Data Model). See also the article link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]]. A rule stems also from this case:
 
 *_Business Rule:_* 	_By default, the mandatee should not be able to delegate the power to other agents unless otherwise specified._
 
@@ -82,10 +82,10 @@ Notice that the "delegation level" is defined as an attribute of the class "Powe
 To establish that a mandatee is able to delegate one power onto a second or third mandatee a "constraint" must be
 imposed on the use of the power. In RPaM this is known as a "Power Use Constraint".
 
-*_See also_* the article link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]
+*_See also_* the article link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC].
 
 In the RPaM conceptual data model this is represented in the Mandate as an object property (an association arc) between the classes
-rpam:Power and ccev:Property footnote:[CCEV Property: In RPaM the implementation of a PUC is done via a
+rpam:Power and ccev:Property footnote:[*_CCEV Property_*: In RPaM the implementation of a PUC is done via a
 "criterion property" (defined in the ISA2 Core Criterion and Evidence Vocabulary,
 link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary[CCEV].]:
 
