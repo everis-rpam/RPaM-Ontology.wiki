@@ -1,4 +1,10 @@
 
+### Disclaimer
+
+_The information and views set out in this publication are those of the author and do not necessarily reflect the official opinion of the European Commission. The Commission does not guarantee the accuracy of the data included in this document. Neither the Commission nor any person acting on the Commission’s behalf may be held responsible for the use which may be made of the information contained therein._
+
+_© European Union, 2019_
+
 ## TABLE OF CONTENTS
 
 [1. Introduction ](#introduction)
@@ -55,6 +61,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[7.5. Public announcement ](#public-announcement)
 
+
+_authors: Enric Staromiejski & Jade Maana (everis)_
 
 Introduction
 ============
@@ -290,12 +298,8 @@ Change request form
 
 | **Actors** | *Requestor*: |
 |------------|--------------|
-
-
--   RPAM Stakeholders.
-
-    -   Technical team.
-
+| -   RPAM Stakeholders.  -   Technical team.   | |
+  
 | **Activities** | *RPAM Stakeholders:* |   |   |
 |----------------|----------------------|---|---|
 
@@ -312,7 +316,6 @@ Change request form
 
 -   Create change requests aiming to improve the ontology.
 
-Table : Change request activities
 
 Request capture
 ---------------
@@ -331,7 +334,6 @@ Request capture
 -   Categorise the request according to the area being affected (field
     “Category”).
 
-Table : Request capture activities
 
 **CR Types** – change impact:
 
@@ -382,7 +384,6 @@ Impact assessment
 -   And a time-schedule (if applies) for the release, which collects different
     change requests.
 
-Table : Impact assessment activities
 
 Decision-making
 ---------------
@@ -407,7 +408,6 @@ Decision-making
 -   If the SC approves the proposal, it becomes final; otherwise the comments
     shall be resolved.
 
-Table : Decision-making activities
 
 Release management
 ==================
@@ -435,60 +435,32 @@ Release implementation
 -   Naming convention according to “\<RPAM solution\>_\<Release
     component\>_\<version\>”.
 
-Table : Release implementation
 
 Quality assurance
 -----------------
-
-| **Actors**      | *Technical Team* (TT)       |                                                                                                 |
-|-----------------|-----------------------------|-------------------------------------------------------------------------------------------------|
-| **Deliverable** | RPAM artefacts.             |                                                                                                 |
-| **Activities**  | Change-request *validation* | Verify that each request has been implemented in the new release and new release documentation. |
-|                 | *Editorial correctness*     | The release notes are sufficiently documented.                                                  |
-
--   RPAM Release notes.
-
--   Update the change request ticket (Jira).
-
-Table : Quality assurance
+|Actors|Deliverable|Activities|
+|-|-|-|
+| Technical Team (TT) | - RPAM artefacts.  - RPAM Release Notes. | - Verify that each request has been implemented in the new release and new release documentation. -  Verify the editorial correctness - Update the change request ticket (Jira).  |                                                
 
 Public review
 -------------
-
-| **Actors**      | RPAM Stakeholders.                                                                                                        |
-|-----------------|---------------------------------------------------------------------------------------------------------------------------|
-| **Deliverable** | Feedback on the releases and documentation.                                                                               |
-| **Activities**  | Any member of the RPAM Community as well as the governance and maintenance bodies MAY issue comments on the new releases. |
-
-Table : Public review
+|Actors|Deliverable| Activities|
+|-|-|-|
+|RPAM Stakeholders.|Feedback on the releases and documentation.| Any member of the RPAM Community as well as the governance and maintenance bodies MAY issue comments on the new releases. |
 
 Release endorsement
 -------------------
 
-| **Actors** | *Technical Team* (TT) |
-|------------|-----------------------|
-
-
--   *Project Officer* (PO)
-
-| **Deliverable** | Updated RPAM artefacts according to the feedback received from the RPAM Stakeholders. |   |
-|-----------------|---------------------------------------------------------------------------------------|---|
-| **Activities**  | TT discusses the changes recommended by the RPAM Stakeholders with the PO.            |   |
-
--   Apply the convened changes.
-
--   Update/Create the change request ticket.
-
-Table : Release endorsement
+|Actors|Deliverable|Activities|
+-|-|-
+| Technical Team (TT) Project Officer (PO) |Updated RPAM artefacts according to the feedback received from the RPAM Stakeholders. | -   TT discusses the changes recommended by the RPAM Stakeholders with the PO. <br> -   Apply the convened changes. <br> -   Update/Create the change request ticket.|
 
 Public announcement
--------------------
+-------------
+<center>
 
-| **Actors**      | Technical Team (TT)                                |
-|-----------------|----------------------------------------------------|
-| **Deliverable** | Public announcement on the Joinup RPAM collection. |
-| **Activities**  | Announcement of the new release.                   |
+|Actors |Deliverable |Activities |
+|-|-|-|
+| Technical Team (TT) | Public announcement on the Joinup RPAM collection. | - Announcement of the new release. <br>- Close the change request ticket. |
 
--   Close the change request ticket.
-
-Table 9: Public announcement
+</center>
