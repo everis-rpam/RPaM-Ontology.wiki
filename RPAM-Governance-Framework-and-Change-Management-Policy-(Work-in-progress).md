@@ -296,20 +296,22 @@ this section depicts the activities it consists of.
 Change request form
 -------------------
 
-| **Actors** | *Requestor*: |
-|------------|--------------|
-| -   RPAM Stakeholders.  -   Technical team.   | |
-  
-| **Activities** | *RPAM Stakeholders:* |   |   |
-|----------------|----------------------|---|---|
+**Actors:**
 
+-   RPAM Stakeholders
+
+-   Technical team.
+
+**Activities:**
+
+RPAM Stakeholder:
 
 -   Download the change request form provided through the RPAM repositories
     (Github/Joinup)
 
--   Submission of the form by email at <rpam-wg@everis.com>
+-   Submission of the form by email at rpam-wg\@everis.com
 
-*Technical Team:*
+Technical Team:
 
 -   Transpose the needs which arise from the discussions with the RPAM
     Stakeholders into change requests.
@@ -320,94 +322,89 @@ Change request form
 Request capture
 ---------------
 
-| **Actors**      | *Technical Team* (TT)                 |                                                                                                       |
-|-----------------|---------------------------------------|-------------------------------------------------------------------------------------------------------|
-| **Deliverable** | Notification for the requestor        |                                                                                                       |
-| **Activities**  | *Registration*                        | Log the change request in the ticketing system (JIRA) with a reference identifier.                    |
-|                 | *Validation*                          | Verify that the change request is related to RPAM.                                                    |
-|                 | *Classification*                      | Classify the change impact (field “CR Type”).                                                         |
-|                 | *Status publication*                  | Set the status of the CR (Need for Consultation, Postponed, Accepted for assessment or Rejected etc.) |
-|                 | *Appealing* a rejected change request | The requestor may appeal the decision made.                                                           |
+**Actors:** Technical Team (TT)
 
--   Verify its completeness.
+**Deliverable:** Notification for the requestor
 
--   Categorise the request according to the area being affected (field
-    “Category”).
+**Activities:**
 
+-   **Registration:** Log the change request in the ticketing system (JIRA) with
+    a reference identifier.
 
-**CR Types** – change impact:
+-   **Validation**: Verify that the change request is related to RPAM and verify
+    its completeness.
 
--   **Review changes**: Editorial changes, additional clarifications or small
+-   **Classification**: Set the CR Types
+
+    -   **Review changes**: Editorial changes, additional clarifications or small
     bug fixes.
 
--   **Minor changes**: Modifications or additions of elements that do not deeply
+    -   **Minor changes**: Modifications or additions of elements that do not deeply
     affect the fundamental aspects of the ontology.
 
--   **Major changes**: Fundamental aspects of RPAM are affected and backward
+    -   **Major changes**: Fundamental aspects of RPAM are affected and backward
     compatibility with the current version is not ensured.
 
-**CR Categories**:
+-   **Categorisation**: Set the category according to the release component affected
 
--   **RPAM Ontology:** The set of concepts and categories representing the
+    -   **RPAM Ontology:** The set of concepts and categories representing the
     powers and mandates, their properties and the relations between them. Note
     that the description of the CR must specify if it is related to the
     conceptual data model, the glossary or any other aspect of the ontology.
 
--   **EU Powers Taxonomy:** The scheme used for the classification of powers.
+    -   **EU Powers Taxonomy:** The scheme used for the classification of powers.
 
--   **Documentation:** The set of artefact aiming to provide guidance for the
+    -   **Documentation:** The set of artefact aiming to provide guidance for the
     use of the ontology.
 
--   **Other**
+    -   **Other**  
+
+-   **Status**: Set the status of the CR: Need for Consultation,
+    Postponed, Accepted for assessment or Rejected.
+
+_Note that the requestor may appeal the decision made._
 
 Impact assessment
 -----------------
+**Actors:**
 
-| Actors | *Technical Team* (TT) |
-|--------|-----------------------|
+-   Technical Team (TT)
 
+-   Project Officer (PO)
 
--   *Project Officer* (PO)
+**Deliverable:** Draft proposal (Change requests proposal document)
 
-| Deliverable | Draft proposal (*Change requests proposal* document) |                                                     |
-|-------------|------------------------------------------------------|-----------------------------------------------------|
-| Activities  | *Impact evaluation*                                  | For each change request:                            |
-|             | *Scheduling*                                         | TT recommends a *release* for each change request.  |
-|             | *Impact supervision*                                 | PO reviews and adds comments to the Draft Proposal. |
+**Activities:** For each change request:
 
--   TT identifies the *backward compatibility*;
+ -   TT identifies the backward compatibility;
 
--   TT identifies *how a change may affect* the Stakeholders and the Community.
+ -   TT identifies how a change may affect the Stakeholders.
 
-(Update *Impact Assessment* and *Recommendations* of the Draft Proposal).
-
--   And a time-schedule (if applies) for the release, which collects different
-    change requests.
+        (Update Impact Assessment and Recommendations of the Draft Proposal).
 
 
 Decision-making
 ---------------
 
-| **Actors** | *Technical Team* (TT) |
-|------------|-----------------------|
+**Actors:**
 
+-   Technical Team (TT)
 
--   *Project Officer* (PO)
+-   Project Officer (PO)
 
-| **Deliverable** | Updated draft proposal (*Change requests proposal* document); |                                                                 |
-|-----------------|---------------------------------------------------------------|-----------------------------------------------------------------|
-| **Activities**  | Draft proposal *review*                                       | TT updates the section “*Time Schedule*” of the Draft Proposal. |
-|                 | Proposal *endorsement* (1 a year)                             | PO informs the SC about the proposed major changes.             |
-|                 | *Publication* of the final proposal                           | Accepted for implementation or Rejected (field “CR Status”).    |
-|                 | *Appealing* a rejected change request                         | The requestor may appeal the decision made.                     |
+**Deliverable:**
 
--   Final proposal (*Change requests proposal* document).
+-   Final proposal.
 
--   PO and TT review the commented draft proposal.
+**Activities:**
 
--   If the SC approves the proposal, it becomes final; otherwise the comments
-    shall be resolved.
+-   Draft proposal review.
 
+-   Publication of the final proposal.
+
+-   Update ticketing system.
+
+_Note that the requestor may appeal the decision made._
 
 Release management
 ==================
@@ -417,50 +414,74 @@ starts with the approval of the Final proposal; and ends with the release
 implemented and announced. The figure below represents the release management
 procedure workflow and this section depicts the activities it consists of.
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![ReleaseManagement](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Release%20management.png)
 
 Release implementation
 ----------------------
 
-| **Actors**      | *Technical Team* (TT)               |                                                                               |
-|-----------------|-------------------------------------|-------------------------------------------------------------------------------|
-| **Deliverable** | Updated RPAM artefacts.             |                                                                               |
-| **Activities**  | *Release preparation*               | *Apply or develop the changes* requested.                                     |
-|                 | *Versioning and naming conventions* | *Versioning* according to the pattern[^1] “Version number - x.y.z”.           |
-|                 | *Release documentation*             | The outcomes of the release implementation must be sufficiently *documented*. |
+**Actors:** Technical Team (TT)
 
-[^1]:  
+**Deliverable:** 
+   
+   - Updated RPAM Artefacts
 
--   Naming convention according to “\<RPAM solution\>_\<Release
-    component\>_\<version\>”.
+**Activities:** 
 
+ - Perform the requested changes.
+
+ - Version according to the pattern  “Version number - x.y.z”.
+
+ - Name convention according to the pattern "RPAM solution_Release component_version”.
 
 Quality assurance
 -----------------
-|Actors|Deliverable|Activities|
-|-|-|-|
-| Technical Team (TT) | - RPAM artefacts.  - RPAM Release Notes. | - Verify that each request has been implemented in the new release and new release documentation. -  Verify the editorial correctness - Update the change request ticket (Jira).  |                                                
+
+**Actors:** Technical Team (TT)
+
+**Deliverable:** 
+   
+   - RPAM artefacts.
+
+   - RPAM Release notes.
+
+**Activities:** 
+
+ - Verify that each request had been implemented in the new release and new release documentation.
+ 
+ - Verify the editorial correctness 
 
 Public review
 -------------
-|Actors|Deliverable| Activities|
-|-|-|-|
-|RPAM Stakeholders.|Feedback on the releases and documentation.| Any member of the RPAM Community as well as the governance and maintenance bodies MAY issue comments on the new releases. |
+
+**Actors:** RPAM Stakeholders.
+
+**Deliverable:** Feedback on the releases and documentation.
+
+**Activities:** Any member of the RPAM Community as well as the governance and maintenance bodies MAY issue comments on the new releases.
 
 Release endorsement
 -------------------
 
-|Actors|Deliverable|Activities|
--|-|-
-| Technical Team (TT) Project Officer (PO) |Updated RPAM artefacts according to the feedback received from the RPAM Stakeholders. | -   TT discusses the changes recommended by the RPAM Stakeholders with the PO. <br> -   Apply the convened changes. <br> -   Update/Create the change request ticket.|
+**Actors:**	
+
+   - Technical Team (TT)
+
+   - Project Officer (PO)
+
+**Deliverable:** Updated RPAM artefacts according to the feedback received from the RPAM Stakeholders.
+
+**Activities:** TT discusses the changes recommended by the RPAM Stakeholders with the PO.
 
 Public announcement
 -------------
-<center>
 
-|Actors |Deliverable |Activities |
-|-|-|-|
-| Technical Team (TT) | Public announcement on the Joinup RPAM collection. | - Announcement of the new release. <br>- Close the change request ticket. |
+**Actors:**	Technical Team (TT)
 
-</center>
+**Deliverable:** Public announcement on the Joinup RPAM collection.
+
+**Activities:** 
+
+   - Announcement of the new release.
+
+   - Close the change request ticket.
+
