@@ -11,15 +11,15 @@ _authors: Maana, J. & Staromiejski, E. (everis)_
 
 In the context of Representation Powers and Mandates ontology we define:
 
-* *_agent_* as a "_natural person, legal person or system_". Persons may be natural or legal persons,
+* *_agent_* as a "_natural person, legal person or system_";
 
-* *_represented person_* as “_a person who needs another person to act on his/her/its behalf_”, 
+* *_represented person_* as “_a person who needs another person to act on his/her/its behalf_”;
 
-* *_mandator_* as "_the agent that grants one or more powers to another agent via a mandate_",
+* *_mandator_* as "_the agent that grants one or more powers to another agent via a mandate_";
 
-* *_mandatee_* as "an agent that can act on behalf of another agent using a mandate", 
+* *_mandatee_* as "an agent that can act on behalf of another agent using a mandate";
 
-* *_power_* as "_the capacity to act_", and
+* *_power_* as "_the capacity to act_"; and
 
 * *_representation power_* as "_the capacity to act on behalf of another person_".
 
