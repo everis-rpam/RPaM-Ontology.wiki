@@ -62,7 +62,7 @@ _© European Union, 2019_
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[7.5. Public announcement ](#public-announcement)
 
 
-_authors: Enric Staromiejski & Jade Maana (everis)_
+_authors: Jade Maana & Enric Staromiejski (everis)_
 
 Introduction
 ============
