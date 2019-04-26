@@ -89,6 +89,7 @@
 * [Implementation of eAC and PUC](https://github.com/everis-everis/UBLyter/wiki/Implementation-of-eAC-and-PUC)
 * [Use of e-Certis in RPaM](https://github.com/everis-everis/UBLyter/wiki/The-use-of-eCertis-in-RPaM)
 * [Delegation and revocation of powers](https://github.com/everis-everis/UBLyter/wiki/Delegation-and-revocation-of-powers)
+* [Governance and Change Management](https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal)
 
 </details>
 
