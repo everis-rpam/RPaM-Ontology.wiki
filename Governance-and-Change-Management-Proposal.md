@@ -1,10 +1,10 @@
-### Disclaimer
+_**Disclaimer**_
 
 _The information and views set out in this publication are those of the author and do not necessarily reflect the official opinion of the European Commission. The Commission does not guarantee the accuracy of the data included in this document. Neither the Commission nor any person acting on the Commission’s behalf may be held responsible for the use which may be made of the information contained therein._
 
 _© European Union, 2019_
-
-## TABLE OF CONTENTS
+ 
+-------------------------------------------
 
 [1. Introduction ](#introduction)
 
@@ -53,6 +53,8 @@ _© European Union, 2019_
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[7.4. Release endorsement ](#release-endorsement)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[7.5. Public announcement ](#public-announcement)
+
+-------------------------------------------
 
 _authors: Jade Maana & Enric Staromiejski (everis)_
 
@@ -184,8 +186,7 @@ The RPAM Technical Team will meet with the Project Officer:
 -   When asked by the PO to discuss new proposals or to solve specific issues;
 
 -   Regularly either as convened between the PO and the TT to discuss the
-    overall RPAM progress; or as planned for the change management time-cycle
-    (see section “6.2 Change management cycle”).
+    overall RPAM progress; or as planned for the change management time-cycle.
 
 ### The RPAM Stakeholders.
 
@@ -332,7 +333,8 @@ Request capture
     bug fixes.
 
     -   **Minor changes**: Modifications or additions of elements that do not deeply
-    affect the fundamental aspects of the ontology.
+    affect the fundamental aspects of the ontology. Backward 
+    compatibility with the current version is ensured.
 
     -   **Major changes**: Fundamental aspects of RPAM are affected and backward
     compatibility with the current version is not ensured.
@@ -476,3 +478,6 @@ Public announcement
    - Announcement of the new release.
 
    - Close the change request ticket.
+
+# Change Request Form
+
