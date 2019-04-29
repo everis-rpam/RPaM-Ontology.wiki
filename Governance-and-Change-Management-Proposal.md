@@ -14,23 +14,17 @@ _© European Union, 2019_
 
 [2. Governance and maintenance structure](#governance-and-maintenance-structure)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.1. The steering committee. ](#the-steering-committee)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.1. The steering committee. ](#the-steering-committee.)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.1. The project officer. ](#the-project-officer)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2. The technical team. ](#the-technical-team)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.1. The project officer. ](#the-project-officer.)
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2. The technical team. ](#the-technical-team.)
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.3. The RPAM Stakeholders. ](#the-rpam-stakeholders.)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.3. The RPAM Stakeholders. ](#the-rpam-stakeholders)
 
 [3. Governance communication tools ](#governance-communication-tools)
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.1. External communications ](#external-communications)
-
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.2. Internal communications ](#internal-communications)
 
@@ -59,7 +53,6 @@ _© European Union, 2019_
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[7.4. Release endorsement ](#release-endorsement)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[7.5. Public announcement ](#public-announcement)
-
 
 _authors: Jade Maana & Enric Staromiejski (everis)_
 
@@ -217,7 +210,7 @@ Governance communication tools
 External communications
 -----------------------
 
-The success of the project dependsº on the input of different RPAM Stakeholders,
+The success of the project depends on the input of different RPAM Stakeholders,
 thus their continued engagement is essential. The primary online vehicles for
 engaging the RPAM Stakeholders will be:
 
@@ -483,4 +476,3 @@ Public announcement
    - Announcement of the new release.
 
    - Close the change request ticket.
-
