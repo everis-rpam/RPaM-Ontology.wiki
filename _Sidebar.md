@@ -18,12 +18,12 @@
 
 * [Glossary](https://everis-rpam.github.io/Glossary.html)
 * [**CM - v1.1.0**](https://github.com/everis-sembu/UBLyter/wiki/Conceptual-Model-v1.1)
+* [**CM - v1.0.0 - HTML**](https://everis-rpam.github.io/)
 
 <details>
 <summary>Previous versions</summary>
 
 * [CM - v1.0.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.0)
-* [CM - v1.0.0 - HTML](https://everis-rpam.github.io/)
 
 </details>
 
