@@ -224,7 +224,9 @@ The model is available as an http://github.com/everis-rpam/RPaM-Ontology/blob/v1
 https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM.EAP[Enterprise Architect] project file and 
 as link:https://everis-rpam.github.io/[HTML].
 
-=== How to read the diagrams
+The installation instructions of the data model are part of the next phase of the contract.
+
+=== Guide on how to read the data models
 
 The following sections provide further details on the key diagrams and classes of RPaM and how these classes are related
 to other existing ontologies. A brief description for each model is provided in order to make it more understandable.
