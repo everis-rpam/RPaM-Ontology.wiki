@@ -23,7 +23,3 @@ This section compiles all the specifications related to the development of the R
 . link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-and-revocation-of-powers[Delegation and revocation of powers]
 
 ** _Challenges related to the re-assignment of powers by mandatees, including the revocation of one power granted in a chain of delegations._
-
-. (more forthcomming...)
-
-
