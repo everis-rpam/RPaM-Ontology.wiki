@@ -1,6 +1,6 @@
 
 * [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki)
-* [Executive Summary]()
+* [Executive Summary](https://joinup.ec.europa.eu/document/executive-summary-action-emandates-systems-cross-border-interoperability-eu)
 
 ## **Analysis**
 * [State of affairs in the MS](https://joinup.ec.europa.eu/document/1-state-affairs-eu-emandate-systems)
@@ -11,12 +11,12 @@
 
 * [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
 * [Ontology Development Report](https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report)
+* [Governance and Change Management](https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal)
 * [Harmonised (and non-harmonised) services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
 * [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
 * [Implementation of eAC and PUC](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
 * [Use of e-Certis in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM)
 * [Delegation of powers](https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-of-powers)
-* [Governance and Change Management](https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal)
 
 ## **Development**
 
@@ -24,11 +24,10 @@
 
 * [Glossary](https://everis-rpam.github.io/Glossary.html)
 * [**CM - v1.1.0**](https://github.com/everis-sembu/UBLyter/wiki/Conceptual-Model-v1.1)
-* [**CM - v1.0.0 - HTML**](https://everis-rpam.github.io/)
 
 <details>
 <summary>Previous versions</summary>
-
+* [CM - v1.0.0 - HTML](https://everis-rpam.github.io/)
 * [CM - v1.0.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.0)
 
 </details>
@@ -47,7 +46,7 @@
 * [RPaM Ontology](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/RPaM_Ontology.ttl)
 * [EU Power Evidence Type](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
 * [EU Power Status](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
-* [EU Powers](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
+* [EU Powers Taxonomy](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
 
 ***
 
