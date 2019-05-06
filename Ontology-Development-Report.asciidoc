@@ -212,7 +212,7 @@ included in the Ontology.
 The RPaM Glossary is currently under revision by the technical team and the stakeholders. This revision makes evident
 how the Conceptual Data Model is being continuously improved. The inputs from other EU projects have been very useful for 
 this improvement, namely from link:https://ec.europa.eu/inea/en/connecting-europe-facility/cef-telecom/2018-eu-ia-0032[SEMPER], 
-link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services} and the works developed in 
+link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services] and the works developed in 
 link:https://github.com/eprocurementontology/eprocurementontology[ePO] regarding criteria and evidences (CCEV extended);
 
 == III. Conceptual Data Model (CM)
@@ -273,8 +273,8 @@ to a mandator with a specific role the creation of a mandate, e.g. a judge (Agen
 with the appropriate role) to create a mandate for a natural person to represent an incapacitated person). In the case where the mandator is "the owner" of
 the power (i.e. the mandator and the represented person are the same) there is no need of specifying which is the source of the power. From this convention
 derives the following business rule: "when a mandate does not specify the source of the power, the represented person is the mandator";
-. It is for the mandator to grant powers to one or more mandatees (see the link:https://everis-rpam.github.io/Glossary.html[definition] in the glossary). Thus 
-the power becomes the core entity that links mandator and mandatees in one mandate;
+. It is for the mandator to grant powers to one or more mandatees (see the definition of link:https://everis-rpam.github.io/Glossary.html[Power] in the glossary). 
+Thus the power becomes the core entity that links mandator and mandatees in one mandate;
 . The class Power is a wrapper for the different types of powers that are defined in an "EU Power Taxonomy". A proposal for this taxonomy has been developed also 
 in the context of the RPaM ontology project. The taxonomy is in fact a compound of three "concept-schemes" around three classes of concepts: action, event and the 
 object of a combined action plus event. See the section "Controlled vocabularies" for more details;
@@ -293,7 +293,8 @@ number of mandatees when/where necessary (i.e. depending of the business case).
 
 === Mandate Request
 
-According to the RPaM Glossary, a Mandate Request is "an eBusiness Document used by the Service Provider to ask for one or more mandates aimed to authorise a user that is trying to use its Service(s)". (See also the definition of eBusiness Document in the link:https://everis-rpam.github.io/Glossary.html[RPaM Glossary]).
+According to the RPaM Glossary, a Mandate Request is "an eBusiness Document used by the Service Provider to ask for one or more mandates aimed to authorise a user 
+that is trying to use its Service(s). The Mandate Request specifies mainly the data that will be needed to find one or more mandates with the information needed to authorise the access of the user". (See also the definition of link:https://everis-rpam.github.io/Glossary.html[eBusiness Document] in the RPaM Glossary).
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateRequest.png[width="600" align="centre"]
 
@@ -325,25 +326,30 @@ the document content.
 
 === Mandate Response
 
-The following diagram defines the Mandate Response and show the relations with the other classes of the data model.
-
-According to the RPaM Glossary, a Mandate Request is an eBusiness Document that .............
+According to the RPaM Glossary, a link:https://everis-rpam.github.io/Glossary.html[Mandate Request] is an 
+"An "eBusiness Document used by the Mandate Management System as an answer to a Mandate Request. The Mandate Response contains the mandate(s) and optional additional information necessary to authorise a user in a relying service provider system". (See also the definition of link:link:https://everis-rpam.github.io/Glossary.html[eBusiness Document] in the RPaM Glossary).
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateResponse.png[width="600" align="centre"]
 
-1.	The Mandate Response is an eBusiness document that contains all the information that can be required by the Service Provider
-to trigger the authorisation and it indicates who is the provider and the issuer of the Mandate;
-2.	The Mandate Response may report exceptions;
-3.	Similarly to the Request, the Mandate Response may contain additional documents.
+.	The "root" class, the Mandate Response, represents the electronic document containing all the information that can be required by the Service Provider
+to trigger the authorisation;
+
+. Similarly to the request, the response should identify the Mandate Management System and, if different, the issuer of the Mandate Response document;
+
+. If no Mandate is found, the Mandate has been struck-off or the power(s) are in an invalid status, the Response document must report and document one the exception(s). For
+this a specific Exception class is used. One good practice should be documenting how to solve the problem (data property "mitigationType", a code pointing at at least one
+possible mitigation action);
+
+. The Mandate Response may also attach references to additional information, e.g. evidences from base registries, digital certificates, documentation that is service-specific and needs to be provided to triggter the eAuthroisation.
 
 === Agent
 
-In the Agent diagram, ontologies such as Foaf, org:Organization, UBL Ontology, etc. are reused. In the context of RPaM there
-is the need to extend these ontologies by defining other attributes that are not in these ontologies.
+The RPaM Agent reuses other known ontologies such as Friend-of-a-Friend (foaf), the W3C org:Organization, the OASIS UBL specification and the ISO 15000-5 Core Component Type Specification (CCTS). In some cases small extesions were added. That is particulary the case of the CCTS Identifier where the attribute "Assurance Level" was added as a need
+of alignment to the link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32014R0910[eIDAS Regulation].
 
-The following diagram defines and represents all relations among the different classes of the ontologies mentioned above.
+The following diagram represents the entities and relations for the defintion of Agent in the context of RPaM:
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Agent.png[width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Agent.png[align="centre"]
 
 1.	The Mandator and the Mandatee are specialisations of Agent, meaning that both the Mandator and the Mandatee may be
 Natural Persons, Legal Persons or Systems;
@@ -353,7 +359,7 @@ of that person through the properties “mother” and “father”;
 4.	The System has an endpoint which is a way of identifying what the system is, to whom belongs, etc.;
 5.	The classes like ubl:Contact, ubl:PostalAddress, org:Site, etc., are used when there is the need of getting in touch
 with any of the agents.
-6.  ...
+
 
 === Criterion
 
@@ -368,6 +374,9 @@ in the diagram below. Please compare this diagram with the https://joinup.ec.eur
 and the https://www.oasis-open.org/committees/document.php?document_id=60554[OASIS UBL-2.2] model.
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Criterion.png[width="600" align="centre"]
+
+A more recent version of the CCEV is currently being proposed to the SEMIC initiative (ISA2). This new version is a bit simpler and yet can be mapped 100% to the 
+one represented in the diagram above.
 
 === Data types
 
