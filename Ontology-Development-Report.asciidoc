@@ -145,7 +145,8 @@ of further development related to the ontology):
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Governance.png[width="600" align="centre"]
 
-The following table shows different roles and responsibilities necessary for the RPaM Governance. This table may be used to define a more detailed linked:https://en.wikipedia.org/wiki/Responsibility_assignment_matrix[RACI] matrix later, especially when governing the ontology once deployed and used.
+The following table shows different roles and responsibilities necessary for the RPaM Governance. This table may be used to define a more detailed 
+link:https://en.wikipedia.org/wiki/Responsibility_assignment_matrix[RACI] matrix later, especially when governing the ontology once deployed and used.
 
 .Governance roles
 |===
@@ -292,7 +293,7 @@ number of mandatees when/where necessary (i.e. depending of the business case).
 
 === Mandate Request
 
-According to the RPaM Glossary, a Mandate Request is "an eBusiness Document used by the Service Provider to ask for one or more mandates aimed to authorise a user that is trying to use its Service(s)". 
+According to the RPaM Glossary, a Mandate Request is "an eBusiness Document used by the Service Provider to ask for one or more mandates aimed to authorise a user that is trying to use its Service(s)". (See also the definition of eBusiness Document in the link:https://everis-rpam.github.io/Glossary.html[RPaM Glossary]).
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateRequest.png[width="600" align="centre"]
 
@@ -304,19 +305,23 @@ where the powers of the user (the mandatee) trying to access the service are rec
 ** The data identifying the mandatee;
 ** The identifier of one specific mandate and/or the powers needed to access the service;
 
-* For non-harmonised services the service provider may specify concrete criteria that are specific of a particular service (or even of a procedure in the context of a service). For this the RPaM model propose to reuse the Criterion class, from the CCEV. See some simple link:RPaM-Ontology/02-Vocabularies/RPaM/SP-InformationRequirements.xlsx[examples] of how these may look like in the code repository.
+* For non-harmonised services the service provider may specify concrete criteria that are specific of a particular service (or even of a procedure in the context of a service). For this the RPaM model propose to reuse the Criterion class, from the CCEV, which is linked to the Mandate Request through the object property "irc" (standing for "has information requirements and constraints" (see the definition of https://everis-rpam.github.io/Glossary.html[eAuthorisation Criterion] in the glossary; see also link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[Use of CCEV in RPaM] and link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]). The spread-sheet provides some simple link:RPaM-Ontology/02-Vocabularies/RPaM/SP-InformationRequirements.xlsx[examples] of how eAuthorisation Criteria may look like. The RPaM proposal is that Service eAuthorisation Criteria should be managed using the EU Catalogue of Services. This proposal is currently being 
+discussed jointly with the Work Group responsible for the development of the Core Public Service Vocabulary.
 
-* For both, link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services[harmonised and non-harmonised services], the Mandate Request should identify the Service Provider responsible for the service. This is done via the property "relyingServiceProvider" linking the request document to rpam:Agent class used to identify the 
-provider's system and the provider (see the diagram Agent and check that the Agent can be a System that belongs to a Natural or Legal Person. This makes possible to provide information about both the Service Provider and to the Person that owns the service);
+* For both, link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services[harmonised and non-harmonised services], the Mandate Request should identify the Service Provider responsible for the service. This is done via the property "relyingServiceProvider" linking the request document to Agent class used to identify the 
+provider's system and the provider (see the diagram link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report#agent[Agent] and check that the Agent 
+can be a System that belongs to a Natural or Legal Person. This makes possible to provide information about both the Service Provider and to the Person that owns the service);
 
-. The issuer of the document is a System, which is as said is a specialisation of Agent. This issuer System usually belongs to the 
-the relying Service Provider, but not necessarily always (in some cases public administration's service providers outsource the service onto private companies that are the
-actual issuers of the documents).
+. The issuer of the document is a System, which as said is a specialisation of Agent. This issuer System usually belongs to the 
+the relying Service Provider, but that is not necessarily always the case: in some cases Public Administration's Service Providers 
+outsource the service onto private companies that are the actual issuers of the documents. In those cases it may also be necessary 
+to identify the issuer system via the instantiation of the class System (holding the data about the issuer), the property "belongsTo" 
+and rpam:Agent.
 
-. In the Mandate Request it may be additional documentation related/attached such as other types of evidences, certificates, etc..
-This is represented in the class ubl:DocumentReference;
-. The class ccev:Criterion allows to add extra information requirements and constraints.
-Thus, a service with specific requirements and constraints can ask for these additional information.
+. Optionally, if the Service Provider has the need of attaching additional information, e.g. digital certificates or technical specifications related to 
+the service that may be of the interest of the Mandate Management System, the Mandate Request may attach additional references to documents. The model 
+for this class is copied from the UBL "DocumentReference" class which allows for either "refer to" a document available online or to "embed" a Base64 representation of 
+the document content. 
 
 === Mandate Response
 
