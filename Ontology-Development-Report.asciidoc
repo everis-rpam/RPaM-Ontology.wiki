@@ -93,9 +93,12 @@ To reach the strategic objectives stated above this version of the RPaM is based
 
 .  *Business and Information requirements cannot contradict the EU and the Member States legislation*:
 
-* The RPaM Ontology and the criteria are mainly based on the EU Directives, the RPaM glossary, the General Data Portection Regulation (GDPR),
-the Regulation on electronic identification and trust services for electronic transactions in the internal market (eIDAS),
-and other EU legal framework related to the scope of the project. The development has also tried to align to other recent legal initiatives, e.g. the Single Digital Gateway Regulation (SDGR) in regards of the identification of services that may be harmonised cross-border;
+* The RPaM Ontology and the criteria are mainly based on the EU Directives, the RPaM glossary, the General Data Protection Regulation 
+(link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679[GDPR]), the Regulation on electronic identification and 
+trust services for electronic transactions in the internal market (link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32014R0910[eIDAS]),
+and other EU legal framework related to the scope of the project. The development has also tried to align to other recent legal initiatives, 
+e.g. the Single Digital Gateway Regulation (link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv:OJ.L_.2018.295.01.0001.01.ENG[SDGR]) 
+in regards of the identification of services that may be harmonised cross-border;
 
 . Information Requirements should be identified through the analysis of the business processes. The analysis of these processess, related transactions and Use Cases was undertaken in a previous phase and is documented in the link:https://joinup.ec.europa.eu/solution/analysis-and-specifications-cross-border-emandates-system-ec[Joinup platform] (also accessible from the link:https://github.com/everis-rpam/RPaM-Ontology/wiki[RPaM GitHub wiki]: see group of documents under the title "See Joinup documents", in the menu of the wiki);
 
