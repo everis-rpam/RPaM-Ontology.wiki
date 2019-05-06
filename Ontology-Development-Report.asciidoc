@@ -21,7 +21,7 @@ deciding how to adopt the first draft of the specification proposed and describe
 development team provided the working group with the process, methodology and technology carried out for developing the final version of
 the Core Vocabulary of Powers and Mandates._
 
-_This document describes the objectives, the methodological approach and the deliverables produced in this project._
+_This document summarises the objectives, the methodological approach and the deliverables produced in this project._
 
 == I. Context
 
@@ -91,23 +91,21 @@ Some activites related to the above three tasks are however part of the upcoming
 
 To reach the strategic objectives stated above this version of the RPaM is based on a few global principles:
 
-1.  *Business and Information requirements cannot contradict the EU and the Member States legislation*:
+.  *Business and Information requirements cannot contradict the EU and the Member States legislation*:
 
--   The RPaM Ontology and the criteria are mainly based on the EU Directives, the RPaM glossary, the General Data Portection Regulation (GDPR),
+* The RPaM Ontology and the criteria are mainly based on the EU Directives, the RPaM glossary, the General Data Portection Regulation (GDPR),
 the Regulation on electronic identification and trust services for electronic transactions in the internal market (eIDAS),
 and other EU legal framework related to the scope of the project. The development has also tried to align to other recent legal initiatives, e.g. the Single Digital Gateway Regulation (SDGR) in regards of the identification of services that may be harmonised cross-border;
 
-2.  *Information Requirements should be identified through the analysis of the business processes*. The analysis of these processess, related transactions and Use Cases was undertaken in a previous phase and is documented in the link:https://joinup.ec.europa.eu/solution/analysis-and-specifications-cross-border-emandates-system-ec[Joinup platform] (also accessible from the link:https://github.com/everis-rpam/RPaM-Ontology/wiki[RPaM GitHub wiki]: see group of documents under the title "See Joinup documents", in the menu of the wiki);
+. Information Requirements should be identified through the analysis of the business processes. The analysis of these processess, related transactions and Use Cases was undertaken in a previous phase and is documented in the link:https://joinup.ec.europa.eu/solution/analysis-and-specifications-cross-border-emandates-system-ec[Joinup platform] (also accessible from the link:https://github.com/everis-rpam/RPaM-Ontology/wiki[RPaM GitHub wiki]: see group of documents under the title "See Joinup documents", in the menu of the wiki);
 
-3.  *Use Cases around the policy area should be defined to (i) complement the identification of information
-requirements; and (ii) test the completeness, correctness and performance of the Ontology*:
+3.  Use Cases around the policy area should be defined to (i) complement the identification of information
+requirements; and (ii) test the completeness, correctness and performance of the Ontology:
 
--   The Use Cases defined in the context this project were essential instruments to complete and test the information requirements elicited
+* The Use Cases defined in the context this project were essential instruments to complete and test the information requirements elicited
 during the analysis of the business area, namely Use Case 1: Cross-border/Cross-domain eAuthorisation. 
 
-4.  *Reuse and sharing*:
-
-The reuse-and-sharing principle has been followed thoroughly throughout all the development:
+. Reuse and sharing:
 
 * Reuse:
 
@@ -127,8 +125,9 @@ Quantity and Measure); and http://docs.oasis-open.org/ubl/UBL-2.2.html[UBL-2.2] 
 ** Special attention was paid to contribute back to the Core Public Service Vocabulary (link:https://ec.europa.eu/isa2/solutions/core-public-service-vocabulary-application-profile-cpsv-ap_en[CPSV]): the proposal by RPaM of using the Core Criterion and Evidence Vocabulary 
 (link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary[CCEV]) made evident the need of feeding-back the team that is currently developing the EU Catalogue of Services and the CPSV about the RPaM vision on 1) how the CCEV could be used by Services to define eAccess Criteria; and 2) the definition of "harmonised Service" from the perspective of an exchange data model (e.g. as the one proposed by RPaM);
 
-5.  *The Ontology should be tested and perfected using a sufficiently large sample of real data*:
--   The analysis and design of an Ontology cannot be declared as finished unless it is tested. The Use Cases are only one
+.  *The Ontology should be tested and perfected using a sufficiently large sample of real data*:
+
+* The analysis and design of an Ontology cannot be declared as finished unless it is tested. The Use Cases are only one
 of the essential elements to reach this goal. However the testing cannot be trusted unless the data used are not (i) abundant,
 (ii) real data, and (iii) with a certain degree of quality. In the case of RPaM, a fake dataset was created to be able to check
 the consistency and coherence of the model. Although the results have been as expected, the fact of having created a dataset
@@ -176,11 +175,10 @@ Both the PO and the TT shall provide communication means and ensure that the RPA
 
 The proposal developed also puts forward a twofold maintenance model based on a Change Request method and a Release Management procedure:
 
+image::https://github.com/everis-rpam/RPaM-Ontology/raw/v1.1.0/08-Art/images/Change%20Management%20Global.png
 
-https://github.com/everis-rpam/RPaM-Ontology/raw/v1.1.0/08-Art/images/Change%20Management%20Global.png
-
-For a break-down of this maintenance model please visit the article mentioned above 
-link:https://github.com/everis-rpam/RPaM-Ontology/wiki/RPAM-Governance-Framework-and-Change-Management-Policy-(Work-in-progress)[RPaM Governance Framework and Change Management Policy].
+For a break-down of this maintenance model please visit the article mentioned above, 
+link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal[RPaM Governance Framework and Change Management Policy].
 
 == II. Information Requirements
 
@@ -233,70 +231,85 @@ to other existing ontologies. A brief description for each model is provided in 
 
 The "legend" shows how to read and represent the different components of the diagrams.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Legend.PNG[width="350" align="center"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Legend.PNG[width="300" align="center"]
 
-•	Boxes in colour beige are Classes, i.e. main entities of the ontology, like "Mandate”, "Mandator", "Mandatee", “Power” etc.;
+•	Boxes in colour beige are classes, i.e. main entities of the ontology, like "Mandate”, "Mandator", "Mandatee", “Power” etc.;
 •	Classes may contain codes. In this representation, the RPaM codes are not included inside the Class
 but are represented as associations of the Class to a specific enumeration element.
 •	Boxes in colour green are "Code Lists", i.e. enumerations of disjoint concepts represented with a code);
 •	Classes associate other classes via "object properties", i.e. directed association arrows ("predicates",
 from the ontology perspective) that have a class at the origin (the subject of a triple, in the ontology) and another class
 at the end of the link (the "object" of the triple).
-•	"Data properties", i.e. links between the Class and more primitive/basic elements, are represented as attributes of the Classes.
-•	These attributes appear as lines of text inside the box representing the Class, e.g. see the attributes
-"Description: Text [0..n]", "ID: ccts:Identifier [1..*]" and "Name: Text [0..*]", inside the Class "Power".
-•	Associations between Classes are represented as unidirectional arrows to keep the diagrams simple.
+•	"Data properties", i.e. links between the class and more primitive/basic elements, are represented as attributes of the classes.
+•	These attributes appear as lines of text inside the box representing the class, e.g. see the attributes
+"Description: Text [0..n]", "ID: ccts:Identifier [1..*]" and "Name: Text [0..*]", inside the class "Power".
+•	"Object properties" (associations between classes) are represented as unidirectional arrows to keep the diagrams simple.
 However, there could be bi-directional associations which in the OWL-TTL are declared as "inverse" properties. Examples:
 - "A Mandator has on or more powers", and
 - "A power is the Power of a Mandator”;
+* Notice that for many "object properties" the verb of the predicate (the text(s) associated to the arrows) is missing, e.g. 
+"+power", "+mandator", "mandatorConstraint", "mandateeConstraint", "legalBasis", etc. The convention followed for these cases is 
+that the absent verb is always "has". Thus, when no verb is present, the predicates must be read as "+hasPower", "+hasMandator", 
+"+hasMandatorConstraint", "+hasMandateeConstraint", "hasLegalBasis", etc.
 
 === Mandate
 
 The following diagram defines the class Mandate and its relations with the other classes of the data model.
 
-According to the RPaM Glossary, a Mandate is .............
+According to the RPaM Glossary, a "mandate is a record that describes the terms under which a mandator grants a representation power to a mandatee".
+In the conceptual data model this concept is represented as a class (the class Mandate) and its relationships with the rest of classes depicted 
+in the diagram below:
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Mandate.png[Mandate: width="600" align="centre"]
 
-1.  The Mandate is a type of Evidence. That's the reason why a Mandate inherits from Evidence, a Mandate is a record, and a record is an evidence.
-2.	A Mandate has only one Mandator;
-3.	The Mandator is a specialisation of an Agent. This Agent can act as an intermediary of another Mandator through
-the property “proxy”;
-4.	The Mandator draws the Power from different sources;
-5.	Both the Power of the Mandatory and the Power of the Mandate may need to be specified through one of these sources.
-So we have identified up to 4 different types of possible sources:
--	A Mandate: the source of one Power can be another Mandate. This is the case of delegations, which is kind of a chain
-of empowerments;
--	Legislation (legal basis): which corresponds to the ccev:Legislation class;
--	Regulated professions: the source of the Power can be a regulated profession like a judge, etc. This was identified by SEMPER;
--	Specific roles: for instance civil servants that play a role in a public administration.
-6.	The Power has powers. These powers are being granted to de Mandatee, and it is through the Power that the Mandate
-and the Mandator are linked to the Mandatee;
-7.	The Power needs to be categorised in terms of actions, events, and objects. This is the taxonomy of Powers
-“rpam:EUPowerTaxonomy”, that is linked to the Power class;
-8.	The Powers can be constrained/restricted. This means that the use of the Power can be limited through specific
-properties for both the Mandator and the Mandatee. These properties are “mandatorConstraint” and “mandateeConstraint”;
-9.	Power constraints are represented through the properties of CCEV (Core Criterion and Evidence vocabulary).
-It is a very generic vocabulary and allows to define any types of constraints. For instance: period of validity of the Power,
-financial thresholds, whether the Power are single-use or multiple-use, etc;
-10.	The class ubl:Period corresponds to the registration of the life of the Mandate. The Mandate has a start date,
-and once it is struck-off the registry, the Mandate is finished.
-11. Co-Representative*
+. The Mandate is a type of Evidence. That's the reason why a Mandate inherits from Evidence, a Mandate is a record, and a record is an evidence.
+. A Mandate has only one Mandator;
+. The Mandator is a specialisation of an (RPaM) Agent. This Agent is an extension of foaf:Agent, and in RPaM, it can be either a natural person, a 
+legal person or a system (i.e. all three descendant of Agent are disjoint amongst themselves);
+. The Mandator draws the Power from one (or more) sources of power, e.g. 1) a concrete Legislation; 2) a piece of evidece (as another Mandate, in which
+case the mandator was a mandatee in that other mandate) and/or 3) an Agent with a specific profession that invest him/her with the authority to order
+to a mandator with a specific role the creation of a mandate, e.g. a judge (Agent with the specific regulated profession) authorising a civil servant (mandator 
+with the appropriate role) to create a mandate for a natural person to represent an incapacitated person). In the case where the mandator is "the owner" of
+the power (i.e. the mandator and the represented person are the same) there is no need of specifying which is the source of the power. From this convention
+derives the following business rule: "when a mandate does not specify the source of the power, the represented person is the mandator";
+. It is for the mandator to grant powers to one or more mandatees (see the link:https://everis-rpam.github.io/Glossary.html[definition] in the glossary). Thus 
+the power becomes the core entity that links mandator and mandatees in one mandate;
+. The class Power is a wrapper for the different types of powers that are defined in an "EU Power Taxonomy". A proposal for this taxonomy has been developed also 
+in the context of the RPaM ontology project. The taxonomy is in fact a compound of three "concept-schemes" around three classes of concepts: action, event and the 
+object of a combined action plus event. See the section "Controlled vocabularies" for more details;
+. The Powers can be constrained. Thus the use of a Power can be limited through specific properties for both the Mandator and the Mandatee. These properties are “mandatorConstraint” and “mandateeConstraint”;
+. Power Use Constraints (PUC) are represented through "Criterion Properties", which is class defined in the Core Criterion and Evidence Vocabulary 
+(link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary[CCEV]) namespace. As a "core" vocabulary this is a very generic vocabulary 
+that allows to define any types of constraints. For instance: period of validity of the Power, financial thresholds, whether the Power is of single-use or multiple-use, etc.
+These constraints are defined in a code list and are accessible via the property type of the Criterion Property class;
+. In RPaM we reuse the UBL approach for the definition of periods of time. In UBL a Period is a class with a start date and either and end date or a quantity of days,
+months, years, etc. that indicate the duration of the period. In RPaM we use this ubl:Period class for two different purposes: 1) to specify the life-cycle of a 
+mandate (property lifeSpan), in which case there is the need of specifying always two dates: the start date corresponds to the date when the mandate was created (i.e. registered), and the end date correspond to the date when the mandate was struck-off the registry (i.e. terminated for whatever reason).
+. The mandatee is the person granted with the power to represent (and act as) another person (i.e. to act on behalf of the represented Person). 
+. Beware that in certain situations for the "acting on behalf of" more than one mandatee *_simultaneously_* may be necessary. This is modelled in RPaM through the
+property "coRepresentative": the cardinality 0..n allows to specify as many co-representatives as necessary and therefore can also be profiled to a very specific 
+number of mandatees when/where necessary (i.e. depending of the business case).
 
 === Mandate Request
 
-The following diagram shows the relations among the Mandate Request and the other classes of the data model.
-
-According to the RPaM Glossary, a Mandate Request is an eBusiness Document that .............
+According to the RPaM Glossary, a Mandate Request is "an eBusiness Document used by the Service Provider to ask for one or more mandates aimed to authorise a user that is trying to use its Service(s)". 
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateRequest.png[Mandate Request: width="600" align="centre"]
 
-1.	The Mandate Request is an eBusiness Document that contains the expected information from the Service Provider
-and it is used to request one or more mandates;
-2.	The issuer of the document is a System, which is an specialisation of Agent (see the Agent diagram for further information);
-3.	In the Mandate Request it may be additional documentation related/attached such as other types of evidences, certificates, etc..
+. The eBusiness Document, in itself, is represented by the "root" class Mandate Request, which is used to specify the information necessary to identify the mandates 
+where the powers of the user (the mandatee) trying to access the service are recorded. The basic data needed in a request are:
+
+* For harmonised services:
+
+** The data identifying the mandatee;
+** The identifier of one specific mandate and/or the powers needed to access the service;
+
+* For non-harmonised services the service provider may specify concrete criteria that are specific of a particular service (or even of a procedure in the context of a service). For this the RPaM model propose to reuse the Criterion class, from the CCEV. See examples in the code repository.
+
+. The issuer of the document is a System, which is an specialisation of Agent (see the Agent diagram for further information);
+. In the Mandate Request it may be additional documentation related/attached such as other types of evidences, certificates, etc..
 This is represented in the class ubl:DocumentReference;
-4.	The class ccev:Criterion allows to add extra information requirements and constraints.
+. The class ccev:Criterion allows to add extra information requirements and constraints.
 Thus, a service with specific requirements and constraints can ask for these additional information.
 
 === Mandate Response
