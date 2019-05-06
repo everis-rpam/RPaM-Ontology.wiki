@@ -65,8 +65,8 @@
 <summary>Reports and presentations</summary>
 
 * **20190404**
-  * [4th WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190404-WG_Meeting%234v1.0.PPTX)
-  * [4th WGM Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190404-RPaM-WG_Meeting%234_Report.pdf)
+  * [4th WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190404-WG_Meeting_v1.2.pdf)
+  * 4th WGM Report
 
 * **20190221**
   * [3rd WGM Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190221-WG_Meeting%233v1.0.pptx)
