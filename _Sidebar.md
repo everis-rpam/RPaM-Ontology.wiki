@@ -1,14 +1,15 @@
 
-* [Introduction](https://joinup.ec.europa.eu/solution/analysis-and-specifications-cross-border-emandates-system-ec)
-* [Executive Summary](https://joinup.ec.europa.eu/document/executive-summary-action-emandates-systems-cross-border-interoperability-eu)
+* [Introduction](https://github.com/everis-rpam)
+* [Executive Summary]()
 
 ### Analysis
 * [State of affairs in the MS](https://joinup.ec.europa.eu/document/1-state-affairs-eu-emandate-systems)
 * [Use Cases and Architecture](https://joinup.ec.europa.eu/document/2-emandates-use-cases-and-architecture)
 * [Cross-border scenarios](https://joinup.ec.europa.eu/document/3-description-cross-border-scenarios-emandates)
 
-### [Specifications](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
+### [Specifications]
 
+* [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
 * [Ontology Development Report](https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report)
 * [Harmonised (and non-harmonised) services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
 * [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
