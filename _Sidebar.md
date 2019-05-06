@@ -1,13 +1,13 @@
 
-* [Introduction](https://github.com/everis-rpam)
+* [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki)
 * [Executive Summary]()
 
-### Analysis
+## **Analysis**
 * [State of affairs in the MS](https://joinup.ec.europa.eu/document/1-state-affairs-eu-emandate-systems)
 * [Use Cases and Architecture](https://joinup.ec.europa.eu/document/2-emandates-use-cases-and-architecture)
 * [Cross-border scenarios](https://joinup.ec.europa.eu/document/3-description-cross-border-scenarios-emandates)
 
-### [Specifications]
+## **Specifications**
 
 * [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
 * [Ontology Development Report](https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report)
