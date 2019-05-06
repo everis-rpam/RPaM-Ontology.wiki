@@ -1,28 +1,27 @@
-= *Representation Powers and Mandates (RPaM)*
-
 = _Ontology Development Report_
 
 == Abstract
-In 2018 The Directorate-General for Informatics (https://ec.europa.eu/info/departments/informatics_en[DG-DIGIT])
+
+_In 2018 The Directorate-General for Informatics (https://ec.europa.eu/info/departments/informatics_en[DG-DIGIT])
 of the European Commission started a project funded by the https://ec.europa.eu/isa2/home_en[ISA Programme]
 to organise and support the development of an ontology about the Representation of Powers and Mandates,
-from now on the RPaM Ontology.
+from now on the RPaM Ontology._
 
-The ultimate objective of the Representation Powers and Mandates (RPaM) Ontology is to put forth a commonly agreed vocabulary
+_The ultimate objective of the RPaM Ontology is to put forth a commonly agreed vocabulary
 that will conceptualise, formally encode and make available in an open, structured and machine-readable format data about the
 representation of powers and mandates, covering it from end to end. It is the intention of the vocabulary to unify existing
-practices, thus facilitating seamless exchange, access and reuse of data.
+practices, thus facilitating seamless exchange, access and reuse of data._
 
-In the framework of this project, we will identify and give examples of each step of the process and phases for creating
-the Core Vocabulary of Powers and Mandates.
+_In the framework of this project, we will identify and give examples of each step of the process and phases for creating
+the Core Vocabulary of Powers and Mandates._
 
-In parallel to this process, a working group composed of stakeholders from multiple interested groups was set up.
+_In parallel to this process, a working group composed of stakeholders from multiple interested groups was set up.
 This working group helped deciding by consensus on how the vocabulary should be developed at all stages and also helped
-deciding how to adopt the first draft of the specification proposed and described during the first meeting. This project
-provided the working group with the process, methodology and technology carried out for developing the final version of
-the Core Vocabulary of Powers and Mandates.
+deciding how to adopt the first draft of the specification proposed and described during the first meeting. The project 
+development team provided the working group with the process, methodology and technology carried out for developing the final version of
+the Core Vocabulary of Powers and Mandates._
 
-This document describes the objectives, the methodological approach and the deliverables produced in this project.
+_This document describes the objectives, the methodological approach and the deliverables produced in this project._
 
 == I. Context
 
@@ -31,20 +30,20 @@ This document describes the objectives, the methodological approach and the deli
 - Identify the key elements for describing a representation relationship that allows a service provider to assess the scope of
 online transactions that the representing person is allowed to perform on behalf of the represented one;
 
-- Extend the ISA core vocabulary with the definition of cross-sector machine-readable descriptions of representation
+- Develop and IUSA core vocabulary with the definition of cross-sector machine-readable descriptions of representation
 powers and mandates, applicable in cross-border interactions, and aligned with existing core vocabularies
 (person, legal entity, public organisation, public service, etc.);
 
-- Create a generic technical specification, including a data model, for the definition of a container of representation
-powers and mandates;
+- Generte a generic  specification, including a data model, for the definition of a container of representation
+powers and mandates (this document is part of this specification);
 
 - Identify the main technical needs for the automatic federation of representation powers and mandates
 sources of information existing in MSs;
 
 - Design reusable solutions for (i) validating whether machine-readable descriptions of representation
-powers and mandates comply with the defined specifications and (ii) Creating automatic mappings between the defined
-specifications and the data models used in MSs at national level for describing representation powers and mandates,
-allowing the harmonisation of the models.
+powers and mandates comply with the defined specifications and (ii) creating artefacts for the automation of 
+mappings between the defined specifications and the data models used in MSs at national level for describing 
+representation powers and mandates, allowing the harmonisation of the models.
 
 === Scope
 
@@ -84,47 +83,70 @@ The following activities are out of the scope of this project:
 
 -   *Software development*: no software or application is developed in this first phase of the project. Only the domain of RPaM is modelled;
 -   *Semantic interoperability*: about the semantic validation in the actual eBusiness domain transactions;
--   No *proof of concept* or *pilot* has been developed either. These two activities will be carried out in the next RPaM contract.
-For further information see link:[Next steps] section.
+-   No *proof of concept* or *pilot* has been developed either at the present time. 
+
+Some activites related to the above three tasks are however part of the upcoming developments. For further details see link:[Next steps](#v-next-steps) section.
 
 === Methodological approach
 
 To reach the strategic objectives stated above this version of the RPaM is based on a few global principles:
 
 1.  *Business and Information requirements cannot contradict the EU and the Member States legislation*:
+
 -   The RPaM Ontology and the criteria are mainly based on the EU Directives, the RPaM glossary, the General Data Portection Regulation (GDPR),
 the Regulation on electronic identification and trust services for electronic transactions in the internal market (eIDAS),
-and other EU legal framework related to the scope of the project.
-2.  *Information Requirements should be identified through the analysis of the business processes*;
+and other EU legal framework related to the scope of the project. The development has also tried to align to other recent legal initiatives, e.g. the Single Digital Gateway Regulation (SDGR) in regards of the identification of services that may be harmonised cross-border;
+
+2.  *Information Requirements should be identified through the analysis of the business processes*. The analysis of these processess, related transactions and Use Cases was undertaken in a previous phase and is documented in the link:https://joinup.ec.europa.eu/solution/analysis-and-specifications-cross-border-emandates-system-ec[Joinup platform] (also accessible from the link:https://github.com/everis-rpam/RPaM-Ontology/wiki[RPaM GitHub wiki]: see group of documents under the title "See Joinup documents", in the menu of the wiki);
+
 3.  *Use Cases around the policy area should be defined to (i) complement the identification of information
 requirements; and (ii) test the completeness, correctness and performance of the Ontology*:
--   Use Cases defined in this project will be essential instruments to complete and test the information requirements elicited
-during the analysis of the business area. The aim of these cases is to provide the largest part of the requirements necessary to
-implement and test the conceptual model and the OWL-TTL generation which is the object of RPaM.
-4.  *Reuse of ontologies*:
--   There is no point in reinventing models that already exist and are reusable. That is the case, for example, when representing
+
+-   The Use Cases defined in the context this project were essential instruments to complete and test the information requirements elicited
+during the analysis of the business area, namely Use Case 1: Cross-border/Cross-domain eAuthorisation. 
+
+4.  *Reuse and sharing*:
+
+The reuse-and-sharing principle has been followed thoroughly throughout all the development:
+
+* Reuse:
+
+** There is no point in reinventing models that already exist and are reusable. That is the case, for example, when representing
 entities such as natural persons, legal persons, addresses, etc. Hence, for generic ontologies, we proposed to reuse:
 ISA2’s CCEV (https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary[Core Criterion and Evidence Vocabulary]),
 W3C’s (https://www.w3.org/TR/vocab-org/[Organization Ontology]), SKOS (https://www.w3.org/TR/2008/WD-skos-reference-20080829/skos.html[Simple Knowledge Organization System]),
-and FOAF (http://xmlns.com/foaf/spec/[Friend of a Friend]).
--   Other lexical (non-ontological) resources and good practices have been taken as models to inspire the drafting of subvocabularies
+and FOAF (http://xmlns.com/foaf/spec/[Friend of a Friend]). Practically all of these re-used ontologies are also part of other ISA2 Core Vocabularies (e.g. Core Person Vocabulary, Core Public Service Vocabulary, other).
+
+** Other lexical (non-ontological) resources and good practices have been taken as models to inspire the drafting of subvocabularies
 to be imported and reused by the RPaM Ontology. This has been the case of the CCTS (https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/ccts/ccts.ttl)[Core Component Type Specification] Identifier, Amount,
 Quantity and Measure); and http://docs.oasis-open.org/ubl/UBL-2.2.html[UBL-2.2] (OASIS https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/ubl/ubl.ttl[Universal Business Language]).
-5.  *The Ontology must always be tested and perfected using a sufficiently large sample of real data*:
+
+
+* Sharing:
+
+** Special attention was paid to contribute back to the Core Public Service Vocabulary (link:https://ec.europa.eu/isa2/solutions/core-public-service-vocabulary-application-profile-cpsv-ap_en[CPSV]): the proposal by RPaM of using the Core Criterion and Evidence Vocabulary 
+(link:https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary[CCEV]) made evident the need of feeding-back the team that is currently developing the EU Catalogue of Services and the CPSV about the RPaM vision on 1) how the CCEV could be used by Services to define eAccess Criteria; and 2) the definition of "harmonised Service" from the perspective of an exchange data model (e.g. as the one proposed by RPaM);
+
+5.  *The Ontology should be tested and perfected using a sufficiently large sample of real data*:
 -   The analysis and design of an Ontology cannot be declared as finished unless it is tested. The Use Cases are only one
 of the essential elements to reach this goal. However the testing cannot be trusted unless the data used are not (i) abundant,
 (ii) real data, and (iii) with a certain degree of quality. In the case of RPaM, a fake dataset was created to be able to check
 the consistency and coherence of the model. Although the results have been as expected, the fact of having created a dataset
 with non-real data means that the analysis and design undertaken so far, cannot be considered definitive.
 
-=== RPaM governance
+=== RPaM governance proposal
 
-The goals of the governance and maintenance structure are to coordinate, review and endorse every new update of the ontology.
-The figure below provides an overview of the distinct persons or groups of persons which are in charge of executing these steps.
+image::The goals of the governance and maintenance structure are to coordinate, review and endorse every new update of the ontology. This section gives a brief hint of our proposal
+of a possible link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposalhttps://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal[Governance and Maintenance] plan of the RPaM ontology. 
+
+==== Governance
+
+The figure below provides an overview of the distinct persons or groups of persons that may be in charge of governing the maintenance and evolution of the ontology (and 
+of further development related to the ontology):
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Governance.png[RPaM Governance: width="600" align="centre"]
 
-The following table shows the different roles and responsibilities regarding RPaM Governance:
+The following table shows different roles and responsibilities necessary for the RPaM Governance. This table may be used to define a more detailed linked:https://en.wikipedia.org/wiki/Responsibility_assignment_matrix[RACI] matrix later, especially when governing the ontology once deployed and used.
 
 .Governance roles
 |===
@@ -149,7 +171,16 @@ Both the PO and the TT shall provide communication means and ensure that the RPA
 |Continously
 |===
 
-For more details on the members of each governance body see the GitHub article link:https://github.com/everis-rpam/RPaM-Ontology/wiki/RPAM-Governance-Framework-and-Change-Management-Policy-(Work-in-progress)[RPaM Governance Framework and Change Management Policy].
+
+==== Maintenance
+
+The proposal developed also puts forward a twofold maintenance model based on a Change Request method and a Release Management procedure:
+
+
+https://github.com/everis-rpam/RPaM-Ontology/raw/v1.1.0/08-Art/images/Change%20Management%20Global.png
+
+For a break-down of this maintenance model please visit the article mentioned above 
+link:https://github.com/everis-rpam/RPaM-Ontology/wiki/RPAM-Governance-Framework-and-Change-Management-Policy-(Work-in-progress)[RPaM Governance Framework and Change Management Policy].
 
 == II. Information Requirements
 
@@ -164,32 +195,36 @@ of the Conceptual Data Model.
 
 === RPaM Glossary
 
-The concepts of the glossary have been detected through the business analysis of RPaM and through the design of the CM.
+The concepts of the link:https://everis-rpam.github.io/Glossary.html[glossary] 
+have been detected through the business analysis of RPaM and through the design of the CM.
 This glossary will be available both in a spread-sheet and in a HTML format.
 
 The Glossary objectives are the following:
 
--   To help analysts design the Ontology. Its input is the "Conceptual Data Model", however, adds more details such as
-related terms, requirements, etc.
+-   To help analysts design the Ontology. Thus the glossary is the main input for the "Conceptual Data Model" and, vice-versa, 
+modelling the Busines Domain contributes to clarify the definition of the concepts. The glossary is also accessible from the 
+link:https://github.com/everis-rpam/RPaM-Ontology/wiki[RPaM GitHub wiki];
 
 -   To maintain the definitions of the data elements. The RPaM Glossary contains mainly the definitions of the concepts
-used in the Ontology.
+included in the Ontology.
 
 === Current status of the Glossary
 
 The RPaM Glossary is currently under revision by the technical team and the stakeholders. This revision makes evident
-how the Conceptual Data Model is being continuously improved.
+how the Conceptual Data Model is being continuously improved. The inputs from other EU projects have been very useful for 
+this improvement, namely from link:https://ec.europa.eu/inea/en/connecting-europe-facility/cef-telecom/2018-eu-ia-0032[SEMPER], 
+link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services} and the works developed in 
+link:https://github.com/eprocurementontology/eprocurementontology[ePO] regarding criteria and evidences (CCEV extended);
 
 == III. Conceptual Data Model (CM)
 
-In the Conceptual Data Model up to six diagrams have been designed. Three of them cover specific RPaM "topics" such as Mandate,
+Regarding the Conceptual Data Model up to six diagrams have been designed. Three of them cover specific RPaM "topics" such as Mandate,
 Mandate Request and Mandate Response. There is also an Agent diagram which represents the relations among the different actors
-of the Representation Powers and Mandates scope. Two additional diagrams about Criterion and Data Types are provided in the
-same conceptual model file.
+in the context of Representation Powers and Mandates. Two additional diagrams about Criterion and Data Types are also provided.
 
-This section covers the development of the Conceptual Data Model.
-The model is available both as an http://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM_v0.2.0.xml[XMI format]
-and https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM.EAP[Enterprise Architect] project file.
+The model is available as an http://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM_v0.2.0.xml[XMI format], as an 
+https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM.EAP[Enterprise Architect] project file and 
+as link:https://everis-rpam.github.io/[HTML].
 
 === How to read the diagrams
 
@@ -198,7 +233,7 @@ to other existing ontologies. A brief description for each model is provided in 
 
 The "legend" shows how to read and represent the different components of the diagrams.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Legend.PNG[Legend: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Legend.PNG[Legend: width="400" align="center"]
 
 •	Boxes in colour beige are Classes, i.e. main entities of the ontology, like "Mandate”, "Mandator", "Mandatee", “Power” etc.;
 •	Classes may contain codes. In this representation, the RPaM codes are not included inside the Class
