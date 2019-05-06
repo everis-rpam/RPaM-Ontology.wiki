@@ -64,7 +64,7 @@ pharmaceutical industry, research centers and academia, Intellectual Property Re
 The Knowledge Map (K-Map) below provides an abstract representation of the objectives, tasks, inputs and outputs in the
 scope of the RPaM Ontology.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Development.png[RPaM development: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Development.png[width="600" align="centre"]
 
 Each task (ellipses in blue) is used to organise the structure of the rest of this document into four main sections:
 
@@ -135,7 +135,7 @@ with non-real data means that the analysis and design undertaken so far, cannot 
 
 === RPaM governance proposal
 
-image::The goals of the governance and maintenance structure are to coordinate, review and endorse every new update of the ontology. This section gives a brief hint of our proposal
+The goals of the governance and maintenance structure are to coordinate, review and endorse every new update of the ontology. This section gives a brief hint of our proposal
 of a possible link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposalhttps://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal[Governance and Maintenance] plan of the RPaM ontology. 
 
 ==== Governance
@@ -143,7 +143,7 @@ of a possible link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-
 The figure below provides an overview of the distinct persons or groups of persons that may be in charge of governing the maintenance and evolution of the ontology (and 
 of further development related to the ontology):
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Governance.png[RPaM Governance: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Governance.png[width="600" align="centre"]
 
 The following table shows different roles and responsibilities necessary for the RPaM Governance. This table may be used to define a more detailed linked:https://en.wikipedia.org/wiki/Responsibility_assignment_matrix[RACI] matrix later, especially when governing the ontology once deployed and used.
 
@@ -175,7 +175,7 @@ Both the PO and the TT shall provide communication means and ensure that the RPA
 
 The proposal developed also puts forward a twofold maintenance model based on a Change Request method and a Release Management procedure:
 
-image::https://github.com/everis-rpam/RPaM-Ontology/raw/v1.1.0/08-Art/images/Change%20Management%20Global.png
+image::https://github.com/everis-rpam/RPaM-Ontology/raw/v1.1.0/08-Art/images/Change%20Management%20Global.png[width="600" align="center"]
 
 For a break-down of this maintenance model please visit the article mentioned above, 
 link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal[RPaM Governance Framework and Change Management Policy].
@@ -224,9 +224,7 @@ The model is available as an http://github.com/everis-rpam/RPaM-Ontology/blob/v1
 https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM.EAP[Enterprise Architect] project file and 
 as link:https://everis-rpam.github.io/[HTML].
 
-The installation instructions of the data model are part of the next phase of the project.
-
-=== Guide on how to read the data models
+=== How to read the diagrams
 
 The following sections provide further details on the key diagrams and classes of RPaM and how these classes are related
 to other existing ontologies. A brief description for each model is provided in order to make it more understandable.
@@ -262,7 +260,7 @@ According to the RPaM Glossary, a "mandate is a record that describes the terms 
 In the conceptual data model this concept is represented as a class (the class Mandate) and its relationships with the rest of classes depicted 
 in the diagram below:
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Mandate.png[Mandate: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Mandate.png[width="600" align="centre"]
 
 . The Mandate is a type of Evidence. That's the reason why a Mandate inherits from Evidence, a Mandate is a record, and a record is an evidence.
 . A Mandate has only one Mandator;
@@ -296,7 +294,7 @@ number of mandatees when/where necessary (i.e. depending of the business case).
 
 According to the RPaM Glossary, a Mandate Request is "an eBusiness Document used by the Service Provider to ask for one or more mandates aimed to authorise a user that is trying to use its Service(s)". 
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateRequest.png[Mandate Request: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateRequest.png[width="600" align="centre"]
 
 . The eBusiness Document, in itself, is represented by the "root" class Mandate Request, which is used to specify the information necessary to identify the mandates 
 where the powers of the user (the mandatee) trying to access the service are recorded. The basic data needed in a request are:
@@ -306,9 +304,15 @@ where the powers of the user (the mandatee) trying to access the service are rec
 ** The data identifying the mandatee;
 ** The identifier of one specific mandate and/or the powers needed to access the service;
 
-* For non-harmonised services the service provider may specify concrete criteria that are specific of a particular service (or even of a procedure in the context of a service). For this the RPaM model propose to reuse the Criterion class, from the CCEV. See examples in the code repository.
+* For non-harmonised services the service provider may specify concrete criteria that are specific of a particular service (or even of a procedure in the context of a service). For this the RPaM model propose to reuse the Criterion class, from the CCEV. See some simple link:RPaM-Ontology/02-Vocabularies/RPaM/SP-InformationRequirements.xlsx[examples] of how these may look like in the code repository.
 
-. The issuer of the document is a System, which is an specialisation of Agent (see the Agent diagram for further information);
+* For both, link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services[harmonised and non-harmonised services], the Mandate Request should identify the Service Provider responsible for the service. This is done via the property "relyingServiceProvider" linking the request document to rpam:Agent class used to identify the 
+provider's system and the provider (see the diagram Agent and check that the Agent can be a System that belongs to a Natural or Legal Person. This makes possible to provide information about both the Service Provider and to the Person that owns the service);
+
+. The issuer of the document is a System, which is as said is a specialisation of Agent. This issuer System usually belongs to the 
+the relying Service Provider, but not necessarily always (in some cases public administration's service providers outsource the service onto private companies that are the
+actual issuers of the documents).
+
 . In the Mandate Request it may be additional documentation related/attached such as other types of evidences, certificates, etc..
 This is represented in the class ubl:DocumentReference;
 . The class ccev:Criterion allows to add extra information requirements and constraints.
@@ -320,7 +324,7 @@ The following diagram defines the Mandate Response and show the relations with t
 
 According to the RPaM Glossary, a Mandate Request is an eBusiness Document that .............
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateResponse.png[Mandate Response: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateResponse.png[width="600" align="centre"]
 
 1.	The Mandate Response is an eBusiness document that contains all the information that can be required by the Service Provider
 to trigger the authorisation and it indicates who is the provider and the issuer of the Mandate;
@@ -334,7 +338,7 @@ is the need to extend these ontologies by defining other attributes that are not
 
 The following diagram defines and represents all relations among the different classes of the ontologies mentioned above.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Agent.png[Agent: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Agent.png[width="600" align="centre"]
 
 1.	The Mandator and the Mandatee are specialisations of Agent, meaning that both the Mandator and the Mandatee may be
 Natural Persons, Legal Persons or Systems;
@@ -358,13 +362,7 @@ During the analysis of the RPaM some aspects of this vocabulary were improved. T
 in the diagram below. Please compare this diagram with the https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[ISA2 vocabulary]
 and the https://www.oasis-open.org/committees/document.php?document_id=60554[OASIS UBL-2.2] model.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Criterion.png[Criterion: width="600" align="centre"]
-
-=== CPSV-AP-RPaM
-
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/CPSV-AP-RPaM.png[CPSV-AP-RPaM: width="600" align="centre"]
-
-...
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Criterion.png[width="600" align="centre"]
 
 === Data types
 
@@ -380,7 +378,7 @@ This RPaM implementation defines "primitive" the ones as xsd types: string for T
  boolean for Indicator, decimal for Numeric, and so on. The rest of complex data types are implemented as classes
  with their own data properties, including a placeholder for the value (the actual datum).
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Data%20Types.png[Data Types: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Data%20Types.png[width="600" align="centre"]
 
 == IV. Syntax Bindings
 
@@ -393,7 +391,7 @@ syntax. The tool link:https://protege.stanford.edu/products.php[Protégé 5.2] h
 This section describes the tasks performed during the development of the syntax bindings (see process "Syntax bindings"
 highlighted in blue in the Knowledge Map below; inputs: "Conceptual Data Model", "OWL-Turtle syntax, RPaM Taxonomy").
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Syntax_bindings.png[Syntax bindings: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Syntax_bindings.png[width="600" align="centre"]
 
 === RDF - oriented design and implementation
 
@@ -407,7 +405,7 @@ page or from the link:https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/0
 
 The following picture is the representation of the OWL-DL file in Protégé.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Ontology.png[Protégé 5.2 for the edition of RPaM: width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Ontology.png[width="600" align="centre"]
 
 === XML - oriented design and implementation
 
