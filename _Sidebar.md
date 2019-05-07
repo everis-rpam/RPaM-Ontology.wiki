@@ -9,7 +9,7 @@
 
 ## **Specifications**
 
-* [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki/Articles)
+* [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki/Specifications)
 * [Ontology Development Report](https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report)
 * [Governance and Change Management](https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal)
 * [Harmonised (and non-harmonised) services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
