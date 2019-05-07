@@ -76,7 +76,7 @@ proposed Ontology.
 The governance and maintenance policy proposed for directing, developing and
 sustaining the project.
 
--   [Harmonised (and non-harmonised) services**](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
+-   [Harmonised (and non-harmonised) services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
 
 Definition of how a "harmonised service" is to be understood from the
 perspective of the RPaM ontology.
