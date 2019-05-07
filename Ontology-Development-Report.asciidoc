@@ -64,7 +64,7 @@ pharmaceutical industry, research centers and academia, Intellectual Property Re
 The Knowledge Map (K-Map) below provides an abstract representation of the objectives, tasks, inputs and outputs in the
 scope of the RPaM Ontology.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Development.png[width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Development.png[align="centre"]
 
 Each task (ellipses in blue) is used to organise the structure of the rest of this document into four main sections:
 
@@ -430,7 +430,7 @@ syntax. The tool link:https://protege.stanford.edu/products.php[Protégé 5.2] h
 This section describes the tasks performed during the development of the syntax bindings (see process "Syntax bindings"
 highlighted in blue in the Knowledge Map below; inputs: "Conceptual Data Model", "OWL-Turtle syntax, RPaM Taxonomy").
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Syntax_bindings.png[width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/MethodologyDesignPhase.png[align="centre"]
 
 === RDF - oriented design and implementation
 
