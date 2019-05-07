@@ -10,8 +10,8 @@ The working group meetings were crucial for the development of the ontology as t
 
 * **3rd WGM - 2019/02/21**
   * [WGM3 Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190221-WG_Meeting%233v1.0.pptx)
-  * WGM3 Report
+  * [WGM3 Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190131-RPaM-WG_Meeting%233_Report.docx)
 
 * **4th WGM - 2019/04/04**
-  * [WGM4 Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190404-WG_Meeting_v1.2.pdf)
-  * WGM4 Report
+  * [WGM4 Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190404-WG_Meeting%234v1.0.PPTX)
+  * [WGM4 Report](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190404-RPaM-WG_Meeting%234_Report.docx)
