@@ -181,7 +181,7 @@ The proposal developed also puts forward a twofold maintenance model based on a 
 
 image::https://github.com/everis-rpam/RPaM-Ontology/raw/v1.1.0/08-Art/images/Change%20Management%20Global.png[width="600" align="center"]
 
-For a break-down of this maintenance model please visit the article mentioned above, 
+For a break-down of this maintenance model please visit the document mentioned above, 
 link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal[RPaM Governance Framework and Change Management Policy].
 
 == II. Information Requirements
@@ -269,13 +269,12 @@ image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Da
 . The Mandate is a type of Evidence. That's the reason why a Mandate inherits from Evidence, a Mandate is a record, and a record is an evidence.
 . A Mandate has only one Mandator;
 . The Mandator is a specialisation of an (RPaM) Agent. This Agent is an extension of foaf:Agent, and in RPaM, it can be either a natural person, a 
-legal person or a system (i.e. all three descendant of Agent are disjoint amongst themselves);
+legal person or a system (i.e. all three descendant of Agent are disjoint amongst themselves; see also the diagram Agent below);
 . The Mandator draws the Power from one (or more) sources of power, e.g. 1) a concrete Legislation; 2) a piece of evidece (as another Mandate, in which
-case the mandator was a mandatee in that other mandate) and/or 3) an Agent with a specific profession that invest him/her with the authority to order
-to a mandator with a specific role the creation of a mandate, e.g. a judge (Agent with the specific regulated profession) authorising a civil servant (mandator 
-with the appropriate role) to create a mandate for a natural person to represent an incapacitated person). In the case where the mandator is "the owner" of
-the power (i.e. the mandator and the represented person are the same) there is no need of specifying which is the source of the power. From this convention
-derives the following business rule: "when a mandate does not specify the source of the power, the represented person is the mandator";
+case the mandator was a mandatee in that other mandate) and/or 3) a Natural Person with a specific profession that invest him/her with the authority to order
+to a mandator with a specific role the creation of a mandate, e.g. a judge authorising a civil servant (a Mandator that is a Natural Person
+with the appropriate role) to create a mandate for a relative to represent an incapacitated person). 
+. In the case where the mandator is "the owner" of the power (i.e. the mandator and the represented person are the same) there is no need of specifying which is the source of the power. From this convention derives the following business rule: "when a mandate does not specify the source of the power, the represented person is the mandator";
 . It is for the mandator to grant powers to one or more mandatees (see the definition of link:https://everis-rpam.github.io/Glossary.html[Power] in the glossary). 
 Thus the power becomes the core entity that links mandator and mandatees in one mandate;
 . The class Power is a wrapper for the different types of powers that are defined in an "EU Power Taxonomy". A proposal for this taxonomy has been developed also 
@@ -290,9 +289,7 @@ These constraints are defined in a code list and are accessible via the property
 months, years, etc. that indicate the duration of the period. In RPaM we use this ubl:Period class for two different purposes: 1) to specify the life-cycle of a 
 mandate (property lifeSpan), in which case there is the need of specifying always two dates: the start date corresponds to the date when the mandate was created (i.e. registered), and the end date correspond to the date when the mandate was struck-off the registry (i.e. terminated for whatever reason).
 . The mandatee is the person granted with the power to represent (and act as) another person (i.e. to act on behalf of the represented Person). 
-. Beware that in certain situations for the "acting on behalf of" more than one mandatee *_simultaneously_* may be necessary. This is modelled in RPaM through the
-property "coRepresentative": the cardinality 0..n allows to specify as many co-representatives as necessary and therefore can also be profiled to a very specific 
-number of mandatees when/where necessary (i.e. depending of the business case).
+. Beware that in certain situations for the "acting on behalf of" more than one mandatee *_simultaneously_* may be necessary. This is modelled in RPaM through the property "coRepresentative" (a.k.a. "joint representation"): the cardinality 0..n allows to specify as many co-representatives as necessary and therefore can also be profiled to a very specific number of mandatees when/where necessary (i.e. depending of the business case).
 
 === Mandate Request
 
@@ -354,15 +351,21 @@ The following diagram represents the entities and relations for the defintion of
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Agent.png[align="centre"]
 
-1.	The Mandator and the Mandatee are specialisations of Agent, meaning that both the Mandator and the Mandatee may be
-Natural Persons, Legal Persons or Systems;
-2.	In order to properly identify the Natural Persons, there is the need to indicate the information about the mother and the father
-of that person through the properties “mother” and “father”;
-3.	Systems may be representatives of natural and legal persons;
-4.	The System has an endpoint which is a way of identifying what the system is, to whom belongs, etc.;
-5.	The classes like ubl:Contact, ubl:PostalAddress, org:Site, etc., are used when there is the need of getting in touch
-with any of the agents.
-
+.	The definition of Agent, in RPaM, reads: "A natural person, a legal person or a system.". This is coherent with the semantics of the Friend-of-a-friend "Agent" class, from which the RPaM Agent inherits.
+. The Mandator and the Mandatee are specialisations of Agent, and therefore they may be instantiated as a Natural Person, as a Legal Person or as a System;
+.	In some countries, in order to properly identify a Natural Person, there is the need to indicate a minimum information about the mother and the father (normally their given and family names). The RPaM ontology solves this by relating the Natural Person class with itself. 
+This way, if some more attributes of the related natural persons were needed in those or other countries they would be available without having to extend 
+the current model.
+.	Systems may be representatives of natural and legal persons. As per today, the legal framework and Public Administrations do not rely on "systems" if the actions to undertake carry responsibility and liability. Nonetheless this is changing rapidly, and one example is the use of automated solutions (systems) that use seals. These types of practices are being included in the EU and MS legislations (e.g. eIDAS) as, in the end, systems are "representatives" of their 
+owners, and as such they need to be identified as surrogates of a Person (normally a Legal Person). The model proposed in RPaM foresees the situation 
+where Systems could act on behalf of a Person, and therefore they could replace the Person they represent as both the Mandator and the Mandatee.
+.	Two frequent situations are 1) when multiple organisations use one shared system, and 2) the opposite, when one organisation uses multiple systems. In 
+both cases, but specially in the second one, it is important to identify well to what organisation the system belongs and who is using it. One common way 
+of identifying uniquely the system and checking its rights to interoperate is to register its IP address or a persistent URL, i.e. the system end-point. The 
+combinations of end-point, additional system identifiers, ownership (property "belongsTo"), and the identification(s) of the owner allow to identify who 
+is actually using it and what for. See the diagram Mandate Request and Mandate Response for other examples regarding Service Providers and Mandate Management Systems.
+.	The classes like ubl:Contact, ubl:PostalAddress, org:Site, etc., can be used when there is the need of getting in touch
+with any of the agents, e.g. in the case notifications from the Service Provider to the Mandator and Mandatee could be relevant.
 
 === Criterion
 
@@ -373,25 +376,44 @@ as the basis to model their documents Qualification Application Request and Qual
 (implemented as W3C XSD schemas).
 
 During the analysis of the RPaM some aspects of this vocabulary were improved. The results of this improvement is presented
-in the diagram below. Please compare this diagram with the https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[ISA2 vocabulary]
-and the https://www.oasis-open.org/committees/document.php?document_id=60554[OASIS UBL-2.2] model.
+in the diagram below. Please compare this diagram with the https://joinup.ec.europa.eu/solution/core-criterion-and-core-evidence-vocabulary/releases[ISA2 vocabulary] and the https://www.oasis-open.org/committees/document.php?document_id=60554[OASIS UBL-2.2] model.
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Criterion.png[width="600" align="centre"]
 
-A more recent version of the CCEV is currently being proposed to the SEMIC initiative (ISA2). This new version is a bit simpler and yet can be mapped 100% to the 
-one represented in the diagram above.
+In RPaM, the Criterion model is used for two purposes and int two different situations (two perspectives):
+
+. Uses:
+
+	* To define "service information requirements" (SIR), and
+	* To establish constraints (C).
+
+. Perspectives:
+
+	* When used by the Service Provider to define eAuthorisation Criteria, and
+	* When used by the Mandator, at Mandate creation time, to limit the use of a Power (via constraints).
+
+You can think of a service information requirement (`SIR`) as a "question" for which one simple value (datum) is expected back. The datum is provided by a "source of truth", an organisation that is trusted (e.g. an official Register), or by a person (natural or legal) that acquires the responsibility of, when required and timely, prove the authenticity and validity of the response.
+
+Constraints, in turn, establish limitations, restrictions on how powers can be used. 
+
+For a deeper insight of how the use of the Criterion and Evidence model is proposed in RPaM see these two documents: 
+
+. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]: Use of the Criterion model for the definition of information requirements and constraints; and
+. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]: Examples of how to implement eAC criteria and PUC criterion properties.
+
 
 === Data types
 
 The Conceptual Data Model (CM) represents "data properties" (as understood from the ontology perspective) as "class attributes"
-(as normally represented in UML diagrams). For the representation of literals and other attributes, the CM uses the CCT notation
-(Text, Numeric, Indicator, Amount, etc.).
+(as normally represented in UML diagrams). For the implementation of certain data types, the RPaM uses the 
+ISO 15000-5 Core Component Type Specification. This specification defines elements that "wrap" primitive types from the WC3 XML namespace like 
+string, boolean, decimal, etc. and adds attributes and certain semantics to them (e.g. Amount is a numeric value with the attribute "currency", which
+entails that amounts are always quantities of money).
 
-Beware, however that this ontology works with two types of data properties, those that can be considered truly "primitive"
-(like Text, Numeric, Indicator, Date) and those that have additional dimensions (attributes) like Identifier, Amount, Quantity,
+Beware, however that not all the CCTS data types add attributes. The CCTS model works with two types of data properties, those that can be considered truly "primitive" (like Text, Numeric, Indicator, Date) and those that have additional dimensions (attributes) like Identifier, Amount, Quantity,
 Measure and Code).
 
-This RPaM implementation defines "primitive" the ones as xsd types: string for Text, dateTime for Date and Time,
+The RPaM implementation, in turn, uses "primitive" types as xs:string for Text, dateTime for Date and Time,
  boolean for Indicator, decimal for Numeric, and so on. The rest of complex data types are implemented as classes
  with their own data properties, including a placeholder for the value (the actual datum).
 
@@ -402,7 +424,7 @@ image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Da
 All deliverables produced during the development of the project, e.g. Glossary, the Conceptual Data Model, etc., were taken
 into account to produce an OWL ontology.
 
-The outcome of this task are mainly the expression of the ontology (link:https://en.wikipedia.org/wiki/Tbox[T-Box]) as an OWL-DL Turtle
+The outcome of this task is mainly the expression of the ontology (link:https://en.wikipedia.org/wiki/Tbox[T-Box]) as an OWL-DL Turtle
 syntax. The tool link:https://protege.stanford.edu/products.php[Protégé 5.2] has been used for the development of the T-Box.
 
 This section describes the tasks performed during the development of the syntax bindings (see process "Syntax bindings"
