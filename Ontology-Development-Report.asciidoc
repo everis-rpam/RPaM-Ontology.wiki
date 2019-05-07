@@ -384,8 +384,8 @@ In RPaM, the Criterion model is used for two purposes and int two different situ
 
 . Uses:
 
-	* To define "service information requirements" (SIR), and
-	* To establish constraints (C).
+	* To define "service information requirements" (`SIR`), and
+	* To establish constraints (`C`).
 
 . Perspectives:
 
@@ -417,7 +417,7 @@ The RPaM implementation, in turn, uses "primitive" types as xs:string for Text, 
  boolean for Indicator, decimal for Numeric, and so on. The rest of complex data types are implemented as classes
  with their own data properties, including a placeholder for the value (the actual datum).
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Data%20Types.png[width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Data%20Types.png[width="350" align="centre"]
 
 == IV. Syntax Bindings
 
@@ -448,64 +448,47 @@ image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RP
 
 === XML - oriented design and implementation
 
-In the next phase of the project an XML version based on link:https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ubl[UBL]
-will be performed. See link:[Next steps] for more information.
+During the Working Group meetings discussions, a concern was raised: Many Member State countries are not used to exchange 
+information based on RDF models and syntaxes. The investment done by Public Administration in the recent years in XML-based
+technologies and tools would justify the need for exchanging Mandate Requests and Mandate Responses and related information 
+as XML.
 
-=== Codes and Identifiers
+The current development does not implement these documents as XML instances. Nonetheless the mapping between the current OWL model
+into XML is 100% possible. As one of the next steps for this project is to develop a Proof of Concept 
+(see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report#v-next-steps), the occasion will be used
+to produce the XML version of the Mandate, Mandate Request and Mandate Response.
 
-A code is a shortened way (a number or a short abbreviated text), leading to the definition of a 'concept'. The code represents
-the concept and is used by software applications to retrieve the definition of the concept or make automatic decisions.
+With that objective in mind, the RPaM development team, in alignment with the suggestion of the some participant(s) to the 
+Working Group (e.g. the link:http://www.toop.eu/[TOOP] project), proposes to use the 
+link:https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=ubl[OASIS UBL] libraries of information components 
+for the expression of the RPaM documents as XML instances. Some good reasons supporting this decisions are:
 
-An Identifier, in turn, can be understood as a value (represented as a short text, a number or a combination of both)
-used to establish the identity of, and distinguish uniquely, one occurrence of an object following a pattern.
-
-The essential distinctive features between identifiers and codes are:
-
-1. Identifiers point at specific occurrences of objects (instances). Codes Replace concepts, eg. mandates identifiers.
-
-2. Identifiers are virtually limitless while codes are finite. In other words, identifier lists are “open” (the lists may grow)
-and code list are “quite closed” (they grow very slowly, once consolidated: new concepts appear rarely, and when an existing
-code needs to be modified a new code is added and the old one is marked as "deprecated", i.e. not to be used anymore at some
-point in time. Beware that "deprecation" doesn’t imply the elimination of the code from the code list, thus allowing for the
-coexistence of the deprecated code with new code(s) that replace it.
-
-Hence codes are maintained in 'Code Lists' whilst identifiers are usually kept in databases.
-
-1. Identifiers are in principle maintained in the business domain, eg. mandates identifiers, mandators identifiers, etc.
-
-==== Codes and code lists
-
-
-
-=== Identifiers
-
-The use of SKOS-XL in this project is because:
-
--   SKOS-XL enriches the model and the syntax bindings;
-
--   It allows taxonomies modelling. Not only designing a "flat" list of controlled terms;
-
--   It allows adding domain metadata and semantics when modelling the taxonomies;
-
--   It allows defining the different relations among the different elements of one taxonomy, as well as creating relations
-among other existing taxonomies.
+* The use of UBL is growing amongst the EU Member States and the European Institutions (e.g. for the interoperability in eProcurement, 
+Transport, ICT infrastructures, other);
+* UBL implements thoushands of reusable components (no need to remodel them), and as a matter of fact the RPaM ontology "copies" some 
+of them (ubl:Period and ubl:Address, for example). Other components map exhaustively (and go beyond) the needs of RPaM, e.g. Party for 
+Natural and Legal Persons;
+* UBL is based on the ISO 15000-5 for its Basic Business Information Entities. RPaM, except for the type "Code", maps 100% the CCTS. 
+Therefore the technical interoperability between documents based on the RPaM OWL-DL-TTL syntax binding and the RPaM UBL syntax binding is
+ensured. Codes, in RPaM are expressed as link:https://www.w3.org/TR/skos-reference/skos-xl.html[SKOS-XL] Concepts. The "XL" extension of 
+the SKOS specification is largely used to express taxonomies and codelist and allows the addition of metadata on top of the concept 
+identification and definition. The UBL-XML expression will map the CCTS CodeType elements to the SKOS Concepts.
 
 == V. Next steps
 
-=== Proof of Concept & Pilots
-
-The objective of the Proof of Concept is to validate the RPaM artefacts (Conceptual Data Model, Busniness Rules, constraints, etc.).
+Having delivered the RPaM Conceptual Data Model, the very next steps consists in testing it. Hence a Proof of Concept will be 
+planned and implemented with the objective of validating the RPaM artefacts (Conceptual Data Model, Business Rules, eAuthorisation Criteria, PUC, etc.).
 This validation phase will take place from May to December 2019, and it will consist of the following tasks:
 
-1.  Task 1: Definition of a Proof of Concept (PoC);
-2.  Task 2: Implementation of the PoC artefacts;
-3.  Task 3: Implementation of the pilot;
-4.  Task 4: Testing and documenting the PoC and the pilot.
+*  Task 1: Definition of a Proof of Concept (PoC);
+*  Task 2: Implementation of the PoC artefacts;
+*  Task 3: Implementation of the pilot;
+*  Task 4: Testing and documenting the PoC and the pilot.
 
 The results expected for this phase of the project are:
 
--   The set of components deployed in the systems of pilot’s participants;
--   The RPaM artefacts updated during the PoC, if required;
--   The Technical Specifications of the RPaM artefacts;
--   The user manual for the installation of the components in production;
--   A conformance testing service within TestBed.
+*   The set of components deployed in the systems of pilot’s participants;
+*   The RPaM artefacts updated during the PoC, if required;
+*   The Technical Specifications of the RPaM artefacts;
+*   The user manual for the installation of the components in production;
+*   A conformance testing service within the ISA2 Interoperability link:https://ec.europa.eu/isa2/solutions/interoperability-test-bed_en[TestBed].
