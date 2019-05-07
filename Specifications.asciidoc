@@ -1,25 +1,33 @@
-This section compiles all the specifications related to the development of the RPaM project. Their content depicts the development and functioning of the RPAM Ontology. The list below sets a recommended order of reading.
+This section compiles all the specifications related to the development of the
+RPaM ontology. Their content depicts the development and functioning of the RPAM
+Ontology and aims to support its implementation.
 
-. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report[Ontology Development Report]
+-   [Ontology Development Report](https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report)
 
-** _Detailed functional specification, technical design and usage guidelines for the proposed Ontology ._
+Detailed functional specification, technical design and usage guidelines for the
+proposed Ontology.
 
-. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal[Governance and Change Management]
+-   [Governance and Change Management](https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal)
 
-** _The governance and maintenance policy proposed for directing, developing and sustaining the project._
+The governance and maintenance policy proposed for directing, developing and
+sustaining the project.
 
-. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services[Harmonised (and non-harmonised) services]
+-   [Harmonised (and non-harmonised) services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
 
-** _Definition of how a "harmonised service" is to be understood from the perspective of the RPaM ontology._
+Definition of how a "harmonised service" is to be understood from the
+perspective of the RPaM ontology.
 
-. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[Use of the CCEV in RPaM]
+-   [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
 
-** _Use of the Criterion model for the definition of information requirements and constraints._
+Use of the Core Criterion and Evidence Vocabulary (CCEV) model for the
+definition of information requirements and constraints.
 
-. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC[Implementation of eAC and PUC]
+-   [Implementation of eAC and PUC](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
 
-** _Examples of how to implement eAC criteria and PUC criterion properties._
+Examples of how to implement e-Authorisation criteria (eAC) criteria and Power
+Use Constraints (PUC) criterion properties.
 
-. link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-and-revocation-of-powers[Delegation and revocation of powers]
+-   [Delegation and revocation of powers](https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-of-powers)
 
-** _Challenges related to the re-assignment of powers by mandatees, including the revocation of one power granted in a chain of delegations._
+Challenges related to the re-assignment of powers by mandatees, including the
+revocation of one power granted in a chain of delegations.
