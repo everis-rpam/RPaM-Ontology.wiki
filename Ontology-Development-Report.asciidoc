@@ -419,7 +419,44 @@ The RPaM implementation, in turn, uses "primitive" types as xs:string for Text, 
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Data%20Types.png[width="350" align="centre"]
 
-== IV. Syntax Bindings
+== IV. Controlled Vocabularies
+
+During the development of the RPaM Ontology three different controlled vocabularies have been developed:
+
+. The EU Power Taxonomy, designed to define the power types that are represented in a Mandate;
+
+. The Status Taxonomy, which is built to represent the possible status of a Mandate;
+
+. The Power Use Constraints Taxonomy, to define the constraints that may restrict the use of the powers.
+
+These taxonomies have been implemented as SKOS concept schemes. See folder link:https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/thesauri[thesauri] for examples of implementation.
+
+=== EU Power Taxonomy
+
+The taxonomy of Powers is linked to the Power class as it is explained in the diagram link:[Mandate], in section link:[Conceptual Data Model (CM)].
+
+The picture below is a proposal that depicts the structure of the RPaM Power Taxonomy. This taxonomy has been aligned to the Works
+under development in the context of the EU Catalogue of Services and the Core Public Service Vocabulary.
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/EU_Power_Taxonomy.png[Power Taxonomy, alt="Power Taxonomy", align="center"]
+
+The Taxonomy has been built around three main concepts: actions, events, and objects.
+
+- An *Action* is the main activity that will be carried out by the mandatee. For example the fact of being able to
+request a document, receive notifications of a procedure, and so on.
+
+- An *Event* corresponds to the different life moments that an agent goes through, or can go through.
+These events can refer to situations of an agent's daily life (Life events), or to situations related to business (Business
+Life events).
+
+- The *Object* is the final/expected result expected by the mandatee and consists of the combination of an action and an event. This result may be tangible (certificate, notification letter, etc.) or intangible (taxes, course, etc.).
+In other words, an action will always be followed by an event, and the result of these two concepts will be an object. For example:
+
+* Request + birth + Certificate;
+* Claim + Work + Permit;
+* Etc..
+
+== V. Syntax Bindings
 
 All deliverables produced during the development of the project, e.g. Glossary, the Conceptual Data Model, etc., were taken
 into account to produce an OWL ontology.
@@ -474,7 +511,7 @@ ensured. Codes, in RPaM are expressed as link:https://www.w3.org/TR/skos-referen
 the SKOS specification is largely used to express taxonomies and codelist and allows the addition of metadata on top of the concept 
 identification and definition. The UBL-XML expression will map the CCTS CodeType elements to the SKOS Concepts.
 
-== V. Next steps
+== VI. Next steps
 
 Having delivered the RPaM Conceptual Data Model, the very next steps consists in testing it. Hence a Proof of Concept will be 
 planned and implemented with the objective of validating the RPaM artefacts (Conceptual Data Model, Business Rules, eAuthorisation Criteria, PUC, etc.).
