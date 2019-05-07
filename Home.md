@@ -83,7 +83,7 @@ perspective of the RPaM ontology.
 
 -   [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
 
-Use of the Core Criterion and Evidence Vocabulary (CCEV) model for the
+Use of the Core Criterion and Core Evidence Vocabulary (CCEV) model for the
 definition of information requirements and constraints.
 
 -   [Implementation of eAC and PUC](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
