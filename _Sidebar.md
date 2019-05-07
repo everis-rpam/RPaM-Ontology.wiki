@@ -26,8 +26,8 @@
 
 <details>
 <summary>Previous versions</summary>
-* [CM - v1.0.0 - HTML](https://everis-rpam.github.io/)
-* [CM - v1.0.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.0)
+
+[CM - v1.0.0](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.0)
 
 </details>
 
@@ -41,17 +41,17 @@
 
 **Ontology syntax-bindings** 
 
-* [Main folder](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL)
 * [RPaM Ontology](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/03-Syntax_Bindings/OWL-DL-TTL/rpam/RPaM_Ontology.ttl)
 * [EU Power Evidence Type](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_EvidenceType.ttl)
 * [EU Power Status](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Power_Status_Taxonomy.ttl)
 * [EU Powers Taxonomy](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
+* [All syntax-bindings](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings)
 
 ***
 
 ### **Working Group Meetings**
 
-<summary>Reports and presentations:</summary>
+Reports and presentations:
 
 * **1st WGM - 2019/01/10**
   * [WGM1 Presentation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/09-Working_Group/20190110-WG_Meeting%231v1.1.pptx)
