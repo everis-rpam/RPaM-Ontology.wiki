@@ -81,17 +81,17 @@ sustaining the project.
 Definition of how a "harmonised service" is to be understood from the
 perspective of the RPaM ontology.
 
--   [**Use of the CCEV in RPaM**](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
+-   [Use of the CCEV in RPaM](https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM)
 
 Use of the Core Criterion and Evidence Vocabulary (CCEV) model for the
 definition of information requirements and constraints.
 
--   [**Implementation of eAC and PUC**](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
+-   [Implementation of eAC and PUC](https://github.com/everis-rpam/RPaM-Ontology/wiki/Implementation-of-eAC-and-PUC)
 
 Examples of how to implement e-Authorisation criteria (eAC) criteria and Power
 Use Constraints (PUC) criterion properties.
 
--   [**Delegation and revocation of powers**](https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-of-powers)
+-   [Delegation and revocation of powers](https://github.com/everis-rpam/RPaM-Ontology/wiki/Delegation-of-powers)
 
 Challenges related to the re-assignment of powers by mandatees, including the
 revocation of one power granted in a chain of delegations.
