@@ -28,13 +28,13 @@ understanding and potential use of the RPAM ontology.
 The list below describes the structure of the wiki, which also indicates the
 recommended order of reading.
 
-# Executive Summary
+### Executive Summary
 
 It provides a summarized overview of all the work done during the different
 phases of the project, aiming to facilitate a quick understanding of the
 context, key concepts and deliverables produced.
 
-# Analysis
+### Analysis
 
 This section consists of a number of studies aiming to assess the AS-IS
 situation in terms of national eMandates systems and to propose a solution at
@@ -60,7 +60,7 @@ existing solutions which could support its implementation.*
 *Two of the aforementioned use cases have been broken down into cross-border
 scenarios.*
 
-# Specifications
+### Specifications
 
 This section compiles all the specifications related to the development of the
 RPaM ontology. Their content depicts the development and functioning of the RPAM
@@ -96,7 +96,7 @@ Use Constraints (PUC) criterion properties.
 Challenges related to the re-assignment of powers by mandatees, including the
 revocation of one power granted in a chain of delegations.
 
-# Development
+### Development
 
 This section lists the main artefacts produced in the context of the project:
 
@@ -115,7 +115,7 @@ This section lists the main artefacts produced in the context of the project:
 For the complete set of artefacts composing the RPAM Ontology, [click
 here.](https://github.com/everis-rpam/RPaM-Ontology)
 
-# Working Group Meetings
+### Working Group Meetings
 
 The working group meetings were crucial for the development of the ontology as
 they allowed the development team to present their work to the EU Member States
