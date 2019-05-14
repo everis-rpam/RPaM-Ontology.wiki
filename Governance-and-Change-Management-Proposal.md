@@ -478,6 +478,3 @@ Public announcement
    - Announcement of the new release.
 
    - Close the change request ticket.
-
-# Change Request Form
-
