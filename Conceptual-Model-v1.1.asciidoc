@@ -1,4 +1,4 @@
-This page only shows the different diagrams. For a full technical and functional description please, go to the https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report[RPaM Ontology Development Report]
+This page only shows the different diagrams. For a full technical and functional description please, go to the https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report#conceptual-model-specification[RPaM Ontology Development Report]
 
 == Conceptual Model Diagrams
 
