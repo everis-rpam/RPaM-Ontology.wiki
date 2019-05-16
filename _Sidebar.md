@@ -10,6 +10,7 @@
 ## **Specifications**
 
 * [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki/Specifications)
+* [Conceputal Model User Guide](https://github.com/everis-rpam/RPaM-Ontology/wiki/Guide-on-how-to-read-the-RPAM-Conceptual-Model)
 * [Ontology Development Report](https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report)
 * [Governance and Change Management](https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal)
 * [Harmonised (and non-harmonised) services](https://github.com/everis-rpam/RPaM-Ontology/wiki/Harmonised-Services)
