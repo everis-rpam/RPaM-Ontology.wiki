@@ -26,4 +26,4 @@ However, there could be bi-directional associations which in the OWL-TTL are dec
 that the absent verb is always "has". Thus, when no verb is present, the predicates must be read as "+hasPower", "+hasMandator", 
 "+hasMandatorConstraint", "+hasMandateeConstraint", "hasLegalBasis", etc.
 
--> https://github.com/everis-sembu/UBLyter/wiki/Conceptual-Model-v1.1[Diagrams]
+-> https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-v1.1[Diagrams]
