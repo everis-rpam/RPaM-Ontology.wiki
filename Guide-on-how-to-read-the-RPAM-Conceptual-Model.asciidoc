@@ -1,0 +1,29 @@
+Regarding the Conceptual Data Model up to six diagrams have been designed. Three of them cover specific RPaM "topics" such as Mandate, Mandate Request and Mandate Response. There is also an Agent diagram which represents the relations among the different actors in the context of Representation Powers and Mandates. Two additional diagrams about Criterion and Data Types are also provided.
+
+The following sections provide further details on the key diagrams and classes of RPaM and how these classes are related
+to other existing ontologies. A brief description for each model is provided in order to make it more understandable.
+
+The "legend" shows how to read and represent the different components of the diagrams.
+
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Legend.PNG[width="300" align="center"]
+
+•	Boxes in colour beige are classes, i.e. main entities of the ontology, like "Mandate”, "Mandator", "Mandatee", “Power” etc.;
+•	Classes may contain codes. In this representation, the RPaM codes are not included inside the Class
+but are represented as associations of the Class to a specific enumeration element.
+•	Boxes in colour green are "Code Lists", i.e. enumerations of disjoint concepts represented with a code);
+•	Classes associate other classes via "object properties", i.e. directed association arrows ("predicates",
+from the ontology perspective) that have a class at the origin (the subject of a triple, in the ontology) and another class
+at the end of the link (the "object" of the triple).
+•	"Data properties", i.e. links between the class and more primitive/basic elements, are represented as attributes of the classes.
+•	These attributes appear as lines of text inside the box representing the class, e.g. see the attributes
+"Description: Text [0..n]", "ID: ccts:Identifier [1..*]" and "Name: Text [0..*]", inside the class "Power".
+•	"Object properties" (associations between classes) are represented as unidirectional arrows to keep the diagrams simple.
+However, there could be bi-directional associations which in the OWL-TTL are declared as "inverse" properties. Examples:
+- "A Mandator has on or more powers", and
+- "A power is the Power of a Mandator”;
+* Notice that for many "object properties" the verb of the predicate (the text(s) associated to the arrows) is missing, e.g. 
+"+power", "+mandator", "mandatorConstraint", "mandateeConstraint", "legalBasis", etc. The convention followed for these cases is 
+that the absent verb is always "has". Thus, when no verb is present, the predicates must be read as "+hasPower", "+hasMandator", 
+"+hasMandatorConstraint", "+hasMandateeConstraint", "hasLegalBasis", etc.
+
+-> https://github.com/everis-sembu/UBLyter/wiki/Conceptual-Model-v1.1[Diagrams]
