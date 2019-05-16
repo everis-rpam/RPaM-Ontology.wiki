@@ -66,6 +66,10 @@ This section compiles all the specifications related to the development of the
 RPaM ontology. Their content depicts the development and functioning of the RPAM
 Ontology and aims to support its implementation.
 
+-   [Conceptual Model User Guide](https://github.com/everis-rpam/RPaM-Ontology/wiki/Conceptual-Model-User-Guide)
+
+Guide on how to read and use the ontology conceptual model.
+
 -   [Ontology Development Report](https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report)
 
 Detailed functional specification, technical design and usage guidelines for the
