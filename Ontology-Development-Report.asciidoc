@@ -1,5 +1,3 @@
-= _Ontology Development Report_
-
 == Abstract
 
 _In 2018 The Directorate-General for Informatics (https://ec.europa.eu/info/departments/informatics_en[DG-DIGIT])
