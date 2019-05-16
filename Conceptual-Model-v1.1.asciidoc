@@ -7,26 +7,6 @@
 * link:#CPSV-AP-RPaM[CPSV-AP RPaM] 
 * link:#CCEV-[CCEV]
 
-The figures below provide a general view of the Classes and relations of the RPaM Ontology.    
-
-The conceptual data model is available as an link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM.EAP[Enterprise Architect] project file, as a link:https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM_v0.2.0.xml[XMI] file and as an link:https://everis-rpam.github.io/[HTML] file. 
-
-.Legend
-image::https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/img/Legend.PNG[Legend, align="center", width="400"]
-
-* Boxes in colour beige are Classes, i.e. main entities of the ontology, like "Mandator", "Mandatee", "Power", etc.;
-
-* Boxes in colour green are "Code Lists", i.e. enumerations of disjoint concepts represented with a code);
-
-** Classes may contain codes. In this representation, the RPaM codes are not included inside the Class but are represented as associations of the Class to a specific enumeration element.
-
-* Classes associate other classes via "object properties", i.e. directed association arrows ("predicates", from the ontology perspective) that have a class at the origin (the subject of a triple, in the ontology) and another class at the end of the link.
-
-* "Data properties", i.e. links between the Class and more primitive/basic elements, are represented as attributes of the Classes, e.g. Text, Indicator, Date, etc.;
-
-* Associations between Classes are represented as unidirectional arrows to keep the diagrams simple. However, when the association is bi-directional it is indicated with two predicates and the second one is enclosed with parenthesis "()". In the OWL-TTL these are declared as "inverse" properties.
-
-
 == Mandate link:#conceptual-model-diagrams[↑]
 
 General view of the Classes and relations of the Mandate.
