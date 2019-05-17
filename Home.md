@@ -72,8 +72,7 @@ Guide on how to read and use the ontology conceptual model.
 
 -   [Ontology Development Report](https://github.com/everis-rpam/RPaM-Ontology/wiki/Ontology-Development-Report)
 
-Detailed functional specification, technical design and usage guidelines for the
-proposed Ontology.
+Detailed functional specification, technical design of the Ontology.
 
 -   [Governance and Change Management](https://github.com/everis-rpam/RPaM-Ontology/wiki/Governance-and-Change-Management-Proposal)
 
