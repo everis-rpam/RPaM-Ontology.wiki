@@ -1,3 +1,7 @@
+:toc: 
+:toclevels: 1
+
+
 == Abstract
 
 _In 2018 The Directorate-General for Informatics (https://ec.europa.eu/info/departments/informatics_en[DG-DIGIT])
@@ -216,17 +220,11 @@ this improvement, namely from link:https://ec.europa.eu/inea/en/connecting-europ
 link:https://ec.europa.eu/isa2/isa2conf18/catalogue-services_en[EU Catalogue of Services] and the works developed in 
 link:https://github.com/eprocurementontology/eprocurementontology[ePO] regarding criteria and evidences (CCEV extended);
 
-== III. Conceptual Data Model (CM)
+== III. Conceptual Model Specification
 
-Regarding the Conceptual Data Model up to six diagrams have been designed. Three of them cover specific RPaM "topics" such as Mandate,
-Mandate Request and Mandate Response. There is also an Agent diagram which represents the relations among the different actors
-in the context of Representation Powers and Mandates. Two additional diagrams about Criterion and Data Types are also provided.
-
-The model is available as an http://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM_v0.2.0.xml[XMI format], as an 
+This section provides the functional and technical details for each of the 6 diagrams composing the RPaM conceptual Model. The model is available as an http://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM_v0.2.0.xml[XMI format], as an 
 https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/RPaM.EAP[Enterprise Architect] project file and 
 as link:https://everis-rpam.github.io/[HTML].
-
-== Conceptual Model Specification
 
 === Mandate
 
