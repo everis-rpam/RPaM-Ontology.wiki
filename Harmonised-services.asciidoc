@@ -27,7 +27,7 @@ _In regards to the RPaM Ontology, we state that two or more_ *_services are harm
 
 *_See also..._*
 
-_For more information about eAuthorisation criteria see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/Use-of-the-CCEV-in-RPaM[the use of the CCEV in RPaM]._
+_For more information about eAuthorisation criteria see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-the-CCEV-in-RPaM[the use of the CCEV in RPaM]._
  
 In time, instruments such as eIDAS Regulation and the eIDAS infrastructure (and other alike, some to be defined), should be sufficient for non-harmonised services, both public and private, to jump onto the "ring-of-trust".
 
@@ -43,5 +43,5 @@ This is a proposal that will need thorough reflection, policy drafting and most 
 
 *_See also..._*
 
-_For more details on how RPaM approaches this proposal see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-e-Certis-in-RPaM[the use of eCertis in RPaM]._
+_For more details on how RPaM approaches this proposal see link:https://github.com/everis-rpam/RPaM-Ontology/wiki/The-use-of-eCertis-in-RPaM[the use of eCertis in RPaM]._
 
