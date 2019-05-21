@@ -123,5 +123,7 @@ here.](https://github.com/everis-rpam/RPaM-Ontology)
 The working group meetings were crucial for the development of the ontology as
 they allowed the development team to present their work to the EU Member States
 and to gather the feedback necessary to ensure the compliance of the model with
-the national information requirements in terms of powers and mandates. This
-section includes the presentations and reports of these meetings.
+the national information requirements in terms of powers and mandates. 
+
+For working group meetings presentations and reports , [click here](https://github.com/everis-rpam/RPaM-Ontology/wiki/Working-Group-Meetings
+)
