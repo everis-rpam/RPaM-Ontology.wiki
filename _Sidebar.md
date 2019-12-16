@@ -49,6 +49,10 @@
 * [All syntax-bindings](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings)
 
 ***
+### **Proof of Concept**
+* **Definition of the PoC**
+* **PoC Solutions**
+* **User Manual**
 
 ### **Working Group Meetings**
 
