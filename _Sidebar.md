@@ -48,10 +48,10 @@
 * [EU Powers Taxonomy](https://github.com/everis-rpam/Core-Vocabulary/blob/master/02-Vocabularies/RPaM/EU_Powers_Taxonomy.ttl)
 * [All syntax-bindings](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings)
 
-*Definition of the PoC
-* [Definition of the PoC]
-* [PoC Solutions]
-* [User Manual]
+**Definition of the PoC**
+* [Definition of the PoC]()
+* [PoC Solutions]()
+* [User Manual]()
 
 ### **Working Group Meetings**
 
