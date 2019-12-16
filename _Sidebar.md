@@ -1,4 +1,4 @@
-
+* *
 * [Introduction](https://github.com/everis-rpam/RPaM-Ontology/wiki)
 * [Executive Summary](https://joinup.ec.europa.eu/document/executive-summary-action-emandates-systems-cross-border-interoperability-eu)
 
