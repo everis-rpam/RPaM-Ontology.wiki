@@ -38,7 +38,7 @@
 
 **Business Rules**
 
-* [Business Rules](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/04-%20Business%20Rules/RPaM_BusinessRules.xlsx)
+* [Business Rules](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/04-%20Business%20Rules/RPaM%20BusinessRules.xlsx)
 
 **Ontology syntax-bindings** 
 
