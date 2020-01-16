@@ -408,7 +408,7 @@ The taxonomy of Powers is linked to the Power class as it is explained in the di
 The picture below is a proposal that depicts the structure of the RPaM Power Taxonomy. This taxonomy has been aligned to the Works
 under development in the context of the EU Catalogue of Services and the Core Public Service Vocabulary.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/EU_Power_Taxonomy.png[Power Taxonomy, alt="Power Taxonomy", align="center"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/MicrosoftTeams-image.png[Power Taxonomy, alt="Power Taxonomy", align="center"]
 
 The Taxonomy has been built around three main concepts: actions, events, and objects.
 
@@ -451,7 +451,7 @@ page or from the link:https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/0
 
 The following picture is the representation of the OWL-DL file in Protégé.
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Ontology.png[width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Mandatev2.png[width="600" align="centre"]
 
 === XML - oriented design and implementation
 
