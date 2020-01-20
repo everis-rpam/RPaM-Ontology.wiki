@@ -3,6 +3,7 @@ This page only shows the different diagrams. For a full technical and functional
 == Conceptual Model Diagrams
 
 * link:#Mandate-[Mandate]
+https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Mandate.png[Mandate]
 * link:#eMandate-Request-[eMandate Request]
 * link:#eMandate-Response-[eMandate Response]
 * link:#RPaM-Agent-[RPaM Agent]
