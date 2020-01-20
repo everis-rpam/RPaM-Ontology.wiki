@@ -236,8 +236,6 @@ in the diagram below:
 
 image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Mandate.png[Mandate]
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/Mandate.png[width="600" align="centre"]
-
 . The Mandate is a type of Evidence. That's the reason why a Mandate inherits from Evidence, a Mandate is a record, and a record is an evidence.
 . A Mandate has only one Mandator;
 . The Mandator is a specialisation of an (RPaM) Agent. This Agent is an extension of foaf:Agent, and in RPaM, it can be either a natural person, a 
@@ -268,7 +266,7 @@ mandate (property lifeSpan), in which case there is the need of specifying alway
 According to the RPaM Glossary, a Mandate Request is "an eBusiness Document used by the Service Provider to ask for one or more mandates aimed to authorise a user 
 that is trying to use its Service(s). The Mandate Request specifies mainly the data that will be needed to find one or more mandates with the information needed to authorise the access of the user". (See also the definition of link:https://everis-rpam.github.io/Glossary.html[eBusiness Document] in the RPaM Glossary).
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateRequest.png[width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/MandateRequestv2.png[Mandate Request]
 
 . The eBusiness Document, in itself, is represented by the "root" class Mandate Request, which is used to specify the information necessary to identify the mandates 
 where the powers of the user (the mandatee) trying to access the service are recorded. The basic data needed in a request are:
@@ -301,7 +299,7 @@ the document content.
 According to the RPaM Glossary, a link:https://everis-rpam.github.io/Glossary.html[Mandate Request] is an 
 "An "eBusiness Document used by the Mandate Management System as an answer to a Mandate Request. The Mandate Response contains the mandate(s) and optional additional information necessary to authorise a user in a relying service provider system". (See also the definition of link:link:https://everis-rpam.github.io/Glossary.html[eBusiness Document] in the RPaM Glossary).
 
-image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/02-Conceptual_Data_Model/img/eMandateResponse.png[width="600" align="centre"]
+image::https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/MandateResponsev2.png[Mandate Response]
 
 .	The "root" class, the Mandate Response, represents the electronic document containing all the information that can be required by the Service Provider
 to trigger the authorisation;
