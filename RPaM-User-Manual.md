@@ -1,11 +1,11 @@
----
-
----
-
-Contents
+Table Of Contents
 ========
 
-[Introduction 2](#introduction)
+[Introduction](#introduction)
+
+[Context](#Context)
+
+[Objective and Scope](#Objective-and-Scope)
 
 [Local Implementation ](#local-implementation)
 
@@ -53,6 +53,24 @@ to use them.
     of concept and therefore, suitable for the local implementation
     proof of concept.
 
+
+Context
+========
+
+In order to facilitate the use of electronic Representation Powers and Mandates across borders, the European Commission (DIGIT, with the support of DG CNECT) has created a common European format for Representation Powers and Mandates, through the ISA2 Programme Action 2016.12 “Semantic Interoperability for Representation Powers and Mandates”.
+For this purpose, the RPaM Ontology has been developed in collaboration with different EU Member States and public administrations interested in ensuring that the Ontology conforms with their information requirements. The final results of this first phase of the RPaM project (analysis, specifications, development artefacts, Working Group meetings products and references) of this section of the RPaM Action are publicly available at https://github.com/everisrpam/RPaM-Ontology.
+
+The second phase of the project took place while the present user guide was elaborated on. This phase consisted of a Proof of Concept which aimed to ensure that the RPaM Ontology artefacts developed during the previous phase were sufficiently developed for implementation. This PoC was carried out with the collaboration and cooperation of four participants, namely, Austria, Finland, the Netherlands, and DG TAXUD.Objective and Scope
+
+Objective and Scope
+====================
+
+The present document consists of a user manual for the participants of the “Representation Powers and Mandates” PoC. It documents the artefacts developed for developing and deploying the PoC systems and provides user guidelines.
+The two solutions developed in the context of this PoC are:
+1. **1.	Local Implementation (Section 2):** Software solution aiming to demonstrate that the RPaM exchange documents defined in the RPaM Ontology conform to the Member States Information Requirements, and the cross-border e-authentication processes requirements.
+2.	Validation Service (Section 3): Validation solution provided to the Member States to verify that their exchange documents comply with the RPaM Ontology.
+The current scope of these RPaM solutions is the RPaM Use case 1 – Cross-border e-authorisation described in the diagram below. For additional information consult the “Definition of the PoC”.
+
 Local Implementation
 ====================
 
@@ -66,23 +84,14 @@ Prerequisite Software
 The User must have the following components before proceeding to the
 configuration.
 
-+--------------------------+-------------+--------------------------+
-| Software                 | Description | Instruction              |
-+==========================+=============+==========================+
-| -   [Java                |             | Note that the latest     |
-|     11](https://www.or   |             | version of NiFi supports |
-| acle.com/technetwork/jav |             | java 8 as well, however  |
-| a/javase/downloads/jdk11 |             | since 8 is no longer     |
-| -downloads-5066655.html) |             | supported by Oracle it   |
-|                          |             | is recommended that the  |
-|                          |             | user installs the latest |
-|                          |             | JAVA 11 jdk.             |
-+--------------------------+-------------+--------------------------+
-| -   [Apache              |             | Download the latest      |
-|     NiFi](https://nifi.a |             | binary zip and           |
-| pache.org/download.html) |             | decompress it on your    |
-|                          |             | machine.                 |
-+--------------------------+-------------+--------------------------+
+* [Java 11]( https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html)
+
+Note that the latest version of NiFi also supports Java 8, however, since Java 8 is no longer supported by Oracle, it is recommended that the user installs the latest JAVA 11 jdk.
+
+* [Apache NiFi](https://nifi.apache.org/download.html)
+
+Download the latest binary zip and decompress it on your machine.
+
 
 Adding the RPaM Processors
 --------------------------
