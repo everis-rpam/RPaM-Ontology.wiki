@@ -49,6 +49,10 @@ Table Of Contents
 
 [Annex C -- References](#references)
 
+-------------------------------------------
+
+_authors: Konstantin Ivanov & Jade Maana  (everis)_
+
 Introduction 
 ============
 
