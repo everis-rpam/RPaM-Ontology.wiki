@@ -51,7 +51,7 @@ Table Of Contents
 
 -------------------------------------------
 
-_authors: Konstantin Ivanov & Jade Maana  (everis)_
+_authors: Konstantin Ivanov, Jade Maana & Michael Weaver  (everis)_
 
 Introduction 
 ============
