@@ -202,6 +202,7 @@ Specification.**
 Figure 8: RPaM Processor Diagram
 
 ![Example of a NiFi processing group](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Processor_Example.png)
+
 Figure 9: Example of a NiFi processing group
 
 ### NiFi Flow Controls
@@ -211,6 +212,7 @@ the purposes of this local implementation only four will be relevant.
 They are displayed next to the processor with the following symbols:
 
 ![NiFi Processor States](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Processor_States.png)
+
 Figure 10: NiFi Processor States
 
 Each processor can be manually configured by right clicking on it and
@@ -219,6 +221,7 @@ configured through the *Operate* panel mentioned before on the right
 side of the browser.
 
 ![Processor configuration](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Processor_Configuration.png)
+
 Figure 11: Processor configuration
 
 By default after the importation of the NiFi Template all processors
@@ -240,6 +243,7 @@ is the flow that you are currently viewing.
 
 
 ![Flow Views](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Flow_Views.png)
+
 Figure 13: Flow views
 
 Configuring the NiFi processors in the RPaM Flow
@@ -483,6 +487,7 @@ The RPaM Validation service is publicly available at this address:
 Figure 32: ISA2 Interoperabilility Test BedRPaM XML Validator
 
 ![Validation Service Input options](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Validation_Input_Options.png)
+
 Figure 33: Validation Service Input options
 
 The XML artefact to be validated can be submitted in different methods:
@@ -531,16 +536,19 @@ Figure 37: Custom Made Processors Table
 2.  **NiFi Standard Processors**
 
 ![NiFi Processors](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Standard_Processors_I_Table.png)
+
 Figure 37: NiFi Standard Processors Table Part 1
 
 ![NiFi Processors](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Standard_Processors_II_Table.png)
 Figure 38: NiFi Standard Processors Table Part 2
+
 Annex B -- Table of Abbreviations
 =================================
 
 
 ![TABLE OF ABBREVIATIONS](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Abbreviations_Table.png)
 Figure 39: Table of Abbreviations
+
 Annex C - References
 ====================
 
