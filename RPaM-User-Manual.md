@@ -32,9 +32,13 @@ Table Of Contents
 
 [Running the configured cluster ](#running-the-configured-cluster)
 
-[Interoperability Testbed ](#interoperability-testbed)
+[Validation Service ](#validation-service)
 
 [Annex A -- NiFi Components Specification](#annex-a-nifi-components-specification)
+
+[Annex B -- Table of Abbreviations](#table-of-abbreviations)
+
+[Annex C -- References](#references)
 
 Introduction 
 ============
