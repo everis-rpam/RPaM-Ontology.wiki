@@ -540,6 +540,7 @@ Figure 37: Custom Made Processors Table
 Figure 37: NiFi Standard Processors Table Part 1
 
 ![NiFi Processors](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Standard_Processors_II_Table.png)
+
 Figure 38: NiFi Standard Processors Table Part 2
 
 Annex B -- Table of Abbreviations
@@ -547,25 +548,19 @@ Annex B -- Table of Abbreviations
 
 
 ![TABLE OF ABBREVIATIONS](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Abbreviations_Table.png)
+
 Figure 39: Table of Abbreviations
 
 Annex C - References
 ====================
 
-*Apache NiFi Download Page*. (n.d.). Retrieved from
-https://nifi.apache.org/download.html*Interoperability Testbed*. (n.d.).
-Retrieved from
-https://ec.europa.eu/isa2/solutions/interoperability-test-bed\_en*Java
-11 Download Page*. (n.d.). Retrieved from
-https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html*NiFi
-Request Builder*. (n.d.). Retrieved from
-https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-Proof%20of%20Concept/NiFi/nifi-requestBuilder-nar-v2.nar*NiFi
-Response Builder*. (n.d.). Retrieved from
-https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-Proof%20of%20Concept/NiFi/nifi-responseBuilder-nar-v2.nar*RPaM
-Schematron*. (n.d.). Retrieved from
-https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept/XSLT-Validation*RPaM
-XSD*. (n.d.). Retrieved from
-https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept/XSDs
+_Apache NiFi Download Page. (n.d.). Retrieved from https://nifi.apache.org/download.html_
+_Interoperability Testbed. (n.d.). Retrieved from https://ec.europa.eu/isa2/solutions/interoperability-test-bed\_en_
+_Java11 Download Page. (n.d.). Retrieved from  https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html_
+_NiFi Request Builder. (n.d.). Retrieved from https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-Proof%20of%20Concept/NiFi/nifi-requestBuilder-nar-v2.nar_
+_NiFi Response Builder. (n.d.). Retrieved from https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-Proof%20of%20Concept/NiFi/nifi-responseBuilder-nar-v2.nar_
+_RPaM Schematron. (n.d.). Retrieved from https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept/XSLT-Validation_
+_RPaM XSD. (n.d.). Retrieved from https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept/XSDs_
 
 [^1]: Java 11 Download Page -
     <https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html>
