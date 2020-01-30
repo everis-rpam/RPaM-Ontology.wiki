@@ -71,6 +71,9 @@ The two solutions developed in the context of this PoC are:
 2.	Validation Service (Section 3): Validation solution provided to the Member States to verify that their exchange documents comply with the RPaM Ontology.
 The current scope of these RPaM solutions is the RPaM Use case 1 – Cross-border e-authorisation described in the diagram below. For additional information consult the “Definition of the PoC”.
 
+![RPaM cross-border e-authorisation use case](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Cross_Border_Use_Case.png)
+Figure 1: RPaM cross-border e-authorisation use case
+
 Local Implementation
 ====================
 
@@ -122,7 +125,8 @@ browser, also depending on the browser it may not automatically refresh
 the page so it is recommended to manually do so every couple of minutes.
 After some time the following screen should appear:
 
-Figure 1: NiFi User Interface
+![NiFi User Interface](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_User_Interface.png)
+Figure 2: NiFi User Interface
 
 Importing RPaM Flow XML Template
 --------------------------------
@@ -132,8 +136,8 @@ named *Navigate* and *Operate*. If it is not so already, expand the
 **Operate** panel and click on the upload template button as shown
 below:
 
-
-Figure 2: Importing A Template
+![Importing a template](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Importing_a_Template.png)
+Figure 3: Importing A Template
 
 You will be prompted to upload the RPaM-Nifi-Flow XML template provided
 with the processors. After the upload is done the processor flow will
@@ -143,17 +147,17 @@ application provides. Drag and drop as shown the one named *Template* to
 the center of the screen and window will appear with the template that
 you just added.
 
+![Inserting a Template 1](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Inserting_a_Template.png)
+Figure 4: Inserting A Template 1
 
-Figure 3 Inserting A Template 1
-
-
-Figure 4 Inserting A Template 2
+![Inserting a Template 2](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Inserting_a_Template_2.png)
+Figure 5: Inserting A Template 2
 
 After pressing add you should see the following processor flow in the
 browser window.
 
-
-Figure 5: RPaM Flow
+![RPaM Flow](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Flow.png)
+Figure 6: RPaM Flow
 
 Basic Controls and Overview of NiFi Component Types
 ---------------------------------------------------
@@ -181,8 +185,8 @@ cluster such as the processing groups and the remote processing groups.
 It also provides input and output ports for communication between the
 groups.
 
-
-Figure 6: Example of a NiFi processor with an input and output
+![Example of a NiFi processor with an input and output connection](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Example_of_NiFi_processor_imput_output.png)
+Figure 7: Example of a NiFi processor with an input and output
 connection
 
 Note that for the purposes of the configuration we will use the **Name**
@@ -194,11 +198,11 @@ processor please have a look at **Figure 7**. A full list of all the
 NiFi processors types used can be found at **Annex A -- NiFi Components
 Specification.**
 
+![RPaM Processor Diagram](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Processor_Diagramme.png)
+Figure 8: RPaM Processor Diagram
 
-Figure 7: RPaM Processor Diagram
-
-
-Figure 8: Example of a NiFi processing group
+![Example of a NiFi processing group](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Processor_Example.png)
+Figure 9: Example of a NiFi processing group
 
 ### NiFi Flow Controls
 
@@ -206,27 +210,16 @@ Each processor or processing group can exists in multiple states. For
 the purposes of this local implementation only four will be relevant.
 They are displayed next to the processor with the following symbols:
 
-+--------------+------------------------------------------------------+
-| -   Running  | ![](media/image10.png){width="0.16668963254593175in" |
-|              | height="0.16668963254593175in"}                      |
-+==============+======================================================+
-| -   Stopped  | ![](media/image11.png){width="0.15627187226596675in" |
-|              | height="0.15627187226596675in"}                      |
-+--------------+------------------------------------------------------+
-| -   Disabled | ![](media/image12.png){width="0.15671587926509187in" |
-|              | height="0.1716415135608049in"}                       |
-+--------------+------------------------------------------------------+
-| -   Invalid  |                                                      |
-|              |                                                      |
-+--------------+------------------------------------------------------+
+![NiFi Processor States](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Processor_States.png)
+Figure 10: NiFi Processor States
 
 Each processor can be manually configured by right clicking on it and
 choosing the desired state or multiple can be selected together and
 configured through the *Operate* panel mentioned before on the right
 side of the browser.
 
-
-Figure 9: Processor configuration
+![Processor configuration](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/RPaM_Processor_Configuration.png)
+Figure 11: Processor configuration
 
 By default after the importation of the NiFi Template all processors
 will be in either a Stopped or an Invalid state. If any are disabled
@@ -235,8 +228,8 @@ configured which will be covered further down the guide. A global view
 of the number and types of states of all the components inside the flow
 can be found at the top middle of the browser:
 
-
-Figure 10: Global status bar
+![Global status bar](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Global_Status_Bar.png)
+Figure 12: Global status bar
 
 As mentioned before the processing groups are used to encapsulate
 multiple processors together. The groups inside can be accessed by
@@ -246,8 +239,8 @@ bottom left of the browser window. Note that the last tab on the right
 is the flow that you are currently viewing.
 
 
-
-Figure 11: Flow views
+![Flow Views](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Flow_Views.png)
+Figure 13: Flow views
 
 Configuring the NiFi processors in the RPaM Flow
 ------------------------------------------------
@@ -260,8 +253,8 @@ is solely the values set inside the properties. In the initial window
 double click on the processing group of Austria.
 
 
-
-Figure 12: Austria configuration
+![Austria configuration](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Austria_Configuration.png)
+Figure 14: Austria configuration
 
 ### Configuring the Service Provider Side
 
@@ -270,15 +263,14 @@ flow of information, as defined in the PoC document, the *Service
 Provider* and the *Mandate Registry*.
 
 
-
-Figure 13
+![Configuring the provider side](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Configuring_Provider_Side.png)
+Figure 15: Configuring the service provider side
 
 Going further, inside the Service Provider side we have the following
 pipeline.
 
-
-
-Figure 14: GetFile Processor
+![GetFile Processor](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/GetFile_Processor.png)
+Figure 16: GetFile Processor
 
 To the far left is the first processor of the pipeline named *GetFile*.
 Its purpose is to obtain the file from the directory specified, convert
@@ -288,8 +280,8 @@ processor select and press configuration in the *Operate* panel or right
 click and select configure. The following view will appear.
 
 
-
-Figure 15: Processor Configuration Window
+![Processor Configuration Window](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Processor_Configuration_Window.png)
+Figure 17: Processor Configuration Window
 
 There are four tabs inside the configuration window, *Settings,
 Scheduling, Properties* and *Comments*. Since all the connections and
@@ -306,8 +298,8 @@ processing it multiple times. After finishing the configuration press
 be in the **Stopped** state.
 
 
-
-Figure 16: Properties for Configuration
+![Properties for Configuration](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Properties_for_Configuration.png)
+Figure 18: Properties for Configuration
 
 Following is a table with all the processors needing configuration in
 the **Service Provider** flow and the **RequestValidationNode** flow,
@@ -317,127 +309,13 @@ processors since they require an extra step of configuration.
 
 1.  **Service Provider Flow**
 
-+----------------------+----------------------+----------------------+
-| Processor            | Description          | Properties           |
-+======================+======================+======================+
-| MandateTransformer   | Transforms a MS      | -   **XSLT File      |
-|                      | Mandate to an RPaM   |     Name** - The     |
-|                      | Mandate.             |     provided XSLT    |
-|                      |                      |     file that does   |
-|                      |                      |     the              |
-|                      |                      |     transformation.  |
-+----------------------+----------------------+----------------------+
-| RP                   | Creates the RPaM     | -   **Empty Mandate  |
-| aMRequestBuilder\_V2 | Request.             |     Request          |
-|                      |                      |     Location** --    |
-|                      |                      |     The URL of the   |
-|                      |                      |     empty mandate    |
-|                      |                      |     request          |
-|                      |                      |     provided.        |
-|                      |                      |                      |
-|                      |                      | -   **Mandate        |
-|                      |                      |     Expected** - A 0 |
-|                      |                      |     or 1 value       |
-|                      |                      |     whether the      |
-|                      |                      |     mandate is       |
-|                      |                      |     wanted back      |
-|                      |                      |     inside the       |
-|                      |                      |     response.        |
-|                      |                      |                      |
-|                      |                      | -   **Recipient      |
-|                      |                      |     Name** - The     |
-|                      |                      |     name of the      |
-|                      |                      |     recipient of the |
-|                      |                      |     request.         |
-|                      |                      |                      |
-|                      |                      | -   **Recipient      |
-|                      |                      |     Endpoint** - The |
-|                      |                      |     URI endpoint of  |
-|                      |                      |     the recipient.   |
-|                      |                      |                      |
-|                      |                      | -   **Recipient      |
-|                      |                      |     ID** - The ID of |
-|                      |                      |     the recipient.   |
-|                      |                      |                      |
-|                      |                      | -   **Issuer         |
-|                      |                      |     Name** - The     |
-|                      |                      |     Name of the      |
-|                      |                      |     issuer of the    |
-|                      |                      |     request.         |
-|                      |                      |                      |
-|                      |                      | -   **Issuer         |
-|                      |                      |     Endpoint** - The |
-|                      |                      |     URI endpoint of  |
-|                      |                      |     the Issuer.      |
-|                      |                      |                      |
-|                      |                      | -   **Issuer ID** -  |
-|                      |                      |     The ID of the    |
-|                      |                      |     issuer.          |
-+----------------------+----------------------+----------------------+
-| OutputRPaMRequest/   | Outputs the Created  | -   **Directory** -  |
-|                      | RPaM                 |     The URL of the   |
-| OutputRPamResponse   | Request/Response.    |     output directory |
-|                      |                      |     for the file.    |
-|                      |                      |                      |
-|                      |                      | -   **Conflict       |
-|                      |                      |     Resolution       |
-|                      |                      |     Strategy** -     |
-|                      |                      |     Specify what     |
-|                      |                      |     actions should   |
-|                      |                      |     be taken if a    |
-|                      |                      |     file with the    |
-|                      |                      |     same name        |
-|                      |                      |     already exists   |
-|                      |                      |     in the           |
-|                      |                      |     directory.       |
-+----------------------+----------------------+----------------------+
-| GetFile              | Extracts the MS      | -   **Input          |
-|                      | mandates from the    |     Directory** -    |
-|                      | specified directory. |     The directory    |
-|                      |                      |     where the MS     |
-|                      |                      |     mandates are     |
-|                      |                      |     stored.          |
-|                      |                      |                      |
-|                      |                      | -   **Keep Source    |
-|                      |                      |     File** - A       |
-|                      |                      |     **true** or      |
-|                      |                      |     **false** option |
-|                      |                      |     whether it is    |
-|                      |                      |     desired to keep  |
-|                      |                      |     the mandates in  |
-|                      |                      |     the directory    |
-|                      |                      |     after            |
-|                      |                      |     extraction.      |
-+----------------------+----------------------+----------------------+
+![Service Provider Flow Table](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Service_Provider_Flow_Config.png)
+Figure 19: Service Provider Flow Table
 
 2.  **RequestValidationNode Flow**
 
-+----------------------+----------------------+----------------------+
-| Processor            | Description          | Properties           |
-+======================+======================+======================+
-| Schematr             | Validates the RPaM   | -   **XSLT File      |
-| onValidation-Request | Request based on the |     Name** - The     |
-|                      | business rules       |     provided XSLT    |
-|                      | specified in the     |     file that does   |
-|                      | XSLT.                |     the validation.  |
-+----------------------+----------------------+----------------------+
-| Out                  | Outputs the results  | -   **Directory** -  |
-| putRequestValidation | from the validation  |     The URL of the   |
-|                      | in the directory     |     output directory |
-|                      | specified.           |     for the file.    |
-|                      |                      |                      |
-|                      |                      | -   **Conflict       |
-|                      |                      |     Resolution       |
-|                      |                      |     Strategy** -     |
-|                      |                      |     Specify what     |
-|                      |                      |     actions should   |
-|                      |                      |     be taken if a    |
-|                      |                      |     file with the    |
-|                      |                      |     same name        |
-|                      |                      |     already exists   |
-|                      |                      |     in the           |
-|                      |                      |     directory.       |
-+----------------------+----------------------+----------------------+
+![Request Validation Flow Table](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Request_Validation_Node_Flow_Config.png)
+Figure 20: Request Validation Flow Table
 
 3.  **Configuring the Wait and Notify processors**
 
@@ -460,10 +338,9 @@ together with a server that will allow the communication. To do so click
 on the small arrow on the far right of the property, save the changes
 and you will see the Service Provider Configuration window.
 
-![](media/image22.png){width="3.7238812335958005in"
-height="2.7382349081364827in"}
 
-Figure 17: Configuring the Distributed Service
+![Configuring the Distributed Service](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Configuring_Distributed_Service.png)
+Figure 21: Configuring the Distributed Service
 
 In the window you can see that the **DistributedMapCacheClientService**
 is already present but has an invalid status and is disabled. Before
@@ -475,16 +352,16 @@ now appear with the service in the service provider configuration
 window.
 
 
-
-Figure 18: Adding the server I
-
-
-
-Figure 19: Adding the server II
+![Adding the server I](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Adding_Server_I.png)
+Figure 22: Adding the server I
 
 
+![Adding the server II](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Adding_Server_II.png)
+Figure 23: Adding the server II
 
-Figure 20: Adding the Server III
+
+![Adding the Server III](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Adding_Server_III.png)
+Figure 24: Adding the Server III
 
 After adding the server you will see that it is also disabled. Before
 enabling both services, they have to be configured. To do so press the
@@ -496,16 +373,16 @@ the server and the client the **Server Port/Port** have the same value,
 i.e. they are running on the same port.
 
 
-
-Figure 21: Service configuration
+![Service configuration](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Service_Configuration.png)
+Figure 25: Service configuration
 
 After both services are configured, press the enable button first for
 the server service, wait until it is finished and then do the same for
 the client service.
 
 
-
-Figure 22: Enabling both services
+![Enabling both services](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Enabling_Both_Services.png)
+Figure 26: Enabling both services
 
 ### Configuring the Mandate Registry Side
 
@@ -515,96 +392,18 @@ for the Mandate Registry Side follows with a description of the
 properties that need to be configured.
 
 
-
-Figure 23: Mandate Registry Flow
+![Mandate Registry Flow](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Mandate_Registry_Flow.png)
+Figure 27: Mandate Registry Flow
 
 1.  **Mandate Registry Flow**
 
-+-----------------+------------------------+------------------------+
-| Processor       | Description            | Properties             |
-+=================+========================+========================+
-| responseBuilder | Receives the Mandate   | -   **Empty Mandate    |
-|                 | Request and checks the |     Response           |
-|                 | mandate registry for a |     Location** - The   |
-|                 | similar mandate.       |     URL of the empty   |
-|                 | Depending on the       |     mandate response   |
-|                 | information that it    |     provided.          |
-|                 | receives it constructs |                        |
-|                 | the Mandate Response   | ```{=html}             |
-|                 | to be sent back to the | <!-- -->               |
-|                 | Service Provider.      | ```                    |
-|                 |                        | -   **Mandate Registry |
-|                 |                        |     Location** - The   |
-|                 |                        |     URL of the         |
-|                 |                        |     directory where    |
-|                 |                        |     all the registry   |
-|                 |                        |     mandates are       |
-|                 |                        |     located.           |
-+-----------------+------------------------+------------------------+
-| Wait            | Buffers the Mandate    | -   **Distributed      |
-|                 | Response until it is   |     Cache Service**    |
-|                 | validated.             |     \-- The client     |
-|                 |                        |     service that the   |
-|                 |                        |     *Wait & Notify*    |
-|                 |                        |     processors use to  |
-|                 |                        |     communicate        |
-|                 |                        |     through.           |
-+-----------------+------------------------+------------------------+
+![Mandate Registry Flow Table](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Mandate_Registry_Flow_Table.png)
+Figure 28: Mandate Registry Flow Table
 
 2.  **ResponseValidationNode Flow**
 
-+----------------------+----------------------+----------------------+
-| Processor            | Description          | Properties           |
-+======================+======================+======================+
-| Schematro            | Validates the RPaM   | -   **XSLT File      |
-| nValidation-Response | Response based on    |     Name** - The     |
-|                      | the business rules   |     provided XSLT    |
-|                      | specified in the     |     file that does   |
-|                      | XSLT.                |     the validation.  |
-+----------------------+----------------------+----------------------+
-| Outp                 | Outputs the results  | -   **Directory** -  |
-| utResponseValidation | from the validation  |     The URL of the   |
-|                      | in the directory     |     output directory |
-|                      | specified.           |     for the file.    |
-|                      |                      |                      |
-|                      |                      | -   **Conflict       |
-|                      |                      |     Resolution       |
-|                      |                      |     Strategy** -     |
-|                      |                      |     Specify what     |
-|                      |                      |     actions should   |
-|                      |                      |     be taken if a    |
-|                      |                      |     file with the    |
-|                      |                      |     same name        |
-|                      |                      |     already exists   |
-|                      |                      |     in the           |
-|                      |                      |     directory.       |
-+----------------------+----------------------+----------------------+
-| O                    | Outputs the response | -   **Directory** -  |
-| utputInvalidResponse | to the specified     |     The URL of the   |
-|                      | directory if after   |     output directory |
-|                      | the validation it    |     for the file.    |
-|                      | was determined that  |                      |
-|                      | the response was     | -   **Conflict       |
-|                      | invalid              |     Resolution       |
-|                      |                      |     Strategy** -     |
-|                      |                      |     Specify what     |
-|                      |                      |     actions should   |
-|                      |                      |     be taken if a    |
-|                      |                      |     file with the    |
-|                      |                      |     same name        |
-|                      |                      |     already exists   |
-|                      |                      |     in the           |
-|                      |                      |     directory.       |
-+----------------------+----------------------+----------------------+
-| Notify               | Notifies the *Wait*  | -   **Distributed    |
-|                      | processor that the   |     Cache Service**  |
-|                      | response has been    |     \-- The client   |
-|                      | validated            |     service that the |
-|                      | successfully         |     *Wait & Notify*  |
-|                      |                      |     processors use   |
-|                      |                      |     to communicate   |
-|                      |                      |     through.         |
-+----------------------+----------------------+----------------------+
+![Mandate Validation Node Flow Table](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Response_Validation_Node_Flow_Table.png)
+Figure 29: Mandate Validation Node Flow Table
 
 Running the configured cluster
 ------------------------------
@@ -616,38 +415,108 @@ and hit play on the operate panel. Place the mandates in the specified
 input folder and the transformation will begin automatically.
 
 
+![Running the configured cluster](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Running_Configuration_Server.png)
+Figure 30: Running the configured cluster
 
-Figure 24: Running the configured cluster
+Validation Service
+==================
 
-Interoperability Testbed
-========================
+As explained above, the proof of concept local implementation simulates
+the validation of the document exchange between two different actors.
+This validation consists of ensuring that the RPaM Request and RPaM
+Response conform with the RPaM Ontology.
 
-For the purposes of allowing our partners and all those interested to
-test and validate their own Mandate Requests and Mandate Response XML
-files we have deployed a service though the ISA^2^ Interoperability Test
-Bed which can be accessed through the following link:
+The validated aspects are the following:
 
--   <https://www.itb.ec.europa.eu/rpam/upload>
+-   Conformance with the RPaM model (RPaM XSDs[^5]).
+
+-   Conformance with the RPaM Business rules (RPaM Schematron[^6]).
+
+A service is deployed through the ISA^2^ Interoperability Test Bed[^7]
+to allow the PoC participants and the organizations or Member States
+interested in the RPaM Ontology, to test and validate their own Mandate
+Requests and Mandate Response.
+
+The ISA² interoperability test bed is a set of hardware and software
+resources offered as a central, standards-based reusable service, to
+facilitate interoperability and conformance testing. As an initiative of
+the "Interoperability for Public Administrations" programme, it is a
+free of charge testing solution funded by the European Commission.
+
+It supports several use cases:
+
+While the PoC Local Implementation simulated the transformation and
+validation necessary in a cross-border e-authorisation use case, the
+RPaM Validation Service exclusively allows the validation. This service
+is at the disposal of the Member States already in the process of
+implementing their RPaM Solution based on the PoC Local Implementation.
+
+Prerequisites
+-------------
+
+As explained above, the RPaM Validation service is used to verify that
+an exchange document used in an RPaM cross-border e-authentication use
+case is conformant with the RPaM common format. In order to use the
+service, an RPaM Mandate Request and RPaM Mandate Response should be
+provided as an input.
+
+The steps to prepare these documents are the following:
+
+![Prerequisites](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Steps_Configure_Document.png)
+Figure 31: RPaM Validation Prerequisites
 
 
+For the Participants to this Proof of Concept, these RPaM Request and
+Response were generated automatically during the Local Implementation.
+However, the other organisations interested in the RPaM Validation
+Service will need to follow the steps as above in order to use the RPaM
+Validation Service.
 
-Figure 25: ISA2 Interoperabilility Test Bed RPaM XML Validator
+Validation
+----------
 
-To use the service you have to provide the file that you would like to
-validate, in this example it is a Response received from Finland which
-is going to be validated as an RPaM Response.
+The RPaM Validation service is publicly available at this address:
+
+* [https://www.itb.ec.europa.eu/rpam/upload](https://www.itb.ec.europa.eu/rpam/upload)
+
+![ISA2 Interoperabilility Test Bed RPaM XML Validator](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/ISA2_InteOp_Test_Bed_RPaM_Validator.png)
+Figure 32: ISA2 Interoperabilility Test BedRPaM XML Validator
+
+![Validation Service Input options](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Validation_Input_Options.png)
+Figure 33: Validation Service Input options
+
+The XML artefact to be validated can be submitted in different methods:
+
+*   File: Upload the XML Artefact.
+
+*   Direct input: Paste the content of the XML Artefact.
+
+*   URI: Link to the XML Artefact.
+
+To use it, you must provide the file that you would like to validate. In
+this example, it is a Response received from Finland which is going to
+be validated as an RPaM Response.
 
 
-
-Figure 26: Example of Validation
-
-After pressing validate, bellow you will see a summary of the results
-and an option to download them as XML, PDF or see them annotated further
-down.
+![Example Validation](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Example_Validation_Finland.png)
+Figure 34: Example of ValidationResults interpretation
 
 
+After clicking validate, a summary of the results will be displayed.
+Additionally, it is possible to download these results as an XML file, a
+PDF, or to see them annotated further down.
 
-Figure 27: Validation Results
+
+![Validation Results Example](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Validation_Results_Example.png)
+Figure 35: Validation Results Example
+
+While the summary above reports a successful validation, the PDF report
+of an Austrian Request below not respecting the business rule "The ID of
+an agent should follow the following Pattern \"NUTS2016 Code + \"\_\" +
+\"Number\". E.g. AT-001".
+
+![Validation Error](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Validation_Report_Austria_Request.png)
+Figure 36: PDF Validation Report -- Austrian Request
 
 Annex A -- NiFi Components Specification
 ========================================
@@ -657,20 +526,56 @@ the NiFi local Implementation with a brief description of each one.
 
 1.  **Custom Made Processors**
 
-  Processor Type              Bundle                                      Description                                                                                                Inputs(FlowFile)       Outputs(FlowFile)
-  --------------------------- ------------------------------------------- ---------------------------------------------------------------------------------------------------------- ---------------------- -----------------------
-  RPaMRequestBuilder\_V2 v2   eu.everis.rpam - nifi-requestBuilder-nar    Creates an RPaM Mandate Request based on RPaM Mandate.                                                     RPaM Mandate           RPaM Mandate Request
-  responseBuilder v2          eu.everis.rpam - nifi-responseBuilder-nar   Verifies that the sought mandate exists in the mandate registry and constructs the RPaM Mandate Response   RPaM Mandate Request   RPaM Mandate Response
-
+![Custom Made Processors](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Custom_Made_Processors_Table.png)
+Figure 37: Custom Made Processors Table
 2.  **NiFi Standard Processors**
 
-  Processor Type    Bundle                                            Description                                                                                                                                                                                                                                                                        Version
-  ----------------- ------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------
-  GetFile           **org.apache.nifi - nifi-standard-nar**           **Creates FlowFiles from files in a directory. NiFi will ignore files it doesn\'t have at least read permissions for.**                                                                                                                                                            **1.9.2**
-  TransformXML      **org.apache.nifi - nifi-standard-nar**           **Applies the provided XSLT file to the flowfile XML payload. A new FlowFile is created with transformed content and is routed to the \'success\' relationship. If the XSL transform fails, the original FlowFile is routed to the \'failure\' relationship.**                     **1.9.2**
-  LogAttribute      **org.apache.nifi - nifi-standard-nar**           **Emits attributes of the FlowFile at the specified log level.**                                                                                                                                                                                                                   **1.9.2**
-  PutFile           **org.apache.nifi - nifi-standard-nar**           **Writes the contents of a FlowFile to the local file system.**                                                                                                                                                                                                                    **1.9.2**
-  Wait              **org.apache.nifi - nifi-standard-nar**           **Routes incoming FlowFiles to the \'wait\' relationship until a matching release signal is stored in the distributed cache from a corresponding Notify processor. When a matching release signal is identified, a waiting FlowFile is routed to the \'success\' relationship.**   **1.9.2**
-  Notify            **org.apache.nifi - nifi-standard-nar**           **Caches a release signal identifier in the distributed cache, optionally along with the FlowFile\'s attributes. Any flow files held at a corresponding Wait processor will be released once this signal in the cache is discovered.**                                             **1.9.2**
-  RouteOnContent    **org.apache.nifi - nifi-standard-nar**           **Applies Regular Expressions to the content of a FlowFile and routes a copy of the FlowFile to each destination whose Regular Expression matches.**                                                                                                                               **1.9.2**
-  UpdateAttribute   **org.apache.nifi - nifi-update-attribute-nar**   **Updates the Attributes for a FlowFile by using the Attribute Expression Language and/or deletes the attributes based on a regular expression.**                                                                                                                                  **1.9.2**
+![NiFi Processors](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Standard_Processors_I_Table.png)
+Figure 37: NiFi Standard Processors Table Part 1
+
+![NiFi Processors](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/NiFi_Standard_Processors_II_Table.png)
+Figure 38: NiFi Standard Processors Table Part 2
+Annex B -- Table of Abbreviations
+=================================
+
+
+![TABLE OF ABBREVIATIONS](https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/08-Art/images/Abbreviations_Table.png)
+Figure 39: Table of Abbreviations
+Annex C - References
+====================
+
+*Apache NiFi Download Page*. (n.d.). Retrieved from
+https://nifi.apache.org/download.html*Interoperability Testbed*. (n.d.).
+Retrieved from
+https://ec.europa.eu/isa2/solutions/interoperability-test-bed\_en*Java
+11 Download Page*. (n.d.). Retrieved from
+https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html*NiFi
+Request Builder*. (n.d.). Retrieved from
+https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-Proof%20of%20Concept/NiFi/nifi-requestBuilder-nar-v2.nar*NiFi
+Response Builder*. (n.d.). Retrieved from
+https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-Proof%20of%20Concept/NiFi/nifi-responseBuilder-nar-v2.nar*RPaM
+Schematron*. (n.d.). Retrieved from
+https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept/XSLT-Validation*RPaM
+XSD*. (n.d.). Retrieved from
+https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept/XSDs
+
+[^1]: Java 11 Download Page -
+    <https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html>
+
+[^2]: Apache NiFi Download Page -
+    <https://nifi.apache.org/download.html>
+
+[^3]: Nifi Request Builder -
+    <https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-Proof%20of%20Concept/NiFi/nifi-requestBuilder-nar-v2.nar>
+
+[^4]: Nifi Response Builder -
+    <https://github.com/everis-rpam/RPaM-Ontology/blob/v1.1.0/06-Proof%20of%20Concept/NiFi/nifi-responseBuilder-nar-v2.nar>
+
+[^5]: RPaM XSDs -
+    <https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept/XSDs>
+
+[^6]: RPaM Schematrons -
+    <https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept/XSLT-Validation>
+
+[^7]: Interoperability Testbed -
+    <https://ec.europa.eu/isa2/solutions/interoperability-test-bed_en>
