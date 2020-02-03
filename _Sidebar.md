@@ -49,9 +49,9 @@
 * [All syntax-bindings](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/03-Syntax_Bindings)
 
 **Proof of Concept**
-* [Definition of the PoC]()
-* [PoC Solutions]()
-* [User Manual]()
+* [Definition of the PoC](https://github.com/everis-rpam/RPaM-Ontology/wiki/Definition-of-the-PoC)
+* [User Manual](https://github.com/everis-rpam/RPaM-Ontology/wiki/RPaM-User-Manual)
+* [PoC Artefacts](https://github.com/everis-rpam/RPaM-Ontology/tree/v1.1.0/06-Proof%20of%20Concept)
 
 ### **Working Group Meetings**
 
